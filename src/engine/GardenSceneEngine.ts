@@ -5421,17 +5421,21 @@ export class GardenSceneEngine {
     // while keeping every night & night-rain state readable (luma >= 20) without mist/snow overexposure.
     if (isRain) {
       if (isNight) {
-        zenithHex = 0x162948;
-        horizonHex = 0x304e72;
-        groundHex = 0x293e58;
-        fogDensity += 0.0044;
-        sunIntensity = Math.max(0.88, sunIntensity * 0.86);
-        sunGlowStrength *= 0.26;
-        hemiInt = Math.max(0.83, hemiInt * 1.08);
-        fillInt = Math.max(0.46, fillInt * 1.1);
-        envIntensity = Math.max(0.62, envIntensity * 1.08);
-        mistFactor = 0.46;
-        exposure = 1.24;
+        zenithHex = 0x142440;
+        horizonHex = 0x2a4568;
+        groundHex = 0x243750;
+        fogDensity += 0.0034;
+        // r16 A1: night rain must stay darker than clear night (state-level 晴>雨 at every VP·season);
+        // the R15 ambient/exposure boost made night rain brighter than night clear. The fog/sky veil is
+        // brighter than the moonlit scene, so its colour, density, moonlight and exposure are pulled
+        // down; the shallow ambient cut keeps dark courtyards above luma 25 (r16 A3).
+        sunIntensity = Math.max(0.78, sunIntensity * 0.82);
+        sunGlowStrength *= 0.24;
+        hemiInt = Math.max(0.74, hemiInt * 0.95);
+        fillInt = Math.max(0.41, fillInt * 0.95);
+        envIntensity = Math.max(0.5, envIntensity * 0.95);
+        mistFactor = 0.39;
+        exposure = 1.09;
       } else if (isSunset) {
         zenithHex = 0x354254;
         horizonHex = 0x5e6876;
@@ -5495,13 +5499,16 @@ export class GardenSceneEngine {
         hemiGround = 0x405b6e;
         fillHex = 0x6e98b8;
         fogDensity += 0.0052;
-        sunIntensity *= 0.88;
+        // r16 A2: lift night mist so 晴→烟岚 stays distinguishable at night (wMin >= 2.0);
+        // moonlight-lit plaster walls (松梅小圃/v1) barely responded to ambient alone, so the direct
+        // moonlight term is kept near the clear-night value instead of being cut by 12%.
+        sunIntensity *= 0.97;
         sunGlowStrength *= 0.44;
-        hemiInt *= 1.24;
-        fillInt *= 1.3;
-        envIntensity *= 1.1;
+        hemiInt *= 1.34;
+        fillInt *= 1.4;
+        envIntensity *= 1.15;
         mistFactor = 0.62;
-        exposure = 1.22;
+        exposure = 1.26;
       } else if (isSunset) {
         zenithHex = 0x9098a6;
         horizonHex = 0xd0bab0;
@@ -5561,11 +5568,12 @@ export class GardenSceneEngine {
         fillHex = 0x7499ca;
         fogDensity += 0.0054;
         sunIntensity *= 1.08;
-        hemiInt *= 1.34;
-        fillInt *= 1.4;
-        envIntensity *= 1.18;
+        // r16 A2: keep snow clearly above the lifted night mist (聚沙园/v1 snow>mist margin)
+        hemiInt *= 1.47;
+        fillInt *= 1.54;
+        envIntensity *= 1.3;
         mistFactor = 0.42;
-        exposure = 1.26;
+        exposure = 1.27;
       } else if (isSunset) {
         zenithHex = 0x9698ae;
         horizonHex = 0xe8d0c4;
@@ -5657,13 +5665,30 @@ export class GardenSceneEngine {
         fillHex = blendHex(fillHex, 0x7298c6, nightScale);
         zenithHex = blendHex(zenithHex, 0x192e4c, nightScale * 0.8);
         horizonHex = blendHex(horizonHex, 0x334f71, nightScale * 0.8);
-        exposure *= 1.03;
+        exposure *= 1.09;
+      }
+      // r16 A3: summer/autumn moonlit nights were the darkest family (min 22.8, luma<25 x10);
+      // their deep-blue moon/hemi tint reads much darker in luma than spring/winter, so lift exposure
+      // plus ambient for those two seasons; spring and winter get a smaller exposure lift so the
+      // darkest night-rain states (e.g. 尚志堂吴宅/v1 春·秋, 怀古堂/v1 冬) clear luma 25.
+      if (season === 'spring') {
+        exposure *= 1.06;
+      } else if (season === 'summer') {
+        hemiInt *= 1.22;
+        fillInt *= 1.22;
+        envIntensity *= 1.12;
+        exposure *= 1.3;
+      } else if (season === 'autumn') {
+        hemiInt *= 1.13;
+        fillInt *= 1.13;
+        envIntensity *= 1.08;
+        exposure *= 1.18;
       }
       if (isRain) {
-        sunIntensity = Math.max(0.88, sunIntensity);
-        hemiInt = Math.max(0.83, hemiInt);
-        fillInt = Math.max(0.46, fillInt);
-        envIntensity = Math.max(0.62, envIntensity);
+        sunIntensity = Math.max(0.78, sunIntensity);
+        hemiInt = Math.max(0.74, hemiInt);
+        fillInt = Math.max(0.41, fillInt);
+        envIntensity = Math.max(0.5, envIntensity);
       }
     } else {
       const wScale = isRain ? 0.8 : isMist ? 0.82 : hasSnow ? 0.88 : 1.0;
