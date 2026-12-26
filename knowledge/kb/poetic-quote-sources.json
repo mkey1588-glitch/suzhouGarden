@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "description": "F3b 机位导览 poeticQuote 的古典出处登记（人工维护，仅登记可核命中）。命中判定：所引文字经繁简/标点归一（normCjk）后须为 KB 原文条目（《园冶》原文段或开放典籍原文段）的子串；不满足者不得登记，也不得在 UI 显示出处。",
+  "match_rule": "normCjk(quote) 是 KB 原文条目（yuanye.paragraphs.original_clean 或 classics.entries.paragraphs）归一化文本的子串；长度不足 2 字的引文不参与匹配。",
+  "scan_record": {
+    "scanned_on": "2026-12-25",
+    "source": "src/data/gardens*.ts + src/engine/blueprints*.ts（经 generateBlueprintForGarden 生成 108 园蓝图）",
+    "viewpoints_total": 437,
+    "quotes_with_poeticQuote": 386,
+    "unique_quotes": 381,
+    "quotes_scanned": 386,
+    "exact_substring_hits": 0,
+    "longest_common_substring_min_chars": 0,
+    "note": "口径澄清（2026-12-26 复核）：本库有两套 poeticQuote 数据，并非新旧替代关系。① garden.scenicViewpoints（GardenExperienceView 实际读取）：108 园共 329 机位 / 307 条 poeticQuote（唯一 307），与《三期调研与规划报告》2026-12-22 的 329/307 一致；② generateBlueprintForGarden(g).viewpoints（蓝图机位）：108 园共 437 机位 / 386 条 poeticQuote（唯一 381）——即本 scan_record 的统计口径。两套引文集合交集 263 条（garden 独有 44、blueprint 独有 118）；各批次（garden 机位/引文；blueprint 机位/引文）：batch1 103/89；137/102，batch2 78/73；104/93，batch3 93/92；124/121，batch4 55/53；72/70。逐字复核（normCjk 子串，语料 26 部 1488 条 + 《园冶》170 段）：两套均 0 条命中（entries 维持 []）；M3 时点（语料 12 部 715 条）逐字与 5 字滑窗亦为 0 命中，故不登记任何机位出处，GardenExperienceView 仅保留映射读取钩子（未命中不渲染）。5 字滑窗复核（2026-12-26 重算；归一口径下任一 5 字窗口出现在语料任一条目即计 1 窗口命中）：blueprint 386 条集 3 条引文 / 4 个窗口；garden 307 条集 6 条引文 / 9 个窗口；两集并集 425 条 7 条引文 / 11 个窗口。并集 7 条为：①「春秋多佳日，山水有清音。」（garden，YZHF-14-001/12-001）②「姑苏城外寒山寺，夜半钟声到客船。」（两套，ZWJW-01-008）③「潭影空人心，花木深禅院。」（两套，ZWJW-03-028）④「半潭秋水一房山，飞雪清音落石间。」（garden，YZHF-12-001）⑤「亭台具旷士之怀，斋阁有幽人之致。」（garden，CWZ-01-000）⑥「天平山上白云泉，云自无心水自闲。」（garden，ZWJW-05-030）⑦「春秋多佳日，山水有清音」（blueprint，无句号，YZHF-14-001/12-001）。以上 5 字片段重合均未达逐字命中，按 match_rule 仍不登记。旧注（2026-12-25）称「5 字窗口出现 9 条」与本次重算 garden 集 9 个窗口的数值吻合，但旧注未写明所用集合；旧注及 README 曾称 329/307「已过时」，不准确（两套数据并存），已更正。scan_record 数值保留 M3 时点口径不变。"
+  },
+  "entries": []
+}

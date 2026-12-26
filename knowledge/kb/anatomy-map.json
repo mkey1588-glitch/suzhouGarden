@@ -1,0 +1,222 @@
+{
+  "schema_version": "1.0.0",
+  "description": "F3a 拆解映射表（人工维护）：六层图层（layers）/ 单体四构件（parts）/ 构件形制（kinds，对应 src/engine/elementCatalog.ts 的 ElementKind）→ KB 条目 id 列表。条目 id 必须存在于语料；relation=direct 为原典直接述及，related 为原典述及同类概念或相关做法（非专述该形制），UI 必须标注「相关」，不得当作直接依据。",
+  "relation_definitions": {
+    "direct": "原典直接述及该形制/构件/做法",
+    "related": "原典述及同类概念或相关做法，非专述该形制（必须以「相关」标注）"
+  },
+  "layers": {
+    "terrain": [
+      { "id": "YY-03-01", "relation": "direct", "note": "《园冶·相地》总论：高方欲就亭台，低凹可开池沼；立基先究源头" },
+      { "id": "YY-04-01", "relation": "direct", "note": "《园冶·立基》总论：开土堆山，沿池驳岸" },
+      { "id": "YY-10-01", "relation": "direct", "note": "《园冶·铺地》总论：砌地铺街，路径盘蹊" },
+      { "id": "YY-11-01", "relation": "direct", "note": "《园冶·掇山》总论：掇山桩木为先，瘦漏生奇" },
+      { "id": "YY-13-06", "relation": "direct", "note": "《园冶·借景》：远借、邻借、仰借、俯借、应时而借" }
+    ],
+    "rockery": [
+      { "id": "YY-11-01", "relation": "direct", "note": "《园冶·掇山》总论：峭壁贵于直立，悬崖使其后坚" },
+      { "id": "YY-12-02", "relation": "direct", "note": "《园冶·选石》太湖石：性坚而润，嵌空穿眼" },
+      { "id": "YY-12-14", "relation": "direct", "note": "《园冶·选石》旧石：择其透漏、青骨、坚质采之" },
+      { "id": "YLSP-01-004", "relation": "direct", "note": "《云林石谱》太湖石条：平江府太湖石产洞庭水中" }
+    ],
+    "walls": [
+      { "id": "YY-09-01", "relation": "direct", "note": "《园冶·墙垣》总论：或宜石宜砖，宜漏宜磨，从雅遵时" },
+      { "id": "YY-09-02", "relation": "direct", "note": "《园冶·墙垣》白粉墙：历来用纸筋石灰；今用黄沙与石灰打底、再加石灰盖面，名镜面墙" },
+      { "id": "YY-09-04", "relation": "direct", "note": "《园冶·墙垣》漏砖墙：似避外隐内之义" },
+      { "id": "YY-08-01", "relation": "direct", "note": "《园冶·门窗》总论：处处邻虚，方方侧景" },
+      { "id": "YY-08-08", "relation": "direct", "note": "《园冶·门窗》诸花样窗空式目：菱花、如意、梅花、海棠等" }
+    ],
+    "corridors": [
+      { "id": "YY-05-16", "relation": "direct", "note": "《园冶·屋宇》廊：宜曲宜长，随形而弯，依势而曲" },
+      { "id": "CWZ-01-010", "relation": "direct", "note": "《长物志》桥：板桥须三折，石桥忌三环" },
+      { "id": "XQOJ-JS-01-003", "relation": "direct", "note": "《闲情偶寄》途径：径莫便于捷，而又莫妙于迂" }
+    ],
+    "buildings": [
+      { "id": "YY-04-01", "relation": "direct", "note": "《园冶·立基》总论：定厅堂为主，先乎取景，妙在朝南" },
+      { "id": "YY-05-01", "relation": "direct", "note": "《园冶·屋宇》总论：园林书屋，一室半室，按时景为精" },
+      { "id": "YY-05-03", "relation": "direct", "note": "《园冶·屋宇》堂：当正向阳之屋" },
+      { "id": "YY-05-11", "relation": "direct", "note": "《园冶·屋宇》亭：亭者停也，造式无定" },
+      { "id": "YY-05-12", "relation": "direct", "note": "《园冶·屋宇》榭：藉景而成，或水边或花畔" },
+      { "id": "YY-05-13", "relation": "direct", "note": "《园冶·屋宇》轩：宜置高敞，以助胜则称" }
+    ],
+    "flora": [
+      { "id": "YY-13-01", "relation": "direct", "note": "《园冶·借景》：构园无格，借景有因，切要四时" },
+      { "id": "YY-13-03", "relation": "direct", "note": "《园冶·借景》：松寮、篁里、蕉桐、观鱼濠上等四时意境" },
+      { "id": "CWZ-02-000", "relation": "direct", "note": "《长物志》花木卷首小引：繁花杂木宜以亩计，庭除槛畔必以虬枝古干，四时不断" },
+      { "id": "CWZ-02-027", "relation": "direct", "note": "《长物志》松：最高贵者必以松为首" },
+      { "id": "CWZ-02-038", "relation": "direct", "note": "《长物志》竹：种竹宜筑土为垄、环水为溪" },
+      { "id": "CWZ-03-001", "relation": "direct", "note": "《长物志》广池：池傍植垂柳，忌桃杏间种；植藕花" }
+    ]
+  },
+  "parts": {
+    "roof": [
+      { "id": "YY-05-14", "relation": "direct", "note": "《园冶·屋宇》卷：厅堂前欲宽展，所以添设" },
+      { "id": "YY-05-20", "relation": "direct", "note": "《园冶·屋宇》草架：凡屋添卷用天沟费事，故以草架表里整齐" },
+      { "id": "YY-05-21", "relation": "direct", "note": "《园冶·屋宇》重椽：草架上椽，乃屋中假屋（屋面木基层）" },
+      { "id": "YY-05-23", "relation": "direct", "note": "《园冶·屋宇》地图：凡瓦作止能式屋列图（原文未详列瓦作做法）" }
+    ],
+    "timber": [
+      { "id": "YY-05-17", "relation": "direct", "note": "《园冶·屋宇》五架梁：厅堂中过梁" },
+      { "id": "YY-05-18", "relation": "direct", "note": "《园冶·屋宇》七架梁：凡屋之列架" },
+      { "id": "YY-05-19", "relation": "direct", "note": "《园冶·屋宇》九架梁：巧于装折，可隔间、前后分为" },
+      { "id": "YY-05-20", "relation": "direct", "note": "《园冶·屋宇》草架：向前为厅，向后为楼" },
+      { "id": "YY-05-21", "relation": "direct", "note": "《园冶·屋宇》重椽：屋中假屋" },
+      { "id": "YY-05-32", "relation": "direct", "note": "《园冶·屋宇》地图式：偷柱定磉，量基广狭" }
+    ],
+    "lattice": [
+      { "id": "YY-06-01", "relation": "direct", "note": "《园冶·装折》总论：造作难于装修，门窗隔扇曲折有条" },
+      { "id": "YY-06-04", "relation": "direct", "note": "《园冶·装折》户槅：古多于方眼而菱花，后减为柳条槅" },
+      { "id": "YY-06-05", "relation": "direct", "note": "《园冶·装折》风窗：槅棂之外护，宜疏广减文" },
+      { "id": "YY-06-11", "relation": "direct", "note": "《园冶·装折》冰裂式：惟风窗之最宜者" },
+      { "id": "YY-08-01", "relation": "direct", "note": "《园冶·门窗》总论：切忌雕镂门空，应当磨琢窗垣" },
+      { "id": "YY-08-08", "relation": "direct", "note": "《园冶·门窗》诸花样窗空式目" },
+      { "id": "YY-09-04", "relation": "direct", "note": "《园冶·墙垣》漏砖墙：瓦砌连钱、叠锭、鱼鳞等类一概屏之" }
+    ],
+    "foundation": [
+      { "id": "YY-05-23", "relation": "direct", "note": "《园冶·屋宇》地图：其进几间，用几柱著地，先以地图式之" },
+      { "id": "YY-05-32", "relation": "direct", "note": "《园冶·屋宇》地图式：偷柱定磉，量基广狭（定柱础与放线）" },
+      { "id": "YY-03-01", "relation": "direct", "note": "《园冶·相地》总论：临溪越地，立基先究源头" },
+      { "id": "CWZ-01-002", "relation": "direct", "note": "《长物志》阶：以文石剥成，太湖石叠成涩浪（台基台阶做法）" }
+    ]
+  },
+  "kinds": {
+    "hall_main": [
+      { "id": "YY-04-01", "relation": "direct", "note": "《园冶·立基》定厅堂为主，先乎取景，妙在朝南" },
+      { "id": "YY-05-03", "relation": "direct", "note": "《园冶·屋宇》堂：当正向阳之屋，以取堂堂高显之义" },
+      { "id": "CWZ-01-006", "relation": "direct", "note": "《长物志》堂：宜宏敞精丽，四壁用细砖砌者佳" }
+    ],
+    "hall_mandarin": [
+      { "id": "YY-06-01", "relation": "related", "note": "相关非专述：《装折》总论论室内隔开、安門分出來由；语料中无「鸳鸯厅」专条" },
+      { "id": "YY-05-19", "relation": "related", "note": "相关非专述：九架梁屋可隔三间、两间、一间、半间，前後分為，与鸳鸯厅前后分厅做法相通" }
+    ],
+    "study": [
+      { "id": "YY-05-04", "relation": "direct", "note": "《园冶·屋宇》斋：气藏而致敛，藏修密处，式不宜敞显" },
+      { "id": "YY-05-13", "relation": "direct", "note": "《园冶·屋宇》轩：宜置高敞，以助胜则称" },
+      { "id": "CWZ-01-007", "relation": "direct", "note": "《长物志》山斋：宜明净不可太敞，绕砌可种翠芸草" },
+      { "id": "YY-06-05", "relation": "direct", "note": "《园冶·装折》风窗：在馆为书窗，在闺为绣窗" }
+    ],
+    "pavilion_hex": [
+      { "id": "YY-05-11", "relation": "direct", "note": "《园冶·屋宇》亭：亭者停也；自三角、四角、六角、八角至十字，随意合宜则制" },
+      { "id": "YY-05-22", "relation": "direct", "note": "《园冶·屋宇》磨角：诸亭攒角做法" },
+      { "id": "CWZ-08-009", "relation": "direct", "note": "《长物志》亭榭：不蔽风雨，置古朴自然之器" }
+    ],
+    "pavilion_square": [
+      { "id": "YY-05-11", "relation": "direct", "note": "《园冶·屋宇》亭：四角、五角、六角、八角造式无定" },
+      { "id": "YY-05-22", "relation": "direct", "note": "《园冶·屋宇》磨角：亭之三角至八角，各有磨法" }
+    ],
+    "pavilion_fan": [
+      { "id": "YY-05-11", "relation": "related", "note": "相关非专述：《屋宇》亭造式无定；语料中无「扇亭」专条" },
+      { "id": "YY-05-22", "relation": "related", "note": "相关非专述：亭之三角至八角各有磨法" }
+    ],
+    "pavilion_half": [
+      { "id": "YY-05-11", "relation": "related", "note": "相关非专述：《屋宇》亭造式无定；语料中无「半亭」专条" },
+      { "id": "YY-05-22", "relation": "related", "note": "相关非专述：亭攒角做法" }
+    ],
+    "tower": [
+      { "id": "YY-05-08", "relation": "direct", "note": "《园冶·屋宇》楼：重屋曰楼，造式如堂高一層" },
+      { "id": "YY-05-10", "relation": "direct", "note": "《园冶·屋宇》阁：四阿开四牖" },
+      { "id": "CWZ-01-015", "relation": "direct", "note": "《长物志》楼阁：供登眺者须轩敞弘丽，藏书者须爽垲高深" }
+    ],
+    "waterside_lounge": [
+      { "id": "YY-05-12", "relation": "direct", "note": "《园冶·屋宇》榭：藉景而成，或水边或花畔" },
+      { "id": "CWZ-08-009", "relation": "direct", "note": "《长物志》亭榭：不蔽风雨，宜古朴自然" },
+      { "id": "YY-05-17", "relation": "direct", "note": "《园冶·屋宇》小五架梁：亭、榭、书楼可构" }
+    ],
+    "corridor_straight": [
+      { "id": "YY-05-16", "relation": "direct", "note": "《园冶·屋宇》廊：宜曲宜长则胜，通花渡壑，蜿蜒无尽" },
+      { "id": "XQOJ-JS-01-003", "relation": "direct", "note": "《闲情偶寄》途径：径莫便于捷，而又莫妙于迂" }
+    ],
+    "corridor_corner": [
+      { "id": "YY-05-16", "relation": "direct", "note": "《园冶·屋宇》廊：古之曲廊俱曲尺曲，今予所构曲廊之字曲者" }
+    ],
+    "corridor_water": [
+      { "id": "YY-05-16", "relation": "direct", "note": "《园冶·屋宇》廊：或蟠山腰，或穷水际，通花渡壑" },
+      { "id": "YY-05-01", "relation": "direct", "note": "《园冶·屋宇》总论：落步但加重庑，阶砌犹深" }
+    ],
+    "bridge_zigzag": [
+      { "id": "CWZ-01-010", "relation": "direct", "note": "《长物志》桥：板桥须三折，一木为栏；忌平板作朱卍字栏" },
+      { "id": "YY-04-01", "relation": "related", "note": "相关非专述：开土堆山，沿池驳岸（池桥经营语境）" }
+    ],
+    "bridge_arch": [
+      { "id": "CWZ-01-010", "relation": "direct", "note": "《长物志》桥：小溪曲涧用石子砌者佳；石桥忌三环" },
+      { "id": "YY-03-02", "relation": "direct", "note": "《园冶·相地》山林地：绝涧安其梁，飞岩假其栈" }
+    ],
+    "wall_white": [
+      { "id": "YY-09-01", "relation": "direct", "note": "《园冶·墙垣》总论：或宜石宜砖，宜漏宜磨，从雅遵时" },
+      { "id": "YY-09-02", "relation": "direct", "note": "《园冶·墙垣》白粉墙：历来用纸筋石灰；今用黄沙与石灰打底、再加石灰盖面，名镜面墙" }
+    ],
+    "gate_moon": [
+      { "id": "YY-08-01", "relation": "direct", "note": "《园冶·门窗》总论：触景生奇，含情多致，处处邻虚，方方侧景" },
+      { "id": "YY-08-03", "relation": "direct", "note": "《园冶·门窗》圈门式：磨砖门窗，量墙之厚薄" },
+      { "id": "YY-08-06", "relation": "direct", "note": "《园冶·门窗》月窗式・片月式：大者可为门空" },
+      { "id": "YYF-menchuang-018", "relation": "direct", "note": "《园冶》图式：月窗式（满月洞门/窗）" }
+    ],
+    "gate_begonia": [
+      { "id": "YY-08-08", "relation": "direct", "note": "《园冶·门窗》诸花样窗空式目：海棠式（P.198）" },
+      { "id": "YYF-menchuang-026", "relation": "direct", "note": "《园冶》图式：海棠式（门窗空）" }
+    ],
+    "wall_lattice": [
+      { "id": "YY-09-04", "relation": "direct", "note": "《园冶·墙垣》漏砖墙：似避外隐内之义" },
+      { "id": "YY-09-06", "relation": "direct", "note": "《园冶·墙垣》漏明墙十六式总跋：惟取其坚固" },
+      { "id": "YYF-qiangyuan-001", "relation": "direct", "note": "《园冶》图式：菱花漏墙式（漏明墙式一）" }
+    ],
+    "rock_taihu_peak": [
+      { "id": "YY-12-02", "relation": "direct", "note": "《园冶·选石》太湖石：性坚而润，宜植立轩堂前或点乔松奇卉下" },
+      { "id": "YLSP-01-004", "relation": "direct", "note": "《云林石谱》太湖石条：平江府太湖石产洞庭水中" },
+      { "id": "YY-12-14", "relation": "direct", "note": "《园冶·选石》旧石：择其透漏、青骨、坚质采之" },
+      { "id": "YY-11-01", "relation": "direct", "note": "《园冶·掇山》总论：瘦漏生奇，玲珑安巧" }
+    ],
+    "rock_yellow_hill": [
+      { "id": "YY-11-01", "relation": "direct", "note": "《园冶·掇山》总论：峭壁贵于直立，悬崖使其后坚；渐以皴文而加" },
+      { "id": "CWZ-03-001", "relation": "related", "note": "相关非专述：《长物志》广池论池岸叠石；未专述黄石假山" }
+    ],
+    "rock_cave": [
+      { "id": "YY-11-01", "relation": "direct", "note": "《园冶·掇山》总论：岩、峦、洞、穴之莫穷，涧、壑、坡、矶之俨是" },
+      { "id": "YY-12-02", "relation": "direct", "note": "《园冶·选石》太湖石：嵌空穿眼、宛转嶮怪之势" }
+    ],
+    "rock_scatter": [
+      { "id": "YY-11-01", "relation": "direct", "note": "《园冶·掇山》总论：多方景胜，咫尺山林" },
+      { "id": "YY-12-02", "relation": "direct", "note": "《园冶·选石》太湖石：或点乔松奇卉下，罗列园林广榭中" }
+    ],
+    "tree_pine": [
+      { "id": "YY-13-03", "relation": "direct", "note": "《园冶·借景》：幽人即韵于松寮" },
+      { "id": "CWZ-02-027", "relation": "direct", "note": "《长物志》松：最高贵者必以松为首，取栝子松植堂前广庭" },
+      { "id": "CWZ-02-042", "relation": "direct", "note": "《长物志》盆玩：天目松为第一，结为马远之欹斜诘曲" }
+    ],
+    "tree_willow": [
+      { "id": "YY-02-01", "relation": "direct", "note": "《园冶·园说》：插柳沿堤，栽梅绕屋" },
+      { "id": "YY-03-05", "relation": "direct", "note": "《园冶·相地》郊野地：溪湾柳间栽桃" },
+      { "id": "CWZ-03-001", "relation": "direct", "note": "《长物志》广池：池傍植垂柳，忌桃杏间种" }
+    ],
+    "tree_maple": [
+      { "id": "YY-13-04", "relation": "direct", "note": "《园冶·借景》：醉颜几阵丹枫" },
+      { "id": "CWZ-02-037", "relation": "related", "note": "相关非专述：《长物志》乌臼条称其叶红较枫树更耐久" }
+    ],
+    "bamboo_grove": [
+      { "id": "YY-02-01", "relation": "direct", "note": "《园冶·园说》：竹坞寻幽，醉心即是" },
+      { "id": "YY-03-02", "relation": "direct", "note": "《园冶·相地》山林地：竹里通幽，松寮隐僻" },
+      { "id": "CWZ-02-038", "relation": "direct", "note": "《长物志》竹：种竹宜筑土为垄、环水为溪" },
+      { "id": "XQOJ-JS-04-003", "relation": "related", "note": "相关非专述：《闲情偶寄》此君联引「宁可食无肉，不可居无竹」" }
+    ],
+    "tree_plum": [
+      { "id": "YY-02-01", "relation": "direct", "note": "《园冶·园说》：栽梅绕屋" },
+      { "id": "YY-03-05", "relation": "direct", "note": "《园冶·相地》郊野地：屋绕梅余种竹" },
+      { "id": "YY-04-01", "relation": "direct", "note": "《园冶·立基》：锄岭栽梅" }
+    ],
+    "tree_magnolia": [
+      { "id": "CWZ-02-002", "relation": "direct", "note": "《长物志》玉兰：宜种厅事前，对列数株，花时如玉圃琼林" }
+    ],
+    "tree_osmanthus": [
+      { "id": "CWZ-02-029", "relation": "direct", "note": "《长物志》桂：丛桂开时真称香窟，宜辟地二亩取各种并植" }
+    ],
+    "plant_banana": [
+      { "id": "YY-02-04", "relation": "direct", "note": "《园冶·园说》：夜雨芭蕉，似杂鲛人之泣泪" },
+      { "id": "YY-13-03", "relation": "direct", "note": "《园冶·借景》：半窗碧隐蕉桐，环堵翠延萝薜" }
+    ],
+    "lotus_pond": [
+      { "id": "YY-04-01", "relation": "direct", "note": "《园冶·立基》：遥遥十里荷风，递香幽室" },
+      { "id": "YY-13-04", "relation": "direct", "note": "《园冶·借景》：池荷香绾" },
+      { "id": "CWZ-03-001", "relation": "direct", "note": "《长物志》广池：池傍植垂柳…植藕花，削竹为栏勿令蔓衍" }
+    ]
+  }
+}

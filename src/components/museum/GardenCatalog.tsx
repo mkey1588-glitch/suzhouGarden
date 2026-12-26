@@ -28,6 +28,7 @@ import type {
   SpatialArchetype,
 } from '../../types/garden';
 import { DossierSlideOver } from '../dossier/EncyclopediaDossier';
+import { GardenKbBadge } from '../dossier/KnowledgeCitation';
 import { GardenTimeline } from './GardenTimeline';
 import { SuzhouGeoAtlas } from './SuzhouGeoAtlas';
 
@@ -241,6 +242,8 @@ export const GardenCatalog: React.FC = () => {
                 <span className="rounded bg-[#4D6E59]/10 px-1.5 py-0.5 text-[10px] text-[#355542]">
                   {garden.openStatus}
                 </span>
+                {/* F3c：知识库关联徽标（原典原文 + 编目关联 + 编述层，去重合计；悬停见细分） */}
+                <GardenKbBadge gardenName={garden.name} />
               </div>
 
               <button

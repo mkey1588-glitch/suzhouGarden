@@ -25,6 +25,7 @@ import type {
   CraftCategory,
   RockeryPrincipleCategory,
 } from '../../types/compendium';
+import { CitationQuote } from './CitationQuote';
 import { LatticeSvgGallery } from './LatticeSvgGallery';
 import { PavingSvgGallery } from './PavingSvgGallery';
 
@@ -688,9 +689,12 @@ export const CompendiumView: React.FC = () => {
                           {typ.pinyin}
                         </span>
                       </div>
-                      <blockquote className="mt-2 border-l-2 border-[#A9382C] pl-2.5 font-serif-sc text-xs italic leading-5 text-[#7A342B]">
-                        {typ.classicalQuote}
-                      </blockquote>
+                      <CitationQuote
+                        itemId={typ.id}
+                        raw={typ.classicalQuote}
+                        className="mt-2"
+                        fallbackClassName="border-l-2 border-[#A9382C] pl-2.5 font-serif-sc text-xs italic leading-5 text-[#7A342B]"
+                      />
                     </div>
                     <div className="mt-3 flex flex-wrap gap-1.5">
                       {typ.roofForms.map((rf) => (
@@ -862,9 +866,11 @@ export const CompendiumView: React.FC = () => {
                       {item.title}
                     </h3>
                     {item.classicalQuote && (
-                      <blockquote className="border-l-2 border-[#B88B4A] pl-3 font-serif-sc text-xs italic leading-6 text-[#7A5722]">
-                        {item.classicalQuote}
-                      </blockquote>
+                      <CitationQuote
+                        itemId={item.id}
+                        raw={item.classicalQuote}
+                        fallbackClassName="border-l-2 border-[#B88B4A] pl-3 font-serif-sc text-xs italic leading-6 text-[#7A5722]"
+                      />
                     )}
                     <p className="text-sm leading-7 text-[#2E3A42]/90">
                       {item.description}
@@ -1047,9 +1053,11 @@ export const CompendiumView: React.FC = () => {
                         {plant.symbolism}
                       </div>
 
-                      <blockquote className="border-l-2 border-[#B88B4A] pl-2.5 font-serif-sc text-xs italic leading-6 text-[#6E5225]">
-                        {plant.literaryReference}
-                      </blockquote>
+                      <CitationQuote
+                        itemId={plant.id}
+                        raw={plant.literaryReference}
+                        fallbackClassName="border-l-2 border-[#B88B4A] pl-2.5 font-serif-sc text-xs italic leading-6 text-[#6E5225]"
+                      />
 
                       <p className="text-xs leading-6 text-[#2E3A42]/85">
                         <span className="font-medium text-[#181F26]">配植法式：</span>
@@ -1098,9 +1106,12 @@ export const CompendiumView: React.FC = () => {
                           {tech.pinyin}
                         </span>
                       </div>
-                      <p className="mt-2 font-serif-sc text-sm font-medium text-[#7A342B]">
-                        「{tech.classicalPrinciple}」
-                      </p>
+                      <CitationQuote
+                        itemId={tech.id}
+                        raw={tech.classicalPrinciple}
+                        className="mt-2"
+                        fallbackClassName="border-l-2 border-[#B88B4A] pl-2.5 font-serif-sc text-sm font-medium text-[#7A342B]"
+                      />
                     </div>
                     <Compass className="h-5 w-5 shrink-0 text-[#B88B4A]" />
                   </div>

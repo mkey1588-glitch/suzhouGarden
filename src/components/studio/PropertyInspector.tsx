@@ -17,6 +17,14 @@ import {
   X,
 } from 'lucide-react';
 import { ELEMENT_CATALOG_BY_KIND } from '../../engine/elementCatalog';
+import { LATTICE_MOTIFS } from '../../data/compendium';
+import {
+  ANATOMY_KB_MAP,
+  KB_VIEW_ENTRY_TITLES,
+  KB_VIEW_TEXTS,
+  MOTIF_KB_MAP,
+  STUDIO_QUOTES,
+} from '../../data/kb.views.generated';
 import type {
   GardenBlueprint,
   GardenDesignMetrics,
@@ -25,6 +33,7 @@ import type {
   RoofStyle,
   TimberFinish,
 } from '../../types/blueprint';
+import { KbAnchorDisclosure } from '../dossier/KbRefList';
 
 export type InspectorTab = 'inspector' | 'metrics';
 
@@ -660,6 +669,46 @@ export const PropertyInspector: React.FC<PropertyInspectorProps> = ({
                           );
                         })}
                       </div>
+                      {/* F4：当前漏窗纹样的寓意（本库编述）与知识库原文 / 图式锚点 */}
+                      {(() => {
+                        const currentKey =
+                          selectedElement.latticePattern ??
+                          catalogMeta?.defaultLatticePattern ??
+                          'ice_crack';
+                        const motifId = `lattice-${currentKey.replace(/_/g, '-')}`;
+                        const motif = LATTICE_MOTIFS.find((m) => m.id === motifId);
+                        if (!motif) return null;
+                        const anchors = MOTIF_KB_MAP.lattice[motifId] ?? [];
+                        return (
+                          <div className="mt-2 rounded-lg border border-[#2E3A42]/12 bg-[#FBF9F4] p-2">
+                            <div className="flex flex-wrap items-center gap-1.5">
+                              <span className="font-serif-sc text-[11px] font-semibold text-[#181F26]">
+                                {motif.name}
+                              </span>
+                              <span className="rounded bg-[#4D6E59]/12 px-1 py-px text-[9px] leading-4 text-[#355542]">
+                                {motif.category}
+                              </span>
+                              <span className="text-[9px] leading-4 text-[#6E787B]">
+                                寓意（本库编述）
+                              </span>
+                            </div>
+                            <p className="mt-1 text-[10px] leading-4 text-[#2E3A42]/90">
+                              {motif.symbolism}
+                            </p>
+                            {anchors.length > 0 ? (
+                              <KbAnchorDisclosure
+                                refs={anchors}
+                                label="原文 / 图式锚点"
+                                className="mt-1.5"
+                              />
+                            ) : (
+                              <p className="mt-1.5 text-[10px] leading-4 text-[#6E787B]">
+                                知识库暂无对应原文锚点（寓意为本库编述）
+                              </p>
+                            )}
+                          </div>
+                        );
+                      })()}
                     </div>
                   )}
                 </section>
@@ -709,6 +758,12 @@ export const PropertyInspector: React.FC<PropertyInspectorProps> = ({
                       </dl>
                     );
                   })()}
+                  {/* F4：所选构件的知识库原文 / 图式锚点（未映射形制如石舫不显示） */}
+                  <KbAnchorDisclosure
+                    refs={ANATOMY_KB_MAP.kinds[selectedElement.kind] ?? []}
+                    label={`构件古典依据 · ${catalogMeta?.name ?? selectedElement.kind}`}
+                    className="mt-2"
+                  />
                 </section>
               </>
             )}
@@ -995,6 +1050,63 @@ export const PropertyInspector: React.FC<PropertyInspectorProps> = ({
                 </div>
               ))}
             </div>
+          </section>
+
+          <div className="lattice-divider" />
+
+          {/* F4：《园冶》评语卡 —— 经典原文对照（仅展示，不改动六维评分与上方评语） */}
+          <section className="space-y-2" aria-label="《园冶》评语卡">
+            <div className="flex items-center justify-between">
+              <div className="flex items-center gap-1.5 font-serif-sc text-xs font-semibold text-[#181F26]">
+                <ScrollText className="h-3.5 w-3.5 text-[#B88B4A]" />
+                <span>《园冶》评语卡</span>
+              </div>
+              <span className="text-[10px] text-[#6E787B]">原文对照 · 不改动评分</span>
+            </div>
+            <div className="space-y-2">
+              {STUDIO_QUOTES.map((q) => {
+                const title = KB_VIEW_ENTRY_TITLES[q.entryId] ?? q.entryId;
+                const text = KB_VIEW_TEXTS[q.entryId] ?? '';
+                return (
+                  <details
+                    key={q.entryId}
+                    className="rounded-lg border border-[#B88B4A]/30 bg-[#FBF9F4] open:bg-white/70"
+                  >
+                    <summary className="flex min-h-6 cursor-pointer select-none flex-wrap items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-[11px] leading-5 hover:bg-[#F6F2E9]">
+                      <span className="shrink-0 rounded border border-[#B88B4A]/45 bg-[#B88B4A]/12 px-1.5 py-px text-[10px] font-medium leading-4 text-[#7A5722]">
+                        《园冶》原文
+                      </span>
+                      <span className="min-w-0 flex-1 font-serif-sc text-xs font-semibold text-[#181F26]">
+                        {q.note}
+                      </span>
+                      <span className="shrink-0 font-mono text-[10px] text-[#6E787B]">
+                        {q.entryId}
+                      </span>
+                    </summary>
+                    <div className="border-t border-[#B88B4A]/20 px-2.5 py-2">
+                      <p className="text-[10px] leading-4 text-[#6E787B]">{title}</p>
+                      {text ? (
+                        <>
+                          <p className="mt-1 whitespace-pre-wrap font-serif-sc text-xs leading-6 text-[#181F26]">
+                            {text}
+                          </p>
+                          <p className="mt-1 text-[10px] leading-4 text-[#6E787B]">
+                            KB 原文（库内录入原样，繁体；未作校勘转写）
+                          </p>
+                        </>
+                      ) : (
+                        <p className="mt-1 text-[11px] leading-5 text-[#6E787B]">
+                          该条目已收入知识库，本页未内嵌全文。
+                        </p>
+                      )}
+                    </div>
+                  </details>
+                );
+              })}
+            </div>
+            <p className="text-[10px] leading-4 text-[#6E787B]">
+              评语卡仅作经典原文对照，不参与上方六维评分与评语生成。
+            </p>
           </section>
         </div>
       )}

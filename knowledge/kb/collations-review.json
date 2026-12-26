@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0.0",
+  "description": "对校记录（collations.json）抽检审读输入（人工维护）：由 knowledge/kb/tools/collate-open.mjs 合并为各 collation 记录的 manual_review 字段；不修改主本，不改动对校快照与对校算法。审读者为 AI 助手（只读复算探针 + 逐条人工审读），非人类文献校勘专家。",
+  "reviewed_on": "2026-12-26",
+  "reviewer": "AI 助手（当前会话；只读复算 + 逐条人工审读）",
+  "method": "先以只读探针在 /tmp 副本复算：COL-001 条目标题对齐与全部差异块的规模分布；COL-002 全部 23 行指标与结论所引异文；COL-003 全文差异块。再逐条人工审读：COL-001 的 27 条 content 对齐、3 条 contain、1 条全同、114 条有异中的随机 12 条与最低 Dice 条目、未对齐项；COL-002 23 行指标与结论所引 4 处异文；COL-003 6 处差异块逐字对照原文。未改动主本、快照或 collate-open 算法。",
+  "verdict_values": ["pass", "pass_with_caveats", "fail"],
+  "reviews": {
+    "COL-001": {
+      "col_id": "COL-001",
+      "verdict": "pass",
+      "scope": "复算 stats；逐条审读 27 条 content 对齐 + 3 条 contain 对齐 + 1 条全同 + 114 条有异中的随机 12 条与最低 Dice 条目；核对 3 条 main_unmatched 与 1 条 snapshot_unmatched",
+      "recomputed": {
+        "main_entries": 118,
+        "snapshot_sections": 116,
+        "matched": 115,
+        "matched_exact": 85,
+        "matched_contain": 3,
+        "matched_content_similarity": 27,
+        "identical_after_norm": 1,
+        "differing": 114,
+        "avg_dice": 0.804,
+        "avg_lcs_ratio": 0.337,
+        "diff_rows_with_hunks": 114,
+        "diff_block_total": 1026,
+        "diff_block_len_1": 796,
+        "diff_block_len_2": 143,
+        "diff_block_len_3_4": 48,
+        "diff_block_len_5_8": 24,
+        "diff_block_len_9_plus": 15,
+        "entries_with_block_ge_5": 23,
+        "main_unmatched_ids": ["YLSP-00-001", "YLSP-03-041", "YLSP-04-001"],
+        "snapshot_unmatched": ["卷上・黄山石"]
+      },
+      "checks": [
+        "27 条 content 对齐逐条审读：均为同一石种跨版本条目（异题如 江華石→江革石、兗州石→兗石、形石→刑石、永州石→永康石、襲慶石→泰岩、蜀潭石→孰潭石、糯石→虢石、梨園石→相州石、河州石→溜州石、祈闍石→鼎州石、紫金石→夀春石、蠻溪石→辰州石、箭鏃石→肅慎氏石矢、柏子瑪瑙石→栢子瑪瑙石、方山石→黄岩石、泗石→泗州石、礜石→礬石、墨玉石→量土石、滄石→滄州石、石棋子→石碁子；4 条「又」→無為石 / 袁州石 / 韶石 / 鍾乳石；江州石→湖口石）。唯一部分对齐 YLSP-01-023 鎮江石→峴山石（主本镇江石合黄山、峴山为一条，四库本拆为黄山石〔未匹配〕+ 峴山石），与 conclusion「將鎮江石合黃山/峴山為一條」一致。",
+        "3 条 contain 对齐（太湖石→平江府太湖石、武康石→湖州武康石、蘇氏排衙石→排衙石）审读正确；1 条归一后全同（YLSP-03-006）无误。",
+        "114 条有异共 1026 个差异块：1 字 796、2 字 143、3–4 字 48、5–8 字 24、≥9 字 15；23 条含 ≥5 字差异块（最大者端石 YLSP-03-007 最大 60 字 / 49 块、鎮江石 22 字、松化石 YLSP-02-006 19 字、林慮石 YLSP-01-003 17 字、平泉石 YLSP-01-018 17 字）。抽读差异以异体/省笔字（朩、髙、逺、靣、竒、産、礲等）与短句出入为主，但少数条目有整句级出入（松化石、端石、鍾乳、林慮石、平泉石、無為軍石、靈璧石、玉山石等）。",
+        "main_unmatched 3 条（序 YLSP-00-001、縐雲石記 YLSP-03-041、跋 YLSP-04-001）与 snapshot_unmatched 1 条（卷上・黄山石）属实：四库本快照无序、跋、縐雲石記；四库本有黄山石而主本并入鎮江石。",
+        "主本 4 条「又」子条（YLSP-01-006、01-017、01-043、03-022）在四库本均无独立标题，与 conclusion「說郛本多『又』子條」一致。"
+      ],
+      "findings": [
+        "旧 conclusion「差異以異體/省筆字與個別字句為主」基本成立但偏轻描淡写：已由生成器在 conclusion 补入差异块统计（114 条共 1026 块；23 条含 ≥5 字差异块）与「含整句级出入」说明。",
+        "YLSP-01-023 鎮江石 与四库本 峴山石 为部分对齐（四库本 黄山石 未匹配），既有 conclusion 已说明；无需改判。"
+      ],
+      "residual_risk": "未逐条通读全部 114 条有异条目（抽读随机 12 条 + 最低 Dice 条目）；启发式 content 对齐仍存在「同石异题」误配的理论可能；若用于引文校改，须逐条对照原刊扫描。"
+    },
+    "COL-002": {
+      "col_id": "COL-002",
+      "verdict": "pass",
+      "scope": "复算 23 行指标；核对 conclusion 所引异文逐字；核对四库本卷首提要",
+      "recomputed": {
+        "main_entries": 23,
+        "matched": 23,
+        "identical_after_norm": 0,
+        "differing": 23,
+        "avg_dice": 0.908,
+        "dice_min": 0.843,
+        "dice_max": 0.961
+      },
+      "checks": [
+        "23 行逐行复算一致：0 条归一后全同，Dice 0.843–0.961、均值 0.908。",
+        "論曰「予故嘗曰洛陽之盛衰者／予故曰洛陽之盛衰者」「予故曰園圃之廢興／予故嘗曰園圃之廢興」先後互易属实（diff hunks：论曰/∅、已/巳、尝/∅、所/邸）；「千有餘所／千有餘邸」属实。",
+        "陳瑗跋「集為一編／為一編」「奉祠／奉祀」「視蜀猶邇封也／視蜀猶爾封也」逐字核对属实（diff hunks：远/逺、集/∅、祠/祀、高/髙）。",
+        "四库本冠首含「欽定四庫全書 史部十一 洛陽名園記 …提要」属实；23 段按原序首句、19 园名、論曰、邵博記首句、陳瑗跋首句顺序锚定，锚点缺失即抛错。"
+      ],
+      "findings": [
+        "未发现错配、错引或统计不一致。"
+      ],
+      "residual_risk": "未逐字复核全部 23 行的每一处异文（仅做指标复算与 conclusion 所引异文核对）。"
+    },
+    "COL-003": {
+      "col_id": "COL-003",
+      "verdict": "pass",
+      "scope": "复算 298 vs 303 字、Dice / LCS 与 6 处差异块；逐处对照原文",
+      "recomputed": {
+        "main_cjk_chars": 298,
+        "snapshot_cjk_chars": 303,
+        "dice": 0.965,
+        "lcs": 115,
+        "identical_after_norm": 0,
+        "diff_hunk_count": 6
+      },
+      "checks": [
+        "复算一致：主本 2 条合并 298 字 vs 《震川先生集》卷十五本 303 字，Dice 0.965，LCS 115，差异块 6 处。",
+        "6 处差异块（∅/之、∅/南、南/海、巿/市、∅/之后、∅/其）与 conclusion 所列一致；逐处回查原文成立（含「治園於子城之西南」卷十五本作「治南園於子城之西南」及「巿→市」）。",
+        "卷十五快照取「滄浪亭記」独立标题行至下一短标题行之间正文，其余 30 篇 transclusion 不参与比对（与 snapshots_scope_note 一致）。"
+      ],
+      "findings": [
+        "未发现错配、错引或统计不一致。"
+      ],
+      "residual_risk": "仅单篇短文本（约 300 字）比对，差异块已全部列出。"
+    }
+  }
+}

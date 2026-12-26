@@ -26,6 +26,11 @@ import {
   type OfficialLandmarkItem,
 } from '../../data/officialLandmarks';
 import { useMuseumStore } from '../../store/museumStore';
+import {
+  GardenKnowledgeBasis,
+  LandmarkCitationNote,
+  getLandmarkOriginalRefs,
+} from './KnowledgeCitation';
 import type { GardenBlueprint } from '../../types/blueprint';
 import type { GardenDossier, GardenEra, GardenRecord } from '../../types/garden';
 
@@ -320,13 +325,16 @@ const FidelityReferencePanel: React.FC<{
                 {/* Landmark Pills */}
                 <div className="flex flex-wrap gap-1.5">
                   {landmarkChecks.items.map(({ landmark, matched, via }) => {
+                    const classicRefs = getLandmarkOriginalRefs(garden.id, landmark.name);
+                    const classicNote =
+                      classicRefs.length > 0 ? `（有古典出处：${classicRefs.join('、')}，见下方）` : '';
                     const tooltipText = `${landmark.zone ? `${landmark.zone} · ` : ''}${landmark.name}${
                       blueprint
                         ? matched && via
                           ? `（已匹配 ${via}）`
                           : '（当前缩尺模型暂未单列）'
                         : ''
-                    }`;
+                    }${classicNote}`;
 
                     if (blueprint && matched && onViewStructureIn3D) {
                       return (
@@ -339,6 +347,11 @@ const FidelityReferencePanel: React.FC<{
                         >
                           <CheckCircle2 className="h-3 w-3 shrink-0" />
                           <span>{landmark.name}</span>
+                          {classicRefs.length > 0 && (
+                            <span className="rounded bg-[#A9382C]/12 px-1 text-[10px] font-medium leading-4 text-[#7A342B]">
+                              古典出处
+                            </span>
+                          )}
                         </button>
                       );
                     }
@@ -359,10 +372,18 @@ const FidelityReferencePanel: React.FC<{
                           <Circle className="h-3 w-3 shrink-0 opacity-60" />
                         )}
                         <span>{landmark.name}</span>
+                        {classicRefs.length > 0 && (
+                          <span className="rounded bg-[#A9382C]/12 px-1 text-[10px] font-medium leading-4 text-[#7A342B]">
+                            古典出处
+                          </span>
+                        )}
                       </span>
                     );
                   })}
                 </div>
+
+                {/* 知识库古典出处（仅原典原文直述景点；当前 118 处景点中仅沧浪亭有） */}
+                <LandmarkCitationNote gardenId={garden.id} landmarks={landmarkChecks.items.map((it) => it.landmark)} />
               </div>
 
               {/* Official Source & Area Note Footnote */}
@@ -571,12 +592,15 @@ export const EncyclopediaDossier: React.FC<EncyclopediaDossierProps> = ({
     <div className={compact ? 'space-y-4' : 'mx-auto max-w-[1260px] space-y-6'}>
       {/* In compact side-by-side drawer, surface Real-Photo Reference & Landmark Checklist immediately at the top */}
       {compact && (
-        <FidelityReferencePanel
-          garden={garden}
-          blueprint={blueprint}
-          compact={true}
-          onViewStructureIn3D={onViewStructureIn3D}
-        />
+        <>
+          <FidelityReferencePanel
+            garden={garden}
+            blueprint={blueprint}
+            compact={true}
+            onViewStructureIn3D={onViewStructureIn3D}
+          />
+          <GardenKnowledgeBasis gardenName={garden.name} compact />
+        </>
       )}
 
       {/* Monograph Title Banner */}
@@ -714,6 +738,9 @@ export const EncyclopediaDossier: React.FC<EncyclopediaDossierProps> = ({
           onViewStructureIn3D={onViewStructureIn3D}
         />
       )}
+
+      {/* 知识库「古典依据」（仅 GARDEN_KB_LINKS 有记录的园林渲染） */}
+      {!compact && <GardenKnowledgeBasis gardenName={garden.name} />}
 
       {/* Chapter Navigation Bar */}
       <div className="sticky top-0 z-20 rounded-xl border border-[#2E3A42]/14 bg-[#F6F2E9]/95 p-2 backdrop-blur-md">

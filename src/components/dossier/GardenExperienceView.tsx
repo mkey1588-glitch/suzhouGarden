@@ -36,6 +36,10 @@ import { HERITAGE_NINE } from '../../data';
 import { GardenViewport } from '../../engine/GardenViewport';
 import { generateBlueprintForGarden } from '../../engine/blueprintGenerator';
 import { ELEMENT_CATALOG_BY_KIND } from '../../engine/elementCatalog';
+import {
+  KB_VIEW_ENTRY_TITLES,
+  POETIC_QUOTE_SOURCES,
+} from '../../data/kb.views.generated';
 import { gardenSoundscape } from '../../engine/soundscape';
 import {
   useMuseumStore,
@@ -300,6 +304,11 @@ export const GardenExperienceView: React.FC = () => {
   }, [blueprint, garden]);
 
   const activeViewpoint = viewpoints[activeViewpointIndex] ?? viewpoints[0] ?? null;
+
+  // F3b：机位 poeticQuote → KB 出处（仅可核命中；未命中/未登记则 undefined，不显示出处行）
+  const activeQuoteSource = activeViewpoint?.poeticQuote
+    ? POETIC_QUOTE_SOURCES[activeViewpoint.poeticQuote]
+    : undefined;
 
   const selectedElement: GardenElement | null = useMemo(() => {
     if (!blueprint || !deconstruct.selectedElementId) return null;
@@ -1089,6 +1098,17 @@ export const GardenExperienceView: React.FC = () => {
                         ? `「${activeViewpoint.poeticQuote}」 — ${activeViewpoint.description}`
                         : activeViewpoint?.description}
                     </p>
+                    {activeQuoteSource && (
+                      <p className="mt-0.5 line-clamp-1 text-[10px] leading-4 text-[#E5B977]/90">
+                        出处：
+                        {KB_VIEW_ENTRY_TITLES[activeQuoteSource.entryId] ??
+                          activeQuoteSource.entryId}
+                        <span className="ml-1 font-mono">
+                          {activeQuoteSource.entryId}
+                        </span>
+                        {activeQuoteSource.note ? ` · ${activeQuoteSource.note}` : ''}
+                      </p>
+                    )}
                   </div>
 
                   {/* Prev / Auto-Tour Play-Pause / Next */}

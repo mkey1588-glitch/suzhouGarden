@@ -1,0 +1,583 @@
+{
+  "coverage_counts": {
+    "edition-note": 2,
+    "outline-only": 31,
+    "public-source": 19
+  },
+  "generated_from": "knowledge/sources/yuandao/sections.json",
+  "sections": [
+    {
+      "chapter": "卷首",
+      "chapter_no": 0,
+      "coverage": "edition-note",
+      "id": "YD-00-01",
+      "title": "再版前言",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "卷首",
+      "chapter_no": 0,
+      "coverage": "public-source",
+      "id": "YD-00-02",
+      "title": "引言",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "中国文人的家园",
+      "chapter_no": 1,
+      "coverage": "public-source",
+      "id": "YD-01-01",
+      "title": "崇尚物质生活的“隐居”地",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "中国文人的家园",
+      "chapter_no": 1,
+      "coverage": "public-source",
+      "id": "YD-01-02",
+      "title": "复杂心结的寓所",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "中国文人的家园",
+      "chapter_no": 1,
+      "coverage": "public-source",
+      "id": "YD-01-03",
+      "title": "自励自慰的精神乐土",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "中国文人的家园",
+      "chapter_no": 1,
+      "coverage": "public-source",
+      "id": "YD-01-04",
+      "title": "无奈的生命归宿点",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "苏州园林艺术",
+      "chapter_no": 2,
+      "coverage": "public-source",
+      "id": "YD-02-01",
+      "title": "苏州园林的环境条件",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "苏州园林艺术",
+      "chapter_no": 2,
+      "coverage": "public-source",
+      "id": "YD-02-02",
+      "title": "苏州园林甲江南",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "苏州园林艺术",
+      "chapter_no": 2,
+      "coverage": "public-source",
+      "id": "YD-02-03",
+      "title": "苏州园林的艺术气质",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "苏州园林艺术",
+      "chapter_no": 2,
+      "coverage": "outline-only",
+      "id": "YD-02-04",
+      "title": "苏州园林艺术的表现",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "苏州园林艺术",
+      "chapter_no": 2,
+      "coverage": "public-source",
+      "id": "YD-02-05",
+      "title": "苏州园林题名的涵义",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "园林建筑纹样涵义的发生",
+      "chapter_no": 3,
+      "coverage": "outline-only",
+      "id": "YD-03-01",
+      "title": "具象纹样",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "园林建筑纹样涵义的发生",
+      "chapter_no": 3,
+      "coverage": "outline-only",
+      "id": "YD-03-02",
+      "title": "抽象纹样",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "园林建筑纹样涵义的发生",
+      "chapter_no": 3,
+      "coverage": "outline-only",
+      "id": "YD-03-03",
+      "title": "文字",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "室外装饰装修的文化涵义",
+      "chapter_no": 4,
+      "coverage": "outline-only",
+      "id": "YD-04-01",
+      "title": "窗",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "室外装饰装修的文化涵义",
+      "chapter_no": 4,
+      "coverage": "outline-only",
+      "id": "YD-04-02",
+      "title": "栏杆",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "室外装饰装修的文化涵义",
+      "chapter_no": 4,
+      "coverage": "outline-only",
+      "id": "YD-04-03",
+      "title": "鹅颈椅",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "室外装饰装修的文化涵义",
+      "chapter_no": 4,
+      "coverage": "outline-only",
+      "id": "YD-04-04",
+      "title": "挂落",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "室外装饰装修的文化涵义",
+      "chapter_no": 4,
+      "coverage": "outline-only",
+      "id": "YD-04-05",
+      "title": "墙面",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "室外装饰装修的文化涵义",
+      "chapter_no": 4,
+      "coverage": "outline-only",
+      "id": "YD-04-06",
+      "title": "脊饰",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "室外装饰装修的文化涵义",
+      "chapter_no": 4,
+      "coverage": "outline-only",
+      "id": "YD-04-07",
+      "title": "瓦当",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "室外装饰装修的文化涵义",
+      "chapter_no": 4,
+      "coverage": "outline-only",
+      "id": "YD-04-08",
+      "title": "金属构件",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "室内装饰装修及家具陈设的文化涵义",
+      "chapter_no": 5,
+      "coverage": "outline-only",
+      "id": "YD-05-01",
+      "title": "纱槅",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "室内装饰装修及家具陈设的文化涵义",
+      "chapter_no": 5,
+      "coverage": "outline-only",
+      "id": "YD-05-02",
+      "title": "罩",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "室内装饰装修及家具陈设的文化涵义",
+      "chapter_no": 5,
+      "coverage": "public-source",
+      "id": "YD-05-03",
+      "title": "家具和陈设",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "铺地纹样的文化涵义",
+      "chapter_no": 6,
+      "coverage": "outline-only",
+      "id": "YD-06-01",
+      "title": "迎祥",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "铺地纹样的文化涵义",
+      "chapter_no": 6,
+      "coverage": "outline-only",
+      "id": "YD-06-02",
+      "title": "祈福",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "铺地纹样的文化涵义",
+      "chapter_no": 6,
+      "coverage": "outline-only",
+      "id": "YD-06-03",
+      "title": "信仰",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "铺地纹样的文化涵义",
+      "chapter_no": 6,
+      "coverage": "outline-only",
+      "id": "YD-06-04",
+      "title": "文人精神",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "建筑小品的文化涵义",
+      "chapter_no": 7,
+      "coverage": "outline-only",
+      "id": "YD-07-01",
+      "title": "石雕",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "建筑小品的文化涵义",
+      "chapter_no": 7,
+      "coverage": "outline-only",
+      "id": "YD-07-02",
+      "title": "砖雕",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "建筑小品的文化涵义",
+      "chapter_no": 7,
+      "coverage": "public-source",
+      "id": "YD-07-03",
+      "title": "石桌石凳",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "建筑小品的文化涵义",
+      "chapter_no": 7,
+      "coverage": "outline-only",
+      "id": "YD-07-04",
+      "title": "平台栏杆",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "建筑小品的文化涵义",
+      "chapter_no": 7,
+      "coverage": "outline-only",
+      "id": "YD-07-05",
+      "title": "堆石",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "景点中的植物布置的文化涵义",
+      "chapter_no": 8,
+      "coverage": "public-source",
+      "id": "YD-08-01",
+      "title": "观花植物文化涵义举例",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "景点中的植物布置的文化涵义",
+      "chapter_no": 8,
+      "coverage": "public-source",
+      "id": "YD-08-02",
+      "title": "观果植物文化涵义举例",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "景点中的植物布置的文化涵义",
+      "chapter_no": 8,
+      "coverage": "public-source",
+      "id": "YD-08-03",
+      "title": "林木、荫木植物的文化涵义举例",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "景点中的植物布置的文化涵义",
+      "chapter_no": 8,
+      "coverage": "public-source",
+      "id": "YD-08-04",
+      "title": "留园景点植物布置的文化涵义",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "景点中的植物布置的文化涵义",
+      "chapter_no": 8,
+      "coverage": "public-source",
+      "id": "YD-08-05",
+      "title": "拙政园景点植物布置的文化涵义",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "景点中的植物布置的文化涵义",
+      "chapter_no": 8,
+      "coverage": "outline-only",
+      "id": "YD-08-06",
+      "title": "狮子林景点植物布置的文化涵义",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "景点中的植物布置的文化涵义",
+      "chapter_no": 8,
+      "coverage": "outline-only",
+      "id": "YD-08-07",
+      "title": "沧浪亭景点植物布置的文化涵义",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "景点布置的文化涵义",
+      "chapter_no": 9,
+      "coverage": "public-source",
+      "id": "YD-09-01",
+      "title": "拙政园景点布置中的隐居思想",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "景点布置的文化涵义",
+      "chapter_no": 9,
+      "coverage": "public-source",
+      "id": "YD-09-02",
+      "title": "留园景点布置中的隐居思想",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "景点布置的文化涵义",
+      "chapter_no": 9,
+      "coverage": "outline-only",
+      "id": "YD-09-03",
+      "title": "网师园景点布置中的隐居思想",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "景点布置的文化涵义",
+      "chapter_no": 9,
+      "coverage": "outline-only",
+      "id": "YD-09-04",
+      "title": "狮子林景点布置中的隐居思想",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "景点布置的文化涵义",
+      "chapter_no": 9,
+      "coverage": "outline-only",
+      "id": "YD-09-05",
+      "title": "狮子林景点布置中的宗教隐喻",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "景点布置的文化涵义",
+      "chapter_no": 9,
+      "coverage": "outline-only",
+      "id": "YD-09-06",
+      "title": "拙政园景点布置中的宗教隐喻",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "景点布置的文化涵义",
+      "chapter_no": 9,
+      "coverage": "public-source",
+      "id": "YD-09-07",
+      "title": "留园景点布置中的宗教隐喻",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "景点布置的文化涵义",
+      "chapter_no": 9,
+      "coverage": "outline-only",
+      "id": "YD-09-08",
+      "title": "耦园布局中的易学主题表达",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "书末",
+      "chapter_no": 10,
+      "coverage": "outline-only",
+      "id": "YD-10-01",
+      "title": "主要参考书目",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "书末",
+      "chapter_no": 10,
+      "coverage": "outline-only",
+      "id": "YD-10-02",
+      "title": "后记",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    },
+    {
+      "chapter": "2025 年新版增补",
+      "chapter_no": 10,
+      "coverage": "edition-note",
+      "id": "YD-10-03",
+      "title": "第十章 园林三境",
+      "verification": {
+        "content": "not-verified-against-book",
+        "outline": "verified-public-toc"
+      }
+    }
+  ],
+  "total": 52
+}

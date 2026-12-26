@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0.0",
+  "description": "reading-list 拓展书目（BK-*）入库状态对账表（人工维护）。build.mjs 据此回写 corpus/backlog.books.jsonl 的 status / ingested_works / ingested_coverage / ingested_note / collation_refs；未列入本表的书目保持 status=backlog（未入库）。",
+  "coverage_values": {
+    "full": "该书目对应的文本已完整入库（以 corpus/classics.* 的 work 条目为准）",
+    "partial": "仅入库该书目的部分内容（见 note 说明范围）"
+  },
+  "entries": [
+    {
+      "bk": "BK-001",
+      "status": "ingested",
+      "works": ["changwuzhi"],
+      "coverage": "full",
+      "note": "《長物志》十二卷 277 条已入库（维基文库四庫全書本，work: changwuzhi）；未校勘转录本，引用注明 verification。"
+    },
+    {
+      "bk": "BK-002",
+      "status": "ingested",
+      "works": ["xianqingouji"],
+      "coverage": "partial",
+      "note": "仅入库居室部 5 篇 40 条 + 種植部 5 篇 70 条，共 110 条（work: xianqingouji）；原书詞曲、演習、聲容、器玩、飲饌、頤養等部未入库。"
+    },
+    {
+      "bk": "BK-006",
+      "status": "ingested",
+      "works": ["yunlinshipu"],
+      "coverage": "full",
+      "note": "《雲林石譜》118 条已入库（维基文库說郛系本，Textquality 50% 未校勘，work: yunlinshipu）；四庫全書本对校见 OR-003 / COL-001，不替换主本。",
+      "collation_refs": ["OR-003"]
+    },
+    {
+      "bk": "BK-009",
+      "status": "ingested",
+      "works": ["luoyang-mingyuanji"],
+      "coverage": "full",
+      "note": "《洛陽名園記》23 条已入库（《說郛》本，序取自独立页《洛陽名園記序》，work: luoyang-mingyuanji）；四庫全書本对校见 OR-004 / COL-002，不替换主本。",
+      "collation_refs": ["OR-004"]
+    },
+    {
+      "bk": "BK-010",
+      "status": "ingested",
+      "works": ["canglangting-su", "canglangting-gui"],
+      "coverage": "full",
+      "note": "蘇舜欽《滄浪亭記》4 条（work: canglangting-su）+ 歸有光《滄浪亭記》2 条（《古文觀止》本，work: canglangting-gui）已入库；《震川先生集》卷十五本对校见 OR-005 / COL-003，不替换主本。",
+      "collation_refs": ["OR-005"]
+    },
+    {
+      "bk": "BK-013",
+      "status": "ingested",
+      "works": ["wuxing-yuanlinji"],
+      "coverage": "full",
+      "note": "《吳興園林記》36 条已入库（维基文库本，work: wuxing-yuanlinji）。"
+    }
+  ]
+}

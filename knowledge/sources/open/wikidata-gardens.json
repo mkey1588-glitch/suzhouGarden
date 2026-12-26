@@ -1,0 +1,234 @@
+{
+  "entities": [
+    {
+      "coordinates": {
+        "lat": 31.325833333333,
+        "lon": 120.62444444444
+      },
+      "description_en": "Chinese garden in Suzhou",
+      "description_zh": "园林",
+      "expected_garden": "拙政园",
+      "heritage_designation": [
+        "Q9259",
+        "Q1188574"
+      ],
+      "instance_of": [
+        "Q47692",
+        "Q10300916"
+      ],
+      "label_en": "Humble Administrator's Garden",
+      "label_zh": "拙政园",
+      "qid": "Q1076650",
+      "sitelinks": {
+        "enwiki": "Humble Administrator's Garden",
+        "zhwiki": "拙政园"
+      },
+      "url": "https://www.wikidata.org/wiki/Q1076650"
+    },
+    {
+      "coordinates": {
+        "lat": 31.31752778,
+        "lon": 120.58811111
+      },
+      "description_en": "Chinese garden in Suzhou",
+      "description_zh": null,
+      "expected_garden": "留园",
+      "heritage_designation": [
+        "Q1188574",
+        "Q43113623"
+      ],
+      "instance_of": [
+        "Q47692",
+        "Q10300916"
+      ],
+      "label_en": "Lingering Garden",
+      "label_zh": "留园",
+      "qid": "Q6553852",
+      "sitelinks": {
+        "enwiki": "Lingering Garden",
+        "zhwiki": "留园"
+      },
+      "url": "https://www.wikidata.org/wiki/Q6553852"
+    },
+    {
+      "coordinates": {
+        "lat": 31.30016667,
+        "lon": 120.62969444
+      },
+      "description_en": "part of the Classical Gardens of Suzhou, China",
+      "description_zh": null,
+      "expected_garden": "网师园",
+      "heritage_designation": [
+        "Q1188574",
+        "Q43113623"
+      ],
+      "instance_of": [
+        "Q47692",
+        "Q10300916"
+      ],
+      "label_en": "Master of the Nets Garden",
+      "label_zh": "网师园",
+      "qid": "Q1193715",
+      "sitelinks": {
+        "enwiki": "Master of the Nets Garden",
+        "zhwiki": "网师园"
+      },
+      "url": "https://www.wikidata.org/wiki/Q1193715"
+    },
+    {
+      "coordinates": {
+        "lat": 31.31316667,
+        "lon": 120.6089
+      },
+      "description_en": "part of the Classical Gardens of Suzhou, China",
+      "description_zh": null,
+      "expected_garden": "环秀山庄",
+      "heritage_designation": [
+        "Q1188574",
+        "Q43113623"
+      ],
+      "instance_of": [
+        "Q47692",
+        "Q10300916"
+      ],
+      "label_en": "Mountain Villa with Embracing Beauty",
+      "label_zh": "环秀山庄",
+      "qid": "Q6925405",
+      "sitelinks": {
+        "enwiki": "Mountain Villa with Embracing Beauty",
+        "zhwiki": "环秀山庄"
+      },
+      "url": "https://www.wikidata.org/wiki/Q6925405"
+    },
+    {
+      "coordinates": {
+        "lat": 31.29654722,
+        "lon": 120.62151667
+      },
+      "description_en": "part of the Classical Gardens of Suzhou, China",
+      "description_zh": null,
+      "expected_garden": "沧浪亭",
+      "heritage_designation": [
+        "Q1188574",
+        "Q43113623"
+      ],
+      "instance_of": [
+        "Q47692",
+        "Q10300916"
+      ],
+      "label_en": "Canglang Pavilion",
+      "label_zh": "沧浪亭",
+      "qid": "Q5600169",
+      "sitelinks": {
+        "enwiki": "Canglang Pavilion",
+        "zhwiki": "沧浪亭"
+      },
+      "url": "https://www.wikidata.org/wiki/Q5600169"
+    },
+    {
+      "coordinates": {
+        "lat": 31.32322222,
+        "lon": 120.62505556
+      },
+      "description_en": "Chinese garden in Suzhou",
+      "description_zh": "苏州古典园林",
+      "expected_garden": "狮子林",
+      "heritage_designation": [
+        "Q1188574",
+        "Q43113623"
+      ],
+      "instance_of": [
+        "Q47692",
+        "Q10300916"
+      ],
+      "label_en": "Lion Grove Garden",
+      "label_zh": "狮子林",
+      "qid": "Q6555424",
+      "sitelinks": {
+        "enwiki": "Lion Grove Garden",
+        "zhwiki": "狮子林"
+      },
+      "url": "https://www.wikidata.org/wiki/Q6555424"
+    },
+    {
+      "coordinates": {
+        "lat": 31.31525,
+        "lon": 120.60472222
+      },
+      "description_en": "part of the Classical Gardens of Suzhou, China",
+      "description_zh": null,
+      "expected_garden": "艺圃",
+      "heritage_designation": [
+        "Q1188574",
+        "Q43113623"
+      ],
+      "instance_of": [
+        "Q47692",
+        "Q10300916"
+      ],
+      "label_en": "Garden of Cultivation",
+      "label_zh": "艺圃",
+      "qid": "Q5522381",
+      "sitelinks": {
+        "enwiki": "Garden of Cultivation",
+        "zhwiki": "艺圃"
+      },
+      "url": "https://www.wikidata.org/wiki/Q5522381"
+    },
+    {
+      "coordinates": {
+        "lat": 31.31830556,
+        "lon": 120.63452778
+      },
+      "description_en": "part of the Classical Gardens of Suzhou, China",
+      "description_zh": "苏州古典园林",
+      "expected_garden": "耦园",
+      "heritage_designation": [
+        "Q1188574",
+        "Q43113623"
+      ],
+      "instance_of": [
+        "Q47692",
+        "Q10300916"
+      ],
+      "label_en": "Couple's Retreat Garden",
+      "label_zh": "耦园",
+      "qid": "Q3372384",
+      "sitelinks": {
+        "enwiki": "Couple's Retreat Garden",
+        "zhwiki": "耦园"
+      },
+      "url": "https://www.wikidata.org/wiki/Q3372384"
+    },
+    {
+      "coordinates": {
+        "lat": 31.159829,
+        "lon": 120.716123
+      },
+      "description_en": "part of the Classical Gardens of Suzhou, China",
+      "description_zh": null,
+      "expected_garden": "退思园",
+      "heritage_designation": [
+        "Q1188574",
+        "Q43113623"
+      ],
+      "instance_of": [
+        "Q47692",
+        "Q10300916"
+      ],
+      "label_en": "Retreat & Reflection Garden",
+      "label_zh": "退思园",
+      "qid": "Q2459376",
+      "sitelinks": {
+        "enwiki": "Retreat & Reflection Garden",
+        "zhwiki": "退思园"
+      },
+      "url": "https://www.wikidata.org/wiki/Q2459376"
+    }
+  ],
+  "fetched": "2026-12-22",
+  "license": "CC0-1.0",
+  "note": "九园 Wikidata 实体：标签、描述、中英文维基百科站点链接、坐标与遗产身份声明。名称为 Wikidata 当前标签，须与 108 园注册表人工对账。",
+  "schema_version": "2.0.0",
+  "source": "www.wikidata.org"
+}

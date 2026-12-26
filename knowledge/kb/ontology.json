@@ -1,0 +1,529 @@
+{
+  "kb": {
+    "layers": [
+      {
+        "code": "L0",
+        "desc": "knowledge/sources/ 下按书目存放的原文、校记、原创释义、术语与图式编目；knowledge/sources/open/ 存放开放来源原始快照（wikisource/*.wikitext + index.json + skchar-map.json、global/*.txt + index.json、collation/、wikidata-gardens.json、classics.json）",
+        "name": "原典层"
+      },
+      {
+        "code": "L1",
+        "desc": "knowledge/kb/corpus/*.jsonl：可引用的最小知识单元，带稳定 ID、来源锚点与版权状态",
+        "name": "语料层"
+      },
+      {
+        "code": "L2",
+        "desc": "knowledge/kb/index/*.json + ontology.json + sources.json + modules.json + open-sources.json：交叉引用、园名索引、模块映射、来源登记、开放资源登记",
+        "name": "知识层"
+      },
+      {
+        "code": "L3",
+        "desc": "knowledge/kb/tools/ 查询与审计 CLI；modules.json 指向 src/ 的消费点；导出物供前端与后续迭代使用",
+        "name": "应用层"
+      }
+    ],
+    "name": "中国园林·苏州园林知识库",
+    "scope": "中国园林通论框架 + 苏州古典园林专题：深度入库《园冶》（全本）、《园道》（全目录逐节，公开资料层）、中国园林总论条目，以及开放典籍层：维基文库公有领域古籍 21 部 2221 条（2026-12-26 增补《遵生八牋》选卷 5 卷 416 条：ZSBJ；2026-12-26 增补《吳門表隱》试点 5 卷 452 条：WMBY；2026-12-25 增补 7 部 638 条：范村梅譜/中吳紀聞/陶庵夢憶/揚州畫舫錄/東京夢華錄/武林舊事/洛陽伽藍記）+ 多语言公有领域全文 7 部 135 条（青空文庫《上海遊記》日文 1 部 21 条；Project Gutenberg 英文 3 部 26 条；Internet Archive OCR 法文 2 部 63 条、德文 1 部 25 条）；phase3 M1 增补：compendium 引文核验登记（citations）与园名别名/字面提及索引（garden-aliases）",
+    "slug": "china-suzhou-garden-kb",
+    "version": "2.7.0-phase3"
+  },
+  "module_codes": [
+    {
+      "code": "museum",
+      "desc": "108 园八维百科图志、四视图（图卡/舆图/时空长卷/参数矩阵）",
+      "name": "博物总览与百园全录"
+    },
+    {
+      "code": "immersion",
+      "desc": "三维空间、季相气象、借景框景机位导览词",
+      "name": "三维园林沉浸与机位导览"
+    },
+    {
+      "code": "anatomy",
+      "desc": "山水地形/叠山理石/粉墙漏窗/曲廊桥径/亭台楼阁/四时花木与单栋构造",
+      "name": "六层建筑拆解"
+    },
+    {
+      "code": "workshop",
+      "desc": "模块化造园、匾额题字、纹样选择与《园冶》营造指标评测",
+      "name": "DIY 造园工坊"
+    },
+    {
+      "code": "compendium",
+      "desc": "建筑形制、漏窗纹样、花街铺地、叠山理水、四时花木、造景十二法、香山帮技艺",
+      "name": "《园冶》营造百科图谱"
+    },
+    {
+      "code": "dossier",
+      "desc": "实景对照、世遗核心景点核验与图志抽屉",
+      "name": "对照图志与景点核验"
+    }
+  ],
+  "namespaces": [
+    {
+      "description": "YY-<篇号 00–14>-<段号 01–nn>，段号篇内连续",
+      "expected_count": 170,
+      "id_pattern": "^YY-\\d{2}-\\d{2}$",
+      "label": "《园冶》原文段",
+      "license": "public-domain",
+      "prefix": "YY",
+      "record_type": "yuanye.paragraph"
+    },
+    {
+      "description": "YYC-00（卷首序跋与总目录）至 YYC-14（自识），共 15 篇",
+      "expected_count": 15,
+      "id_pattern": "^YYC-\\d{2}$",
+      "label": "《园冶》篇目",
+      "license": "public-domain",
+      "prefix": "YYC",
+      "record_type": "yuanye.chapter"
+    },
+    {
+      "description": "按 glossary.json 既有顺序编号，释义为本库原创",
+      "expected_count": 101,
+      "id_pattern": "^YYG-\\d{3}$",
+      "label": "《园冶》术语",
+      "license": "original-cc",
+      "prefix": "YYG",
+      "record_type": "yuanye.glossary"
+    },
+    {
+      "description": "沿用 figures/catalog.json 既有主键 YYF-<篇拼音>-<序>",
+      "expected_count": 235,
+      "id_pattern": "^YYF-[a-z]+-\\d{3}$",
+      "label": "《园冶》原刊图式",
+      "license": "public-domain-scan",
+      "prefix": "YYF",
+      "record_type": "yuanye.figure"
+    },
+    {
+      "description": "YD-<章 00 卷首/01–09 正文/10 书末>-<节>；节题依据公开目录，正文知识条目为原创，未收录原书全文",
+      "expected_count": 52,
+      "id_pattern": "^YD-\\d{2}-\\d{2}$",
+      "label": "《园道》章节",
+      "license": "original-summary-of-copyrighted-work",
+      "prefix": "YD",
+      "record_type": "yuandao.section"
+    },
+    {
+      "description": "通论性框架条目（分类、地域、要素、手法、典籍谱系），每条标注核验层级",
+      "expected_count": 16,
+      "id_pattern": "^CNG-\\d{3}$",
+      "label": "中国园林总论条目",
+      "license": "original-compilation",
+      "prefix": "CNG",
+      "record_type": "general.entry"
+    },
+    {
+      "description": "由 reading-list.md 结构化而来，记录分级、版权状态、可公开获取来源与目标模块",
+      "expected_count": 41,
+      "id_pattern": "^BK-\\d{3}$",
+      "label": "拓展书目（建设路线图）",
+      "license": "metadata-only",
+      "prefix": "BK",
+      "record_type": "backlog.book"
+    },
+    {
+      "description": "从项目 src/data 抽取的园名索引副本（id/name/district/batch/era/areaSqm/heritageLevel），用于 KB 与项目数据交叉引用",
+      "expected_count": 108,
+      "id_pattern": "^(unesco|flagship|registry)-",
+      "label": "108 园注册表索引",
+      "license": "project-data",
+      "prefix": "G",
+      "record_type": "garden.record"
+    },
+    {
+      "description": "开放典籍层的 27 部作品：维基文库中文 20 部（changwuzhi / xianqingouji / yunlinshipu / luoyang-mingyuanji / wuxing-yuanlinji / canglangting-su / canglangting-gui / meihuasuo / lvyuan-conghua / fusheng-liuji / pingshi / pinghuapu / fancun-meipu / zhongwu-jiwen / taoan-mengyi / yangzhou-huafanglu / dongjing-menghualu / wulin-jiushi / luoyang-qielanji / zunsheng-bajian）＋多语言 7 部（shanghai-yuki 日文 / book-of-tea・fortune-wanderings・chambers-explanatory-discourse 英文 / attiret-lettres・watelet-jardin-chinois 法文 / gothein-gartenkunst 德文）",
+      "expected_count": 27,
+      "id_pattern": "^[a-z]+(-[a-z]+)*$",
+      "label": "开放典籍作品",
+      "license": "public-domain",
+      "prefix": "WORK",
+      "record_type": "classic.work"
+    },
+    {
+      "description": "CWZ-<卷 01–12>-<000 卷首小引 / 001.. 门类（{{SK anchor}}）>，四庫全書本 12 卷 277 条",
+      "expected_count": 277,
+      "id_pattern": "^CWZ-\\d{2}-\\d{3}$",
+      "label": "《長物志》条目",
+      "license": "public-domain",
+      "prefix": "CWZ",
+      "record_type": "classic.entry"
+    },
+    {
+      "description": "XQOJ-<JS 居室部 | ZZ 種植部>-<篇 01–05>-<条 001..>：居室部 40 条（○ 小题）、種植部 70 条（=== 植物名 ===），共 110 条",
+      "expected_count": 110,
+      "id_pattern": "^XQOJ-(JS|ZZ)-\\d{2}-\\d{3}$",
+      "label": "《閑情偶寄》条目",
+      "license": "public-domain",
+      "prefix": "XQOJ",
+      "record_type": "classic.entry"
+    },
+    {
+      "description": "YLSP-<00 序 | 01 卷上 | 02 卷中 | 03 卷下 | 04 跋>-<条 001..>：序 1 + 45 + 30 + 41 + 跋 1 = 118 条",
+      "expected_count": 118,
+      "id_pattern": "^YLSP-\\d{2}-\\d{3}$",
+      "label": "《雲林石譜》条目",
+      "license": "public-domain",
+      "prefix": "YLSP",
+      "record_type": "classic.entry"
+    },
+    {
+      "description": "GR-<lymyj 洛陽名園記 | wxylj 吳興園林記 | cltsq 滄浪亭記·蘇舜欽 | cltgy 滄浪亭記·歸有光 | mhs 梅花墅記>-<条 001..>，共 72 条",
+      "expected_count": 72,
+      "id_pattern": "^GR-[a-z]+-\\d{3}$",
+      "label": "園記五篇条目",
+      "license": "public-domain",
+      "prefix": "GR",
+      "record_type": "classic.entry"
+    },
+    {
+      "description": "LYCH-<001..057>：卷二十〈園林〉57 条（56 处园林条目 + 卷末〈造園〉总论）；Textquality 0%，条目 verification B（未校勘底本）",
+      "expected_count": 57,
+      "id_pattern": "^LYCH-\\d{3}$",
+      "label": "《履園叢話》条目",
+      "license": "public-domain",
+      "prefix": "LYCH",
+      "record_type": "classic.entry"
+    },
+    {
+      "description": "FSLJ-<02 卷二 閑情記趣 | 04 卷四 浪遊記快>-<001..>：卷二 17 段 + 卷四 42 段 = 59 条（原页无小标题，按空行分段，每段一条）",
+      "expected_count": 59,
+      "id_pattern": "^FSLJ-0[24]-\\d{3}$",
+      "label": "《浮生六記》条目",
+      "license": "public-domain",
+      "prefix": "FSLJ",
+      "record_type": "classic.entry"
+    },
+    {
+      "description": "PS-001 小序（拟题）+ PS-002..013 十二节（花目、品第、器具、擇水、宜稱、屏俗、花祟、洗沐、使令、好事、清賞、監戒），共 13 条",
+      "expected_count": 13,
+      "id_pattern": "^PS-\\d{3}$",
+      "label": "《瓶史》条目",
+      "license": "public-domain",
+      "prefix": "PS",
+      "record_type": "classic.entry"
+    },
+    {
+      "description": "PH-001 小引（拟题）+ PH-002..009 品瓶、品花（依文意析出拟题）、折枝、插貯、滋養、事宜、花忌、護瓶，共 9 条",
+      "expected_count": 9,
+      "id_pattern": "^PH-\\d{3}$",
+      "label": "《瓶花譜》条目",
+      "license": "public-domain",
+      "prefix": "PH",
+      "record_type": "classic.entry"
+    },
+    {
+      "description": "knowledge/kb/open-sources.json：古籍文本 / 数据集 / 网站 / 开源仓库登记（status 四态 ingested / queued / linked / evaluated-not-adopted；当前 22 项：OR-001 维基文库、OR-002 Wikidata、OR-003..006 对校/评估、OR-007..019 网站与仓库、OR-020 青空文庫、OR-021 Project Gutenberg、OR-022 Internet Archive）",
+      "expected_count": 22,
+      "id_pattern": "^OR-\\d{3}$",
+      "label": "开放资源登记",
+      "license": "metadata-only",
+      "prefix": "OR",
+      "record_type": "open.resource"
+    },
+    {
+      "description": "CIT-<序号>：compendium 引文型字段的核验登记（knowledge/kb/citations.json）；status ∈ verbatim|partial|adapted|editorial|unresolved，segments 逐段锚定 KB 条目",
+      "expected_count": 47,
+      "id_pattern": "^CIT-\\d{3}$",
+      "label": "引文核验记录",
+      "license": "metadata-only",
+      "prefix": "CIT",
+      "record_type": "citation.record"
+    },
+    {
+      "description": "FCMP-001 自序（拟题）+ FCMP-002..013 十二品（江梅、早梅…）+ FCMP-014 後序；14 条。",
+      "expected_count": 14,
+      "id_pattern": "^FCMP-\\d{3}$",
+      "label": "《范村梅譜》条目",
+      "license": "public-domain",
+      "prefix": "FCMP",
+      "record_type": "classic.entry"
+    },
+    {
+      "description": "ZWJW-00-001 自序；ZWJW-01..06-<001..> 卷一至卷六逐则（卷页 Textquality 50%）；222 条。",
+      "expected_count": 222,
+      "id_pattern": "^ZWJW-0[0-6]-\\d{3}$",
+      "label": "《中吳紀聞》条目",
+      "license": "public-domain",
+      "prefix": "ZWJW",
+      "record_type": "classic.entry"
+    },
+    {
+      "description": "TAMY-00-001 夢憶序 / 00-002 陶庵夢憶序 / 01..08 卷一至卷八逐则（卷三〈湖心亭看雪〉取独立页四段）/ 09-001..004 補遺 / 10-001 伍崇曜跋；130 条。",
+      "expected_count": 130,
+      "id_pattern": "^TAMY-(0\\d|10)-\\d{3}$",
+      "label": "《陶庵夢憶》条目",
+      "license": "public-domain",
+      "prefix": "TAMY",
+      "record_type": "classic.entry"
+    },
+    {
+      "description": "YZHF-00-001..003 袁枚序/阮元序/自序；YZHF-01..18 卷一至卷十八逐段；含 {{PUA}} 私有区字符 28 处以 〓 占位并记码位（pua_placeholders）；42 条。",
+      "expected_count": 42,
+      "id_pattern": "^YZHF-(0\\d|1[0-8])-\\d{3}$",
+      "label": "《揚州畫舫錄》条目",
+      "license": "public-domain",
+      "prefix": "YZHF",
+      "record_type": "classic.entry"
+    },
+    {
+      "description": "DJHL-00-001 序；DJHL-01..10 卷一至卷十逐节；87 条。",
+      "expected_count": 87,
+      "id_pattern": "^DJHL-(0\\d|10)-\\d{3}$",
+      "label": "《東京夢華錄》条目",
+      "license": "public-domain",
+      "prefix": "DJHL",
+      "record_type": "classic.entry"
+    },
+    {
+      "description": "WLJS-00-001 序；WLJS-01..10 卷一至卷十逐节/逐条（卷五湖山勝概三级标题、卷九卷十逐行清单）；103 条。",
+      "expected_count": 103,
+      "id_pattern": "^WLJS-(0\\d|10)-\\d{3}$",
+      "label": "《武林舊事》条目",
+      "license": "public-domain",
+      "prefix": "WLJS",
+      "record_type": "classic.entry"
+    },
+    {
+      "description": "LYQL-00-001 序；LYQL-01..05 卷一至卷五依行首粗体寺名切节（34 寺）；40 条。",
+      "expected_count": 40,
+      "id_pattern": "^LYQL-0[0-5]-\\d{3}$",
+      "label": "《洛陽伽藍記》条目",
+      "license": "public-domain",
+      "prefix": "LYQL",
+      "record_type": "classic.entry"
+    },
+    {
+      "description": "SHYJ-01-001..21-001：青空文庫 51215 正文 21 节逐一成条；外字 16 处（2 处还原、14 处 〓 占位，见 gaiji_placeholders / gaiji_resolved）；21 条。",
+      "expected_count": 21,
+      "id_pattern": "^SHYJ-(0[1-9]|1\\d|2[01])-001$",
+      "label": "《上海遊記》条目（日文）",
+      "license": "public-domain",
+      "prefix": "SHYJ",
+      "record_type": "classic.entry"
+    },
+    {
+      "description": "BOT-01-001..07-001：Project Gutenberg #769 七章（I. The Cup of Humanity … VII. Tea-Masters）；7 条。",
+      "expected_count": 7,
+      "id_pattern": "^BOT-0[1-7]-001$",
+      "label": "The Book of Tea 条目（英文）",
+      "license": "public-domain",
+      "prefix": "BOT",
+      "record_type": "classic.entry"
+    },
+    {
+      "description": "FORT-013-000 章提要（Chapter summary）/ FORT-013-001 正文 34 段 / FORT-013-002 注 [1]；3 条。",
+      "expected_count": 3,
+      "id_pattern": "^FORT-013-00[0-2]$",
+      "label": "Fortune CHAP. XIII 条目（英文）",
+      "license": "public-domain",
+      "prefix": "FORT",
+      "record_type": "classic.entry"
+    },
+    {
+      "description": "CHAM-01-001 Preface / CHAM-02-001 Introduction / CHAM-03-001 Discourse, &c. / CHAM-04-001..013 脚注 [20]–[32]；16 条。",
+      "expected_count": 16,
+      "id_pattern": "^CHAM-(0[1-3]-001|04-\\d{3})$",
+      "label": "An Explanatory Discourse 条目（英文）",
+      "license": "public-domain",
+      "prefix": "CHAM",
+      "record_type": "classic.entry"
+    },
+    {
+      "description": "ATTR-001..060：Internet Archive OCR 逐段（含日期行、称呼、署名与页脚注），OCR 未校勘（verification B）；60 条。",
+      "expected_count": 60,
+      "id_pattern": "^ATTR-\\d{3}$",
+      "label": "Attiret 北京书简条目（法文）",
+      "license": "public-domain",
+      "prefix": "ATTR",
+      "record_type": "classic.entry"
+    },
+    {
+      "description": "WATEL-01-001 正文 14 段 / WATEL-02-001 Note sur l’auteur / WATEL-03-001 Remarques；OCR 未校勘（verification B）；3 条。",
+      "expected_count": 3,
+      "id_pattern": "^WATEL-0[1-3]-001$",
+      "label": "Watelet〈LE JARDIN CHINOIS〉条目（法文）",
+      "license": "public-domain",
+      "prefix": "WATEL",
+      "record_type": "classic.entry"
+    },
+    {
+      "description": "GOTH-14-001..025：China 14 条（001–014）+ Japan 11 条（015–025），heading 记页眉页码范围（S. N 或 S. N–M，推定）；OCR 未校勘（verification B）；25 条。",
+      "expected_count": 25,
+      "id_pattern": "^GOTH-14-\\d{3}$",
+      "label": "Gothein《Geschichte der Gartenkunst》第十四章条目（德文）",
+      "license": "public-domain",
+      "prefix": "GOTH",
+      "record_type": "classic.entry"
+    },
+    {
+      "description": "《遵生八牋》選卷（卷七、八、十四–十六，5 卷）条目：卷七 32 / 卷八 77 / 卷十四 30 / 卷十五 77 / 卷十六 200，共 416 条（含卷首小引 2 条，heading_source: editor）；卷七、卷十五原页无 = 标题，依原页独立行小題表逐条切分；私有区字符 12 处以 〓 占位（pua_placeholders）。",
+      "expected_count": 416,
+      "id_pattern": "^ZSBJ-(07|08|14|15|16)-\\d{3}$",
+      "label": "《遵生八牋》選卷条目",
+      "license": "public-domain",
+      "prefix": "ZSBJ",
+      "record_type": "classic.entry"
+    },
+    {
+      "description": "《吳門表隱》試點（卷一–卷五，5 卷）條目：卷一 95 / 卷二 92 / 卷三 115 / 卷四 80 / 卷五 70，共 452 條；維基文庫單頁 20 卷本（Textquality 25%，verification B），原頁無條目標題（heading: null，kind: paragraph），每卷以空行分隔的單行條目為 1 條；卷六至卷二十與卷首詩未入庫。",
+      "expected_count": 452,
+      "id_pattern": "^WMBY-0[1-5]-\\d{3}$",
+      "label": "《吳門表隱》試點條目",
+      "license": "public-domain",
+      "prefix": "WMBY",
+      "record_type": "classic.entry"
+    }
+  ],
+  "relations": [
+    {
+      "desc": "段属于篇",
+      "from": "YY",
+      "to": "YYC",
+      "type": "paragraph_in_chapter"
+    },
+    {
+      "desc": "术语释义所锚定的原典段落",
+      "from": "YYG",
+      "to": "YY",
+      "type": "term_defined_by_paragraphs"
+    },
+    {
+      "desc": "图式属于篇",
+      "from": "YYF",
+      "to": "YYC",
+      "type": "figure_in_chapter"
+    },
+    {
+      "desc": "篇的图式覆盖范围",
+      "from": "YYC",
+      "to": "YYF",
+      "type": "chapter_illustrated_by_figures"
+    },
+    {
+      "desc": "《园道》节条目对《园冶》原典段落的主题对应（编者建立的主题映射，非原书引用页码）",
+      "from": "YD",
+      "to": "YY",
+      "type": "section_cites_paragraph"
+    },
+    {
+      "desc": "《园道》节条目与原刊图式的主题对应",
+      "from": "YD",
+      "to": "YYF",
+      "type": "section_cites_figure"
+    },
+    {
+      "desc": "《园道》节条目与《园冶》术语的主题对应",
+      "from": "YD",
+      "to": "YYG",
+      "type": "section_cites_term"
+    },
+    {
+      "desc": "节条目涉及的园林（依据公开目录/作者公开文章）",
+      "from": "YD",
+      "to": "G",
+      "type": "section_mentions_garden"
+    },
+    {
+      "desc": "原典篇目的苏州实例对照表中出现的园林",
+      "from": "YY",
+      "to": "G",
+      "type": "paragraph_mentions_garden"
+    },
+    {
+      "desc": "总论条目引用的原典段落",
+      "from": "CNG",
+      "to": "YY",
+      "type": "entry_cites_paragraph"
+    },
+    {
+      "desc": "拓展书目拟赋能的项目模块",
+      "from": "BK",
+      "to": "module",
+      "type": "book_planned_for_module"
+    },
+    {
+      "desc": "任一知识单元对项目模块的赋能映射（见 modules.json）",
+      "from": "*",
+      "to": "module",
+      "type": "kb_item_maps_to_module"
+    },
+    {
+      "desc": "开放典籍条目属于某部作品（classic.entry → classic.work）",
+      "from": "*",
+      "to": "WORK",
+      "type": "entry_in_work"
+    },
+    {
+      "desc": "开放典籍作品源自 sources.json 中的来源（ws-* 维基文库 / aozora-* 青空文庫 / pg-* Project Gutenberg / ia-* Internet Archive）",
+      "from": "WORK",
+      "to": "source",
+      "type": "work_from_source"
+    },
+    {
+      "desc": "开放资源登记项已入库为作品（如 OR-001 维基文库 → 中文 20 部；OR-020 青空文庫 → shanghai-yuki；OR-021 Project Gutenberg → 英文 3 部；OR-022 Internet Archive → 法/德文 3 部）",
+      "from": "OR",
+      "to": "WORK",
+      "type": "open_resource_ingested_as"
+    },
+    {
+      "desc": "开放资源登记项对应 sources.json 的来源（如 OR-011 → suzhou-ylj-overview）",
+      "from": "OR",
+      "to": "source",
+      "type": "open_resource_documents_source"
+    },
+    {
+      "desc": "引文核验记录对应的 compendium 条目字段（target.ref + target.field）",
+      "from": "CIT",
+      "to": "compendium",
+      "type": "citation_targets_compendium_item"
+    },
+    {
+      "desc": "引文核验记录锚定的 KB 条目（kb_refs / segments[].kb_refs）",
+      "from": "CIT",
+      "to": "*",
+      "type": "citation_references_entry"
+    },
+    {
+      "desc": "园名别名归并到 108 园注册表（garden-aliases.json → garden_id）",
+      "from": "alias",
+      "to": "G",
+      "type": "alias_resolves_to_garden"
+    },
+    {
+      "desc": "语料条目原文/编述中字面出现 108 园正名或别名（index/crossrefs.json → garden_mentions_literal）",
+      "from": "*",
+      "to": "G",
+      "type": "literal_mention_of_garden"
+    }
+  ],
+  "schema_version": "2.0.0",
+  "verification_levels": [
+    {
+      "code": "A",
+      "desc": "可直接引用与展示原文",
+      "label": "原典公有领域文本（逐段校录，段号连续）"
+    },
+    {
+      "code": "B",
+      "desc": "可引用，标注为本库原创（三期 M2 起：维基文库 Textquality 0%/25% 未校勘原典文本的 work 与条目亦标 B，不视为已校勘底本，如《履園叢話》卷二十）；2026-12-25 起 Internet Archive OCR 未校勘文本（quality_flag「OCR 未校勘」，ATTR/WATEL/GOTH）同样标 B，不改 OCR 错字",
+      "label": "本库原创释义/条目（锚定原典或公开来源）"
+    },
+    {
+      "code": "C",
+      "desc": "须标注来源；不得表述为原书正文",
+      "label": "公开资料支撑的二次信息（目录、出版方简介、作者署名文章、书评）"
+    },
+    {
+      "code": "D",
+      "desc": "只作检索线索，不作原书主张",
+      "label": "主题映射/编者推断（如《园道》节 ↔《园冶》段、模块 ↔ 条目）"
+    },
+    {
+      "code": "U",
+      "desc": "必须显式标出，不得当作事实使用",
+      "label": "未核/待补（原书正文缺失、书目待核）"
+    }
+  ]
+}

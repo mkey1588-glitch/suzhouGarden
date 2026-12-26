@@ -1,0 +1,273 @@
+{
+  "schema_version": "2.0.0",
+  "updated": "2026-12-22",
+  "project": "苏州园林博览馆（SuzhouGardens）",
+  "note": "知识库 → 项目模块的映射契约。路径相对仓库根；行号/符号名以 main@1a69284 为基线，改动 src/ 前请先用 grep 复核。二期新增开放典籍层（classics：CWZ/XQOJ/YLSP/GR）与开放资源登记（open-sources.json）。",
+  "modules": [
+    {
+      "code": "museum",
+      "name": "博物总览与百园全录",
+      "views": [
+        "src/components/museum/MuseumHome.tsx",
+        "src/components/museum/GardenCatalog.tsx",
+        "src/components/museum/SuzhouGeoAtlas.tsx",
+        "src/components/museum/GardenTimeline.tsx"
+      ],
+      "data_files": [
+        "src/data/gardensUnesco.ts",
+        "src/data/gardensFlagshipClassic.ts",
+        "src/data/gardensRegistryBatch12.ts",
+        "src/data/gardensRegistryBatch34.ts",
+        "src/data/gardensRegistry.ts",
+        "src/data/index.ts"
+      ],
+      "kb_inputs": [
+        "《园冶》相地（YYC-03 / YY-03-01..07）→ 八维档案「空间格局/基址环境」的古典依据",
+        "《园冶》借景（YYC-13）→ 造景手法维度",
+        "《园道》第一、二、八、九章（YD-01/02/08/09）→ 园主文脉与心迹、题名涵义、植物象征、景点文化叙事",
+        "CNG 总论条目 → 中国园林分类与苏州定位的通论层",
+        "gardens.jsonl（108 园索引）→ 园名规范化与交叉引用",
+        "《長物志》十二卷（CWZ-01..12，室廬/花木/水石/几榻/器具等）→ 八维档案「陈设器物/空间格局」的明人清玩依据",
+        "《洛陽名園記》十九园（GR-lymyj-002..020）与《吳興園林記》三十五园（GR-wxylj-002..036）→ 宋代园林范式与园名谱系（洛阳/吴兴，非苏州，作比较参照）"
+      ],
+      "upgrade_hooks": [
+        "为 108 园八维档案补「古典依据」字段时，用 kb modules museum --json 取条目再人工编审",
+        "对应下一轮 C3「考据/文案抽查」：用 kb garden <园名> 拉出该园在本库的全部引文"
+      ]
+    },
+    {
+      "code": "immersion",
+      "name": "三维园林沉浸与机位导览",
+      "views": [
+        "src/components/dossier/GardenExperienceView.tsx",
+        "src/engine/GardenSceneEngine.ts"
+      ],
+      "kb_inputs": [
+        "相地六类（YY-03-01..07）→ 场景地形/基址 archetype 的语义依据",
+        "借景五法（YY-13-06）→ 机位导览词与视线轴线说明",
+        "四时与花木（YY-13-01..05、SEASONAL_BOTANY 14 项、YD-08）→ 季相配置与夜游/天气文案",
+        "《园道》第九章（YD-09）→ 机位导览词从「看什么」升级为「读懂园主想说什么」",
+        "《閑情偶寄》居室部「取景在借」「窗欄第二」（XQOJ-JS-02-006 等）→ 借景窗景机位导览词与「便面窗/尺幅窗/梅窗」典例",
+        "《雲林石譜》太湖石条（YLSP-01-004）→ 叠山选石纹理与产地说明"
+      ],
+      "upgrade_hooks": [
+        "导览词生成：kb get YY-13-06 / YD-09-xx 取原文+原创释义，注明出处",
+        "植物象征标签：kb search 岁寒 / 比德 / 待霜亭"
+      ]
+    },
+    {
+      "code": "anatomy",
+      "name": "六层建筑拆解",
+      "views": [
+        "src/components/dossier/DeconstructPanel.tsx",
+        "src/components/dossier/EncyclopediaDossier.tsx"
+      ],
+      "kb_inputs": [
+        "《园冶》屋宇（YYC-05，15 类形制 + 梁架/草架/重椽/磨角/地图）→ 单栋构造说明",
+        "装折（YYC-06）、栏杆（YYC-07，100 式）、门窗（YYC-08，31 图式）、墙垣（YYC-09，16 式）、铺地（YYC-10，15 式）",
+        "掇山（YYC-11）、选石（YYC-12）→ 叠山理石层与置石选材",
+        "235 幅原刊图式（YYF-*）+ 原创形制描述 → 构件比例与形制图谱",
+        "《园道》第四、五、七章（YD-04/05/07）→ 构件纹样的文化象征层",
+        "《長物志》卷一室廬（门/阶/牕/栏干/照壁/堂…，CWZ-01-001..016）与卷六几榻、卷七器具 → 单栋构件与室内陈设的古典依据",
+        "《閑情偶寄》居室部 窗欄第二 / 墻壁第三 / 聯匾第四（XQOJ-JS-02..04）→ 粉墙漏窗、界墙女墙、匾额形制与做法论"
+      ],
+      "upgrade_hooks": [
+        "构件↔图式对照：kb related YY-05-20（草架）→ 关联图式 YYF-wuyu-* 与术语 YYG-*",
+        "纹样寓意标签：kb get YD-04-01..08"
+      ]
+    },
+    {
+      "code": "workshop",
+      "name": "DIY 造园工坊",
+      "views": [
+        "src/components/studio/GardenStudioView.tsx",
+        "src/components/studio/ElementPalette.tsx",
+        "src/components/studio/PropertyInspector.tsx",
+        "src/components/studio/TemplatePickerModal.tsx"
+      ],
+      "kb_inputs": [
+        "铺地 15 式（YY-10-06..10）/ 铺地纹样 7 种（PAVING_PATTERNS）→ 铺地笔刷与寓意反馈",
+        "门窗/漏窗 31 图式（YY-08）/ 漏窗纹样 10 种（LATTICE_MOTIFS）→ 粉墙漏窗模块",
+        "建筑 15 形制（YY-05）→ 35 类苏作模块的命名与说明",
+        "《园道》第三、六章（YD-03/06 迎祥·祈福·信仰·文人精神）→ 工坊选择纹样/铺地时的文化寓意提示",
+        "《园冶》兴造论「因借体宜」、园说「虽由人作，宛自天开」（YY-01、YY-02）→ 营造指标评测的评语库",
+        "《閑情偶寄》居室部 山石第五（XQOJ-JS-05-001..006）→ 叠山工坊「大山/小山/石壁/石洞/零星小石」设计原则",
+        "《長物志》卷一室廬门/阶/栏干/照壁（CWZ-01-001..）→ 工坊部件命名与雅俗评语库"
+      ],
+      "upgrade_hooks": [
+        "工坊评测评语：kb get YY-01-04 / YY-01-05 / YY-02-05",
+        "寓意标签：kb get YD-06-01..04"
+      ]
+    },
+    {
+      "code": "compendium",
+      "name": "《园冶》营造百科图谱",
+      "views": [
+        "src/components/compendium/CompendiumView.tsx",
+        "src/components/compendium/LatticeSvgGallery.tsx",
+        "src/components/compendium/PavingSvgGallery.tsx"
+      ],
+      "data_files": [
+        "src/data/compendium.ts",
+        "src/types/compendium.ts"
+      ],
+      "kb_inputs": [
+        "全部 7 个数组的古典引文、形制描述、象征与实例均可以本库 YY/YYG/YYF/YD 为出处",
+        "当前 compendium.ts 的 classicalQuote 直接引用《园冶》而不带段号；升级时可换成 YY 段号+原文双轨",
+        "《長物志》十二卷（CWZ）→ 器物/花木/水石门类的古典引文补充（四库全书本，无标点）",
+        "《雲林石譜》116 种石（YLSP-01..03）→ 赏石谱系与石种条目",
+        "《閑情偶寄》種植部十篇（XQOJ-ZZ-01..05）→ 四时花木、种植与比德象征"
+      ],
+      "upgrade_hooks": [
+        "compendium_arrays 见下；逐个数组可用 kb module compendium 取本库对应条目清单"
+      ]
+    },
+    {
+      "code": "dossier",
+      "name": "对照图志与景点核验",
+      "views": [
+        "src/components/dossier/EncyclopediaDossier.tsx"
+      ],
+      "data_files": [
+        "src/data/officialLandmarks.ts",
+        "src/data/gardensUnesco.ts"
+      ],
+      "kb_inputs": [
+        "《园道》的景点个案（待霜亭、留听阁、远香堂、与谁同坐轩、五峰仙馆、濠濮亭、静中观等）→ 景点解说卡",
+        "UNESCO 九园与 108 园索引 → 景点归属校验",
+        "《滄浪亭記》蘇舜欽（GR-cltsq-001..004）与歸有光（GR-cltgy-001..002）→ 沧浪亭景点解说双文本对照",
+        "《梅花墅記》（GR-mhs-001..007）→ 明代苏州园墅（拙政、天平、寒山）文学佐证与甫里梅花墅个案"
+      ],
+      "upgrade_hooks": [
+        "为对照图志增加「文化释义」抽屉：kb get YD-09-xx + 关联 YY 段"
+      ]
+    }
+  ],
+  "compendium_arrays": [
+    {
+      "symbol": "ARCHITECTURE_TYPOLOGIES",
+      "file": "src/data/compendium.ts",
+      "line": 16,
+      "count": 11,
+      "type": "ArchitectureTypology",
+      "kb_refs": [
+        "YYC-05",
+        "YY-05-02..16",
+        "YYF-wuyu-001..011"
+      ]
+    },
+    {
+      "symbol": "LATTICE_MOTIFS",
+      "file": "src/data/compendium.ts",
+      "line": 408,
+      "count": 10,
+      "type": "LatticeMotif",
+      "kb_refs": [
+        "YYC-06",
+        "YYC-08",
+        "YYF-zhuangzhe-*",
+        "YYF-menchuang-*",
+        "YD-03-01..03",
+        "YD-04-01"
+      ]
+    },
+    {
+      "symbol": "PAVING_PATTERNS",
+      "file": "src/data/compendium.ts",
+      "line": 606,
+      "count": 7,
+      "type": "PavingPattern",
+      "kb_refs": [
+        "YYC-10",
+        "YY-10-06..10",
+        "YYF-pudi-001..015",
+        "YD-06-01..04"
+      ]
+    },
+    {
+      "symbol": "ROCKERY_PRINCIPLES",
+      "file": "src/data/compendium.ts",
+      "line": 697,
+      "count": 10,
+      "type": "RockeryPrinciple",
+      "kb_refs": [
+        "YYC-11",
+        "YYC-12",
+        "YY-11-01..19",
+        "YY-12-01..18"
+      ]
+    },
+    {
+      "symbol": "SEASONAL_BOTANY",
+      "file": "src/data/compendium.ts",
+      "line": 834,
+      "count": 14,
+      "type": "SeasonalBotanyItem",
+      "kb_refs": [
+        "YD-08-01..03",
+        "YY-13-01..05"
+      ]
+    },
+    {
+      "symbol": "SCENERY_TECHNIQUES",
+      "file": "src/data/compendium.ts",
+      "line": 1052,
+      "count": 12,
+      "type": "SceneryTechnique",
+      "kb_refs": [
+        "YYC-01",
+        "YYC-13",
+        "YY-01-04",
+        "YY-01-05",
+        "YY-13-06"
+      ]
+    },
+    {
+      "symbol": "CRAFT_TRADITIONS",
+      "file": "src/data/compendium.ts",
+      "line": 1485,
+      "count": 7,
+      "type": "CraftTradition",
+      "kb_refs": [
+        "YYC-05",
+        "YYC-09",
+        "YYC-10",
+        "YYC-11",
+        "YD-04-06",
+        "YD-04-07",
+        "YD-07-01",
+        "YD-07-02"
+      ]
+    }
+  ],
+  "garden_crosswalk": {
+    "corpus": "knowledge/kb/corpus/gardens.jsonl",
+    "index": "knowledge/kb/index/gardens.json",
+    "desc": "108 园注册表索引（id/name/district/batch/era/areaSqm/heritageLevel），由 src/data/gardens*.ts 抽取，是本库与项目数据之间唯一的园名对账表。"
+  },
+  "integration_paths": [
+    {
+      "phase": "一期（已完成）",
+      "how": "零依赖 CLI：node knowledge/kb/tools/kb.mjs search|get|related|garden|module|stats；供 Agent 与人工在文档/PR/审计中检索引用"
+    },
+    {
+      "phase": "二期（本轮）",
+      "how": "开放知识扩容：classics 层（CWZ/XQOJ/YLSP/GR）＋ open-sources.json 登记表；CLI 支持 get <CWZ-…|work id|OR-…>、list classics|classic-entries|open、search --type classic"
+    },
+    {
+      "phase": "下一期（建议）",
+      "how": "在 build 之后增加 export 步骤，把需要的子集生成 src/data/kb.generated.ts（显式导入、不手改），为八维档案增补「古典依据」字段；把 GR/CWZ 条目挂到景点与构件"
+    },
+    {
+      "phase": "后续",
+      "how": "把 modules.json 的 kb_inputs 逐条落成组件实现（工坊寓意提示、机位导览词、拆解构件说明），每项以 YY/YD/YYG/CWZ/XQOJ/YLSP/GR 编号为引用锚点"
+    }
+  ],
+  "open_sources": {
+    "registry": "knowledge/kb/open-sources.json",
+    "corpus": "knowledge/kb/corpus/open.resources.jsonl",
+    "classics_works": "knowledge/kb/corpus/classics.works.jsonl",
+    "classics_entries": "knowledge/kb/corpus/classics.entries.jsonl",
+    "desc": "开放资源登记表（OR-*：classic-text/dataset/website/repo）与开放典籍层（28 部 5 种语言、2356 条、纯汉字 595672 / 含标点字元 1104636；维基文库 21 部 111 页 + 多语言快照 7 部，逐页 revid / 快照 sha256 可追溯）"
+  }
+}

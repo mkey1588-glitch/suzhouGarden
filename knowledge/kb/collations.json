@@ -1,0 +1,666 @@
+{
+  "collations": [
+    {
+      "collation_edition": "《雲林石譜 (四庫全書本)》卷上、卷中、卷下（維基文庫）",
+      "conclusion": "四庫全書本分卷上/中/下共 116 節（無序、跋、縐雲石記），與已入庫說郛系本 118 條對齊 115 條（精確標題 85、標題包含 3、正文相似度 27）；歸一後僅 1 條逐字全同，其餘 114 條皆異（平均 Dice 0.804、平均 LCS 比 0.337），差異以四庫本異體/省筆字（如 靣、竒、産、髙、朩、礲）與個別字句為主，且兩本分卷、石名與條目拆分不同（說郛本多「又」子條、將鎮江石合黃山/峴山為一條）。另統計 114 條有異文本共 1026 個差異塊（1 字 796、2 字 143、3–4 字 48、5–8 字 24、≥9 字 15），其中 23 條含 ≥5 字差異塊（如端石、松化石、林慮石、平泉石），含整句級出入。故不替換主本（說郛系本有現代標點），四庫本僅作對校參考登記。",
+      "examples": [
+        {
+          "dice": 0.959,
+          "hunks": [
+            {
+              "a": "",
+              "b": "石"
+            }
+          ],
+          "identical": false,
+          "lcs": 30,
+          "lcs_ratio": 0.789,
+          "main_heading": "松滋石",
+          "main_id": "YLSP-02-016",
+          "main_len": 37,
+          "match": "exact",
+          "snap_len": 38,
+          "snapshot": "卷下・松滋石"
+        },
+        {
+          "align_dice": 0.957,
+          "dice": 0.957,
+          "hunks": [
+            {
+              "a": "光",
+              "b": ""
+            }
+          ],
+          "identical": false,
+          "lcs": 34,
+          "lcs_ratio": 0.944,
+          "main_heading": "墨玉石",
+          "main_id": "YLSP-03-024",
+          "main_len": 36,
+          "match": "content",
+          "snap_len": 35,
+          "snapshot": "卷下・量土石"
+        },
+        {
+          "dice": 0.955,
+          "hunks": [
+            {
+              "a": "小",
+              "b": "少"
+            }
+          ],
+          "identical": false,
+          "lcs": 25,
+          "lcs_ratio": 0.556,
+          "main_heading": "汝州石",
+          "main_id": "YLSP-03-020",
+          "main_len": 45,
+          "match": "exact",
+          "snap_len": 45,
+          "snapshot": "卷下・汝州石"
+        },
+        {
+          "dice": 0.619,
+          "hunks": [
+            {
+              "a": "沣",
+              "b": "丰"
+            },
+            {
+              "a": "诸",
+              "b": "等"
+            },
+            {
+              "a": "乳汁点成",
+              "b": "洞有"
+            }
+          ],
+          "identical": false,
+          "lcs": 12,
+          "lcs_ratio": 0.118,
+          "main_heading": "鍾乳",
+          "main_id": "YLSP-03-021",
+          "main_len": 94,
+          "match": "exact",
+          "snap_len": 102,
+          "snapshot": "卷下・鍾乳"
+        },
+        {
+          "align_dice": 0.617,
+          "dice": 0.617,
+          "hunks": [
+            {
+              "a": "形门",
+              "b": "刑州"
+            },
+            {
+              "a": "出",
+              "b": "有石"
+            },
+            {
+              "a": "",
+              "b": "亦有"
+            }
+          ],
+          "identical": false,
+          "lcs": 8,
+          "lcs_ratio": 0.145,
+          "main_heading": "形石",
+          "main_id": "YLSP-01-027",
+          "main_len": 54,
+          "match": "content",
+          "snap_len": 55,
+          "snapshot": "卷上・刑石"
+        },
+        {
+          "dice": 0.609,
+          "hunks": [
+            {
+              "a": "宁乡",
+              "b": "寕鄕"
+            },
+            {
+              "a": "斫",
+              "b": "断"
+            },
+            {
+              "a": "多",
+              "b": "名"
+            }
+          ],
+          "identical": false,
+          "lcs": 8,
+          "lcs_ratio": 0.222,
+          "main_heading": "龍牙石",
+          "main_id": "YLSP-03-037",
+          "main_len": 35,
+          "match": "exact",
+          "snap_len": 36,
+          "snapshot": "卷下・龍牙石"
+        },
+        {
+          "dice": 0.825,
+          "hunks": [
+            {
+              "a": "平江府太湖石",
+              "b": ""
+            },
+            {
+              "a": "",
+              "b": "石"
+            },
+            {
+              "a": "",
+              "b": "崄"
+            }
+          ],
+          "identical": false,
+          "lcs": 29,
+          "lcs_ratio": 0.157,
+          "main_heading": "太湖石",
+          "main_id": "YLSP-01-004",
+          "main_len": 185,
+          "match": "contain",
+          "snap_len": 183,
+          "snapshot": "卷上・平江府太湖石"
+        },
+        {
+          "dice": 0.804,
+          "hunks": [
+            {
+              "a": "湖州武康石",
+              "b": ""
+            },
+            {
+              "a": "色",
+              "b": "黑"
+            },
+            {
+              "a": "穿",
+              "b": "渲"
+            }
+          ],
+          "identical": false,
+          "lcs": 37,
+          "lcs_ratio": 0.343,
+          "main_heading": "武康石",
+          "main_id": "YLSP-01-008",
+          "main_len": 98,
+          "match": "contain",
+          "snap_len": 108,
+          "snapshot": "卷上・湖州武康石"
+        },
+        {
+          "dice": 1,
+          "hunks": [],
+          "identical": true,
+          "lcs": 28,
+          "lcs_ratio": 1,
+          "main_heading": "桃花石",
+          "main_id": "YLSP-03-006",
+          "main_len": 28,
+          "match": "exact",
+          "snap_len": 28,
+          "snapshot": "卷中・桃花石"
+        }
+      ],
+      "id": "COL-001",
+      "main_edition": "《雲林石譜》說郛系維基文庫本（已入庫主本，Textquality 50%，work: yunlinshipu）",
+      "main_unmatched": [
+        {
+          "heading": "序",
+          "id": "YLSP-00-001"
+        },
+        {
+          "heading": "縐雲石記",
+          "id": "YLSP-03-041"
+        },
+        {
+          "heading": "跋",
+          "id": "YLSP-04-001"
+        }
+      ],
+      "manual_review": {
+        "checks": [
+          "27 条 content 对齐逐条审读：均为同一石种跨版本条目（异题如 江華石→江革石、兗州石→兗石、形石→刑石、永州石→永康石、襲慶石→泰岩、蜀潭石→孰潭石、糯石→虢石、梨園石→相州石、河州石→溜州石、祈闍石→鼎州石、紫金石→夀春石、蠻溪石→辰州石、箭鏃石→肅慎氏石矢、柏子瑪瑙石→栢子瑪瑙石、方山石→黄岩石、泗石→泗州石、礜石→礬石、墨玉石→量土石、滄石→滄州石、石棋子→石碁子；4 条「又」→無為石 / 袁州石 / 韶石 / 鍾乳石；江州石→湖口石）。唯一部分对齐 YLSP-01-023 鎮江石→峴山石（主本镇江石合黄山、峴山为一条，四库本拆为黄山石〔未匹配〕+ 峴山石），与 conclusion「將鎮江石合黃山/峴山為一條」一致。",
+          "3 条 contain 对齐（太湖石→平江府太湖石、武康石→湖州武康石、蘇氏排衙石→排衙石）审读正确；1 条归一后全同（YLSP-03-006）无误。",
+          "114 条有异共 1026 个差异块：1 字 796、2 字 143、3–4 字 48、5–8 字 24、≥9 字 15；23 条含 ≥5 字差异块（最大者端石 YLSP-03-007 最大 60 字 / 49 块、鎮江石 22 字、松化石 YLSP-02-006 19 字、林慮石 YLSP-01-003 17 字、平泉石 YLSP-01-018 17 字）。抽读差异以异体/省笔字（朩、髙、逺、靣、竒、産、礲等）与短句出入为主，但少数条目有整句级出入（松化石、端石、鍾乳、林慮石、平泉石、無為軍石、靈璧石、玉山石等）。",
+          "main_unmatched 3 条（序 YLSP-00-001、縐雲石記 YLSP-03-041、跋 YLSP-04-001）与 snapshot_unmatched 1 条（卷上・黄山石）属实：四库本快照无序、跋、縐雲石記；四库本有黄山石而主本并入鎮江石。",
+          "主本 4 条「又」子条（YLSP-01-006、01-017、01-043、03-022）在四库本均无独立标题，与 conclusion「說郛本多『又』子條」一致。"
+        ],
+        "col_id": "COL-001",
+        "findings": [
+          "旧 conclusion「差異以異體/省筆字與個別字句為主」基本成立但偏轻描淡写：已由生成器在 conclusion 补入差异块统计（114 条共 1026 块；23 条含 ≥5 字差异块）与「含整句级出入」说明。",
+          "YLSP-01-023 鎮江石 与四库本 峴山石 为部分对齐（四库本 黄山石 未匹配），既有 conclusion 已说明；无需改判。"
+        ],
+        "recomputed": {
+          "avg_dice": 0.804,
+          "avg_lcs_ratio": 0.337,
+          "diff_block_len_1": 796,
+          "diff_block_len_2": 143,
+          "diff_block_len_3_4": 48,
+          "diff_block_len_5_8": 24,
+          "diff_block_len_9_plus": 15,
+          "diff_block_total": 1026,
+          "diff_rows_with_hunks": 114,
+          "differing": 114,
+          "entries_with_block_ge_5": 23,
+          "identical_after_norm": 1,
+          "main_entries": 118,
+          "main_unmatched_ids": [
+            "YLSP-00-001",
+            "YLSP-03-041",
+            "YLSP-04-001"
+          ],
+          "matched": 115,
+          "matched_contain": 3,
+          "matched_content_similarity": 27,
+          "matched_exact": 85,
+          "snapshot_sections": 116,
+          "snapshot_unmatched": [
+            "卷上・黄山石"
+          ]
+        },
+        "residual_risk": "未逐条通读全部 114 条有异条目（抽读随机 12 条 + 最低 Dice 条目）；启发式 content 对齐仍存在「同石异题」误配的理论可能；若用于引文校改，须逐条对照原刊扫描。",
+        "reviewed_on": "2026-12-26",
+        "reviewer": "AI 助手（当前会话；只读复算 + 逐条人工审读）",
+        "scope": "复算 stats；逐条审读 27 条 content 对齐 + 3 条 contain 对齐 + 1 条全同 + 114 条有异中的随机 12 条与最低 Dice 条目；核对 3 条 main_unmatched 与 1 条 snapshot_unmatched",
+        "verdict": "pass"
+      },
+      "method": "条目对齐：标题归一后精确相等 → 一侧包含另一侧 → 正文前 160 字二元组 Dice ≥ 0.45 且领先次优 ≥ 0.05（content 为启发式对齐）；文本比对：normCjk 归一后用最长公共子串（lcs）与二元组 Dice 度量，另给差异块示例。",
+      "or_id": "OR-003",
+      "replaced_main_text": false,
+      "snapshot_unmatched": [
+        {
+          "heading": "黄山石",
+          "volume": "卷上"
+        }
+      ],
+      "snapshots": [
+        {
+          "revid": 626783,
+          "sha256": "2ffa0a391c61ae02fd59fbca62495d6dc1a5b4649c9eec3119bbbd5a1b695766",
+          "slug": "collation-yunlinshipu-siku-01",
+          "volume": "卷上"
+        },
+        {
+          "revid": 626787,
+          "sha256": "36c7fc370761baebf282933d3a195b650e8c2bcbc8363fcf5c5563bf9ad79799",
+          "slug": "collation-yunlinshipu-siku-02",
+          "volume": "卷中"
+        },
+        {
+          "revid": 626791,
+          "sha256": "635b2c3710be3529f303cd2b828a957c16c08e140e1f84f9f64e0af4e0e67f1d",
+          "slug": "collation-yunlinshipu-siku-03",
+          "volume": "卷下"
+        }
+      ],
+      "stats": {
+        "avg_dice": 0.804,
+        "avg_lcs_ratio": 0.337,
+        "differing": 114,
+        "identical_after_norm": 1,
+        "identical_ids": [
+          "YLSP-03-006"
+        ],
+        "main_cjk_chars": 11866,
+        "main_entries": 118,
+        "main_unmatched": 3,
+        "matched": 115,
+        "matched_contain": 3,
+        "matched_content_similarity": 27,
+        "matched_exact": 85,
+        "snapshot_cjk_chars": 10623,
+        "snapshot_sections": 116,
+        "snapshot_unmatched": 1
+      },
+      "work_ids": [
+        "yunlinshipu"
+      ]
+    },
+    {
+      "collation_edition": "《洛陽名園記 (四庫全書本)》（維基文庫，含四庫提要、原序、正文、邵博記、陳瑗書）",
+      "conclusion": "四庫全書本一卷（提要 + 原序 + 19 園 + 論曰 + 邵博記 + 陳瑗書）與《說郛》系主本 23 條逐條對齊；歸一後 0 條逐字全同，23 條有異文（Dice 0.843–0.961，均值 0.908），差異為異體/省筆字（朩、髙、逺、宻等）與個別詞句（論曰「予故嘗曰／予故曰」先後互易、「千有餘所／千有餘邸」；陳瑗跋「集為一編／為一編」「奉祠／奉祀」「猶邇封／猶爾封」），四庫本另含四庫提要。故不替換主本，四庫本作對校參考登記。",
+      "examples": [
+        {
+          "dice": 0.961,
+          "hunks": [
+            {
+              "a": "论曰",
+              "b": ""
+            },
+            {
+              "a": "已",
+              "b": "巳"
+            },
+            {
+              "a": "尝",
+              "b": ""
+            },
+            {
+              "a": "所",
+              "b": "邸"
+            }
+          ],
+          "identical": false,
+          "lcs": 67,
+          "lcs_ratio": 0.286,
+          "main_heading": "論曰",
+          "main_id": "GR-lymyj-021",
+          "main_len": 234,
+          "match": "anchor",
+          "snap_len": 232
+        },
+        {
+          "dice": 0.954,
+          "hunks": [
+            {
+              "a": "木",
+              "b": "朩"
+            },
+            {
+              "a": "李",
+              "b": ""
+            }
+          ],
+          "identical": false,
+          "lcs": 47,
+          "lcs_ratio": 0.603,
+          "main_heading": "歸仁園",
+          "main_id": "GR-lymyj-009",
+          "main_len": 78,
+          "match": "anchor",
+          "snap_len": 77
+        },
+        {
+          "dice": 0.855,
+          "hunks": [
+            {
+              "a": "然",
+              "b": "老"
+            },
+            {
+              "a": "凭",
+              "b": "凴"
+            },
+            {
+              "a": "",
+              "b": "园"
+            },
+            {
+              "a": "高",
+              "b": "髙"
+            }
+          ],
+          "identical": false,
+          "lcs": 45,
+          "lcs_ratio": 0.197,
+          "main_heading": "苖帥園",
+          "main_id": "GR-lymyj-010",
+          "main_len": 229,
+          "match": "anchor",
+          "snap_len": 220
+        },
+        {
+          "dice": 0.843,
+          "hunks": [
+            {
+              "a": "木",
+              "b": "朩"
+            },
+            {
+              "a": "图",
+              "b": "圗"
+            },
+            {
+              "a": "玄",
+              "b": "𤣥"
+            }
+          ],
+          "identical": false,
+          "lcs": 16,
+          "lcs_ratio": 0.372,
+          "main_heading": "紫金臺張氏園",
+          "main_id": "GR-lymyj-015",
+          "main_len": 42,
+          "match": "anchor",
+          "snap_len": 43
+        },
+        {
+          "dice": 0.932,
+          "hunks": [
+            {
+              "a": "远",
+              "b": "逺"
+            },
+            {
+              "a": "集",
+              "b": ""
+            },
+            {
+              "a": "祠",
+              "b": "祀"
+            },
+            {
+              "a": "高",
+              "b": "髙"
+            }
+          ],
+          "identical": false,
+          "lcs": 44,
+          "lcs_ratio": 0.211,
+          "main_heading": "陳瑗跋",
+          "main_id": "GR-lymyj-023",
+          "main_len": 209,
+          "match": "anchor",
+          "snap_len": 207
+        }
+      ],
+      "id": "COL-002",
+      "main_edition": "《洛陽名園記》說郛系維基文庫本（正文 + 獨立頁《洛陽名園記序》，已入庫主本，work: luoyang-mingyuanji）",
+      "main_unmatched": [],
+      "manual_review": {
+        "checks": [
+          "23 行逐行复算一致：0 条归一后全同，Dice 0.843–0.961、均值 0.908。",
+          "論曰「予故嘗曰洛陽之盛衰者／予故曰洛陽之盛衰者」「予故曰園圃之廢興／予故嘗曰園圃之廢興」先後互易属实（diff hunks：论曰/∅、已/巳、尝/∅、所/邸）；「千有餘所／千有餘邸」属实。",
+          "陳瑗跋「集為一編／為一編」「奉祠／奉祀」「視蜀猶邇封也／視蜀猶爾封也」逐字核对属实（diff hunks：远/逺、集/∅、祠/祀、高/髙）。",
+          "四库本冠首含「欽定四庫全書 史部十一 洛陽名園記 …提要」属实；23 段按原序首句、19 园名、論曰、邵博記首句、陳瑗跋首句顺序锚定，锚点缺失即抛错。"
+        ],
+        "col_id": "COL-002",
+        "findings": [
+          "未发现错配、错引或统计不一致。"
+        ],
+        "recomputed": {
+          "avg_dice": 0.908,
+          "dice_max": 0.961,
+          "dice_min": 0.843,
+          "differing": 23,
+          "identical_after_norm": 0,
+          "main_entries": 23,
+          "matched": 23
+        },
+        "residual_risk": "未逐字复核全部 23 行的每一处异文（仅做指标复算与 conclusion 所引异文核对）。",
+        "reviewed_on": "2026-12-26",
+        "reviewer": "AI 助手（当前会话；只读复算 + 逐条人工审读）",
+        "scope": "复算 23 行指标；核对 conclusion 所引异文逐字；核对四库本卷首提要",
+        "verdict": "pass"
+      },
+      "method": "按已知标题/段首句（原序、19 园名、論曰、邵博記首句、陳瑗跋首句）在四庫本归一文本中顺序定位切段；段内文本用 normCjk 归一后与主本对应条目比较（lcs / 二元组 Dice）。",
+      "or_id": "OR-004",
+      "replaced_main_text": false,
+      "snapshot_unmatched": [],
+      "snapshots": [
+        {
+          "revid": 14234065,
+          "sha256": "d57cc18aa6360a3b011d28276b5c012daea17660d6c1ce7c4d75667e1a80eab8",
+          "slug": "collation-luoyang-mingyuanji-siku"
+        }
+      ],
+      "stats": {
+        "avg_dice": 0.908,
+        "dice_max": 0.961,
+        "dice_min": 0.843,
+        "differing": 23,
+        "identical_after_norm": 0,
+        "identical_ids": [],
+        "main_cjk_chars": 3981,
+        "main_entries": 23,
+        "main_unmatched": 0,
+        "matched": 23,
+        "matched_contain": 0,
+        "matched_content_similarity": 0,
+        "matched_exact": 0,
+        "snapshot_cjk_chars": 3983,
+        "snapshot_segments": 23,
+        "snapshot_unmatched": 0
+      },
+      "work_ids": [
+        "luoyang-mingyuanji"
+      ]
+    },
+    {
+      "collation_edition": "《震川先生集》卷十五（維基文庫，含 inline《滄浪亭記》全篇與其餘 30 篇 transclusion）",
+      "conclusion": "《震川先生集》卷十五本與已入庫《古文觀止》本（2 條合併 298 字）對校：卷十五本 303 字，Dice 0.965，LCS 115，逐字差異 6 處（「∅／之」、「∅／南」、「南／海」、「巿／市」、「∅／之后」、「∅／其」）；其中「治園於子城之西南」卷十五本作「治南園於子城之西南」。主本（有標點、分 2 條）保留不替換，差異登記備查。",
+      "diff_hunks": [
+        {
+          "a": "",
+          "b": "之"
+        },
+        {
+          "a": "",
+          "b": "南"
+        },
+        {
+          "a": "南",
+          "b": "海"
+        },
+        {
+          "a": "巿",
+          "b": "市"
+        },
+        {
+          "a": "",
+          "b": "之后"
+        },
+        {
+          "a": "",
+          "b": "其"
+        }
+      ],
+      "examples": [
+        {
+          "dice": 0.965,
+          "hunks": [
+            {
+              "a": "",
+              "b": "之"
+            },
+            {
+              "a": "",
+              "b": "南"
+            },
+            {
+              "a": "南",
+              "b": "海"
+            },
+            {
+              "a": "巿",
+              "b": "市"
+            },
+            {
+              "a": "",
+              "b": "之后"
+            },
+            {
+              "a": "",
+              "b": "其"
+            }
+          ],
+          "identical": false,
+          "lcs": 115,
+          "lcs_ratio": 0.38,
+          "main_heading": null,
+          "main_id": "GR-cltgy-001+GR-cltgy-002",
+          "main_len": 298,
+          "match": "anchor",
+          "snap_len": 303
+        }
+      ],
+      "id": "COL-003",
+      "main_edition": "歸有光《滄浪亭記》古文觀止本（已入庫主本 2 條，合併比對；work: canglangting-gui）",
+      "main_unmatched": [],
+      "manual_review": {
+        "checks": [
+          "复算一致：主本 2 条合并 298 字 vs 《震川先生集》卷十五本 303 字，Dice 0.965，LCS 115，差异块 6 处。",
+          "6 处差异块（∅/之、∅/南、南/海、巿/市、∅/之后、∅/其）与 conclusion 所列一致；逐处回查原文成立（含「治園於子城之西南」卷十五本作「治南園於子城之西南」及「巿→市」）。",
+          "卷十五快照取「滄浪亭記」独立标题行至下一短标题行之间正文，其余 30 篇 transclusion 不参与比对（与 snapshots_scope_note 一致）。"
+        ],
+        "col_id": "COL-003",
+        "findings": [
+          "未发现错配、错引或统计不一致。"
+        ],
+        "recomputed": {
+          "dice": 0.965,
+          "diff_hunk_count": 6,
+          "identical_after_norm": 0,
+          "lcs": 115,
+          "main_cjk_chars": 298,
+          "snapshot_cjk_chars": 303
+        },
+        "residual_risk": "仅单篇短文本（约 300 字）比对，差异块已全部列出。",
+        "reviewed_on": "2026-12-26",
+        "reviewer": "AI 助手（当前会话；只读复算 + 逐条人工审读）",
+        "scope": "复算 298 vs 303 字、Dice / LCS 与 6 处差异块；逐处对照原文",
+        "verdict": "pass"
+      },
+      "method": "在卷十五归一文本中取「滄浪亭記」独立标题行至下一短标题行之間的正文，與主本 2 條合併文本在 normCjk 歸一後逐字比較（LCS diff 得差異塊）。",
+      "or_id": "OR-005",
+      "replaced_main_text": false,
+      "snapshot_unmatched": [],
+      "snapshots": [
+        {
+          "revid": 1524111,
+          "sha256": "fcc1c943d234eb619e780690c56d4a86e254429df5bdd27a5ee81d7f567f432d",
+          "slug": "collation-zhenchuan-15"
+        }
+      ],
+      "snapshots_scope_note": "快照為整卷（含 30 篇 transclusion），對校僅取〈滄浪亭記〉一節；其餘篇目不參與比對。",
+      "stats": {
+        "avg_dice": 0.965,
+        "diff_hunk_count": 6,
+        "differing": 1,
+        "identical_after_norm": 0,
+        "identical_ids": [],
+        "lcs": 115,
+        "lcs_ratio": 0.38,
+        "main_cjk_chars": 298,
+        "main_entries": 2,
+        "main_unmatched": 0,
+        "matched": 1,
+        "matched_contain": 0,
+        "matched_content_similarity": 0,
+        "matched_exact": 0,
+        "snapshot_cjk_chars": 303,
+        "snapshot_segments": 1,
+        "snapshot_unmatched": 0
+      },
+      "work_ids": [
+        "canglangting-gui"
+      ]
+    }
+  ],
+  "description": "开放资源 OR-003/OR-004/OR-005 对校记录（由 knowledge/kb/tools/collate-open.mjs 离线生成，确定性）。仅登记版本比对结果；不进入 corpus，不替换已入库主本（replaced_main_text=false）。manual_review 来自人工维护输入 knowledge/kb/collations-review.json 的抽检审读。",
+  "generated_by": "knowledge/kb/tools/collate-open.mjs",
+  "inputs": [
+    "knowledge/sources/open/collation/index.json",
+    "knowledge/sources/open/collation/collation-yunlinshipu-siku-01.txt",
+    "knowledge/sources/open/collation/collation-yunlinshipu-siku-02.txt",
+    "knowledge/sources/open/collation/collation-yunlinshipu-siku-03.txt",
+    "knowledge/sources/open/collation/collation-luoyang-mingyuanji-siku.txt",
+    "knowledge/sources/open/collation/collation-zhenchuan-15.txt",
+    "knowledge/sources/open/classics.json",
+    "knowledge/kb/collations-review.json"
+  ],
+  "schema_version": "1.0.0"
+}

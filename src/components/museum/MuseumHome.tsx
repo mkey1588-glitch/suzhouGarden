@@ -25,6 +25,7 @@ import { useMuseumStore } from '../../store/museumStore';
 import type { AtmosphereState, Season, TimeOfDay } from '../../types/blueprint';
 import type { GardenBatch, GardenEra } from '../../types/garden';
 import { DossierSlideOver } from '../dossier/EncyclopediaDossier';
+import { GardenKbBadge } from '../dossier/KnowledgeCitation';
 
 const loadGardenViewport = () =>
   import('../../engine/GardenViewport').then((m) => ({
@@ -487,11 +488,15 @@ export const MuseumHome: React.FC = () => {
                 className="xuan-card lattice-frame flex w-[310px] shrink-0 snap-start flex-col justify-between rounded-2xl p-5 sm:w-[340px]"
               >
                 <div className="space-y-3">
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="seal-stamp inline-flex items-center gap-1 px-2 py-0.5 text-[10px]">
-                      <Star className="h-2.5 w-2.5 fill-[#F1D59B] text-[#F1D59B]" />
-                      世遗名园 0{index + 1}
-                    </span>
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <div className="flex flex-wrap items-center gap-1.5">
+                      <span className="seal-stamp inline-flex items-center gap-1 px-2 py-0.5 text-[10px]">
+                        <Star className="h-2.5 w-2.5 fill-[#F1D59B] text-[#F1D59B]" />
+                        世遗名园 0{index + 1}
+                      </span>
+                      {/* F3c：知识库关联徽标（原典原文 + 编目关联 + 编述层，去重合计） */}
+                      <GardenKbBadge gardenName={g.name} />
+                    </div>
                     <span className="text-xs text-[#6E787B]">
                       {formatEra(g.era)} · {g.district}
                     </span>

@@ -1,0 +1,128 @@
+{
+  "fetched": "2026-12-25",
+  "license_note": "维基文库文本页面的转录部分以 CC BY-SA 4.0 授权；所录古籍原文本身属公有领域（PD-old）。快照为 action=parse 以 oldid 固定修订后的渲染纯文本，逐页记录 revid / timestamp / 本地 sha256。",
+  "note": "OR-003/OR-004/OR-005 對校快照（四庫全書本 / 震川先生集卷十五）：非已入庫語料快照，獨立存放，供 collate-open.mjs 離線對校；不替換主本。",
+  "page_count": 5,
+  "pages": [
+    {
+      "categories": [
+        "Category:PD-old"
+      ],
+      "extract": "action=parse&prop=text&oldid 渲染后经 htmlToPlainText() 转纯文本（SK anchor 标题为独立行；<br>/块级转行；去零宽字符）",
+      "file": "knowledge/sources/open/collation/collation-yunlinshipu-siku-01.txt",
+      "group": "yunlinshipu-siku",
+      "license": "public-domain (PD-old 原文) / CC BY-SA 4.0 (维基文库转录)",
+      "oldid_url": "https://zh.wikisource.org/w/index.php?oldid=626783",
+      "or_id": "OR-003",
+      "pageid": 258400,
+      "rendered_bytes": 13654,
+      "rendered_chars": 4644,
+      "requested_title": "雲林石譜 (四庫全書本)/卷上",
+      "revid": 626783,
+      "sha256": "2ffa0a391c61ae02fd59fbca62495d6dc1a5b4649c9eec3119bbbd5a1b695766",
+      "slug": "collation-yunlinshipu-siku-01",
+      "timestamp": "2016-10-14T03:23:14Z",
+      "title": "雲林石譜 (四庫全書本)/卷上",
+      "url": "https://zh.wikisource.org/wiki/%E9%9B%B2%E6%9E%97%E7%9F%B3%E8%AD%9C_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7%E4%B8%8A",
+      "volume": "卷上"
+    },
+    {
+      "categories": [
+        "Category:PD-old"
+      ],
+      "extract": "action=parse&prop=text&oldid 渲染后经 htmlToPlainText() 转纯文本（SK anchor 标题为独立行；<br>/块级转行；去零宽字符）",
+      "file": "knowledge/sources/open/collation/collation-yunlinshipu-siku-02.txt",
+      "group": "yunlinshipu-siku",
+      "license": "public-domain (PD-old 原文) / CC BY-SA 4.0 (维基文库转录)",
+      "oldid_url": "https://zh.wikisource.org/w/index.php?oldid=626787",
+      "or_id": "OR-003",
+      "pageid": 258402,
+      "rendered_bytes": 12975,
+      "rendered_chars": 4427,
+      "requested_title": "雲林石譜 (四庫全書本)/卷中",
+      "revid": 626787,
+      "sha256": "36c7fc370761baebf282933d3a195b650e8c2bcbc8363fcf5c5563bf9ad79799",
+      "slug": "collation-yunlinshipu-siku-02",
+      "timestamp": "2016-10-14T03:23:14Z",
+      "title": "雲林石譜 (四庫全書本)/卷中",
+      "url": "https://zh.wikisource.org/wiki/%E9%9B%B2%E6%9E%97%E7%9F%B3%E8%AD%9C_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7%E4%B8%AD",
+      "volume": "卷中"
+    },
+    {
+      "categories": [
+        "Category:PD-old"
+      ],
+      "extract": "action=parse&prop=text&oldid 渲染后经 htmlToPlainText() 转纯文本（SK anchor 标题为独立行；<br>/块级转行；去零宽字符）",
+      "file": "knowledge/sources/open/collation/collation-yunlinshipu-siku-03.txt",
+      "group": "yunlinshipu-siku",
+      "license": "public-domain (PD-old 原文) / CC BY-SA 4.0 (维基文库转录)",
+      "oldid_url": "https://zh.wikisource.org/w/index.php?oldid=626791",
+      "or_id": "OR-003",
+      "pageid": 258405,
+      "rendered_bytes": 7293,
+      "rendered_chars": 2519,
+      "requested_title": "雲林石譜 (四庫全書本)/卷下",
+      "revid": 626791,
+      "sha256": "635b2c3710be3529f303cd2b828a957c16c08e140e1f84f9f64e0af4e0e67f1d",
+      "slug": "collation-yunlinshipu-siku-03",
+      "timestamp": "2016-10-14T03:23:14Z",
+      "title": "雲林石譜 (四庫全書本)/卷下",
+      "url": "https://zh.wikisource.org/wiki/%E9%9B%B2%E6%9E%97%E7%9F%B3%E8%AD%9C_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7%E4%B8%8B",
+      "volume": "卷下"
+    },
+    {
+      "categories": [
+        "Category:PD-old",
+        "Category:園林"
+      ],
+      "extract": "action=parse&prop=text&oldid 渲染后经 htmlToPlainText() 转纯文本（SK anchor 标题为独立行；<br>/块级转行；去零宽字符）",
+      "file": "knowledge/sources/open/collation/collation-luoyang-mingyuanji-siku.txt",
+      "group": "luoyang-mingyuanji-siku",
+      "license": "public-domain (PD-old 原文) / CC BY-SA 4.0 (维基文库转录)",
+      "oldid_url": "https://zh.wikisource.org/w/index.php?oldid=14234065",
+      "or_id": "OR-004",
+      "pageid": 229013,
+      "rendered_bytes": 13581,
+      "rendered_chars": 4727,
+      "requested_title": "洛陽名園記 (四庫全書本)",
+      "revid": 14234065,
+      "sha256": "d57cc18aa6360a3b011d28276b5c012daea17660d6c1ce7c4d75667e1a80eab8",
+      "slug": "collation-luoyang-mingyuanji-siku",
+      "timestamp": "2026-12-20T20:08:49Z",
+      "title": "洛陽名園記 (四庫全書本)",
+      "url": "https://zh.wikisource.org/wiki/%E6%B4%9B%E9%99%BD%E5%90%8D%E5%9C%92%E8%A8%98_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)"
+    },
+    {
+      "categories": [
+        "Category:1474年 (提及)",
+        "Category:1486年 (提及)",
+        "Category:1487年 (提及)",
+        "Category:1538年 (提及)",
+        "Category:1540年 (提及)",
+        "Category:1541年 (提及)",
+        "Category:1551年 (提及)",
+        "Category:1562年 (提及)",
+        "Category:1564年 (提及)",
+        "Category:需要指定公元的紀年"
+      ],
+      "extract": "action=parse&prop=text&oldid 渲染后经 htmlToPlainText() 转纯文本（SK anchor 标题为独立行；<br>/块级转行；去零宽字符）",
+      "file": "knowledge/sources/open/collation/collation-zhenchuan-15.txt",
+      "group": "zhenchuan-15",
+      "license": "public-domain (PD-old 原文) / CC BY-SA 4.0 (维基文库转录)",
+      "oldid_url": "https://zh.wikisource.org/w/index.php?oldid=1524111",
+      "or_id": "OR-005",
+      "pageid": 342629,
+      "rendered_bytes": 47927,
+      "rendered_chars": 16131,
+      "requested_title": "震川先生集/卷十五",
+      "revid": 1524111,
+      "sha256": "fcc1c943d234eb619e780690c56d4a86e254429df5bdd27a5ee81d7f567f432d",
+      "slug": "collation-zhenchuan-15",
+      "timestamp": "2018-12-26T09:58:14Z",
+      "title": "震川先生集/卷十五",
+      "url": "https://zh.wikisource.org/wiki/%E9%9C%87%E5%B7%9D%E5%85%88%E7%94%9F%E9%9B%86/%E5%8D%B7%E5%8D%81%E4%BA%94"
+    }
+  ],
+  "schema_version": "1.0.0",
+  "source": "zh.wikisource.org"
+}

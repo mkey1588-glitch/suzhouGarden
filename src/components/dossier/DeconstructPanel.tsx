@@ -13,6 +13,7 @@ import {
   X,
 } from 'lucide-react';
 import { ELEMENT_CATALOG_BY_KIND } from '../../engine/elementCatalog';
+import { ANATOMY_KB_MAP } from '../../data/kb.views.generated';
 import { ARCHITECTURAL_LAYER_META } from '../../store/museumStore';
 import type {
   ArchitecturalLayer,
@@ -22,6 +23,7 @@ import type {
   GardenElement,
 } from '../../types/blueprint';
 import type { GardenRecord } from '../../types/garden';
+import { KbAnchorDisclosure } from './KbRefList';
 
 export interface DeconstructPanelProps {
   garden: GardenRecord;
@@ -283,6 +285,13 @@ export const DeconstructPanel: React.FC<DeconstructPanelProps> = ({
                     </button>
                   </div>
 
+                  {/* F3a：层 → 知识库原文 / 图式锚点 */}
+                  <KbAnchorDisclosure
+                    refs={ANATOMY_KB_MAP.layers[layer.id] ?? []}
+                    label="古典依据（原文 / 图式）"
+                    className="mt-2"
+                  />
+
                   {visible && (
                     <div className="mt-2 flex items-center gap-2">
                       <label
@@ -385,6 +394,13 @@ export const DeconstructPanel: React.FC<DeconstructPanelProps> = ({
                 </button>
               </div>
 
+              {/* F3a：形制（ElementKind）→ 知识库原文 / 图式锚点（未映射形制如石舫不显示） */}
+              <KbAnchorDisclosure
+                refs={ANATOMY_KB_MAP.kinds[selectedElement.kind] ?? []}
+                label={`古典依据 · ${selectedCatalogItem?.name ?? selectedElement.kind}`}
+                defaultOpen
+              />
+
               {/* Single-Building Explode Slider */}
               <div>
                 <div className="flex items-center justify-between text-[11px]">
@@ -462,6 +478,12 @@ export const DeconstructPanel: React.FC<DeconstructPanelProps> = ({
                           {specText}
                         </p>
                       )}
+                      {/* F3a：四大构件 → 知识库原文 / 图式锚点 */}
+                      <KbAnchorDisclosure
+                        refs={ANATOMY_KB_MAP.parts[part.key] ?? []}
+                        label="相关原文（原文 / 图式）"
+                        className="mt-1.5"
+                      />
                     </div>
                   );
                 })}

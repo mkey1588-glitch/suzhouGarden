@@ -1,0 +1,148 @@
+{
+  "schema_version": "1.0.0",
+  "description": "古画/图像元数据登记（M3-10 / KB-P2-B）：BK-033～BK-037 五条古画书目之馆藏、版权与数字复用条款登记。仅登记元数据与链接，不下载图像二进制、不入库大图。",
+  "registration_date": "2026-12-25",
+  "metadata_source": "knowledge/reading-list.md（2026-12-22 初次核验记录）+ 2026-12-26 联网复核（大都会艺术博物馆 Collection API、Cleveland Open Access API、LACMA 馆藏条目页、故宫博物院 dpm.org.cn、辽宁省文化和旅游厅网站、Wikimedia Commons、Cahill 1995 讲义；台北故宫 digitalarchive.npm.gov.tw 直抓被拒，内容取搜索引擎返回的页面全文）",
+  "verification_note": "2026-12-26 逐条联网复核：IMG-004 复核一致；IMG-005 材质由「绢本设色」更正为「纸本设色」并补尺寸；IMG-001/002/003 补注已核实信息与未证实项；IMG-001 旧记「苏州博物馆藏 1533 年三十一景全本」本轮未获馆方来源证实，Cahill 1995 讲义称 1533 年本下落不明；IMG-003 馆藏号 M.81.176.1、AC1995.166.1–.4 本轮未能独立核实。逐条核验程度见 verified_on / verified_status 与 notes；正式复用图像前仍须按各条 digital_reuse 逐件复核馆方页面。",
+  "entries": [
+    {
+      "id": "IMG-001",
+      "bk": "BK-033",
+      "title": "文徵明《拙政园三十一景图》（1533）与《拙政园图咏》八开册（1551）",
+      "artist": "[明] 文徵明（1470–1559）",
+      "date": "1551 年（纽约大都会本）；1533 年（另一本，存世与藏地待考）",
+      "medium": "册页（大都会本为纸本水墨，八开，Album of eight leaves; ink on paper）",
+      "holdings": [
+        {
+          "institution": "纽约大都会艺术博物馆（The Metropolitan Museum of Art）",
+          "collection": "《拙政园图咏》八开册（Garden of the Inept Administrator，纸本水墨，八开，1551；Gift of Douglas Dillon, 1979）",
+          "accession_no": "1979.458.1a–ii"
+        },
+        {
+          "institution": "苏州博物馆",
+          "collection": "旧记「嘉靖十二年（1533）三十一景全本」——本轮联网复核未获馆方页面证实；Cahill 1995 讲义称 1533 年本下落不明（曾刊于 Kate Kerby 编 An Old Chinese Garden，上海，约 1922）",
+          "accession_no": null
+        }
+      ],
+      "original_copyright": "公有领域（作者卒于 1559 年）",
+      "digital_reuse": "大都会艺术博物馆该册为 Open Access（isPublicDomain=true，CC0），馆藏页 https://www.metmuseum.org/art/collection/search/39654 ，可下载复用并须注明馆名与馆藏号 1979.458.1a–ii；苏州博物馆 1533 年本（若确藏该馆）须遵守馆方数字版权规定，未取得明确复用许可前仅收录编目与参考链接。",
+      "urls": [
+        "https://www.metmuseum.org/art/collection/search/39654",
+        "https://www.szmuseum.com/"
+      ],
+      "image_downloaded": false,
+      "verified_on": "2026-12-26",
+      "verified_status": "partially-verified",
+      "notes": "现存最重要的拙政园早期图像。2026-12-26 经 Met Collection API（objectID 39654）核实：accessionNumber 1979.458.1a–ii、title Garden of the Inept Administrator、artist Wen Zhengming、objectDate 1551、medium Album of eight leaves; ink on paper、影像 26.4×27.3 cm、creditLine Gift of Douglas Dillon, 1979、isPublicDomain true。Cahill 1995（jamescahill.info CLP 22 讲义）称文徵明此册有两个内容不对应的版本：大都会本 1551 年八开册，另一 1533 年本下落不明——旧记「苏州博物馆藏 1533 年三十一景全本」未证实，保留为待考异说。"
+    },
+    {
+      "id": "IMG-002",
+      "bk": "BK-034",
+      "title": "倪瓒（款）《狮子林图》卷与徐贲《狮子林十二景图》册",
+      "artist": "款署 [元] 倪瓒（学界多考为明摹本，故宫页面称「明人的仿摹之作」）；[明] 徐贲（1335–1380）",
+      "date": "款署洪武六年（1373）；洪武七年（1374）",
+      "medium": "卷（纸本水墨，纵 30 cm × 横 100 cm）；册（纸本，本幅 22.5 × 27.1 cm，十二开）",
+      "holdings": [
+        {
+          "institution": "北京故宫博物院",
+          "collection": "元 倪瓒（款）《狮子林图》卷（纸本水墨，纵 30 cm × 横 100 cm；《石渠宝笈》初编著录，贮养心殿，钤五玺；馆方页面称「可见为明人的仿摹之作无疑」）",
+          "accession_no": null
+        },
+        {
+          "institution": "台北故宫博物院",
+          "collection": "明 徐贲《狮子林图》册（一册十八开：本幅画十二开十二幅、前副叶二开二幅、后副叶四开七幅，本幅 22.5×27.1 cm 纸本；十二景依次为师子峰、含晖峰、吐月峰、小飞虹、禅窝、竹谷、雪夜兀立、卧云室、问梅阁、指柏轩、玉鉴池、冰壶井）",
+          "accession_no": "故畫001123N000000000"
+        }
+      ],
+      "original_copyright": "公有领域（作者为元末明初人，逝世远超保护期）",
+      "digital_reuse": "台北故宫博物院该文物页标注开放下载：100 万像素图档下载（CC0，「低階圖像無須申請、不限用途、不用付費即可公開使用，且不需註明出處」）；600 万像素图档下载（CC BY 4.0，「中階圖像與文字均無須申請、不限用途、不用付費即可公開使用，請於適當位置呈現姓名標示」，标示格式如「明徐賁獅子林圖 冊 師子峰。國立故宮博物院,台北,CC BY 4.0 @ www.npm.gov.tw」）。北京故宫数字文物库/馆藏页仅供在线浏览，不擅自下载复用。",
+      "urls": [
+        "https://digitalarchive.npm.gov.tw/Collection/Detail/3821?dep=P",
+        "https://www.dpm.org.cn/vr/stone-moat/wyd_100.html"
+      ],
+      "image_downloaded": false,
+      "verified_on": "2026-12-26",
+      "verified_status": "partially-verified",
+      "notes": "现存苏州狮子林最早期图像史料。2026-12-26 复核：①北京故宫页面（dpm.org.cn/vr/stone-moat/wyd_100.html）直接打开，载「元 倪瓒（款）狮子林图卷」「纸本 水墨」「纵三〇厘米 横一〇〇厘米」「《石渠宝笈》初编著录 贮养心殿 钤五玺」，正文称「可见为明人的仿摹之作无疑」，并载乾隆二十七年（1762）南巡至狮子林时「特命邮寄此卷至吴地，临摹一过并题诗一首留于吴中」；②台北故宫 digitalarchive 页面直抓被 Akamai 拒绝（Access Denied），核对所据为搜索引擎返回的页面全文：文物统一编号 故畫001123N000000000、作品号 故畫00112300000、尺寸与十二景（旧记录漏「雪夜兀立」，已补）、CC0/CC BY 4.0 原文。乾隆于圆明园长春园及避暑山庄仿建狮子林的画本即倪瓒（款）卷。"
+    },
+    {
+      "id": "IMG-003",
+      "bk": "BK-035",
+      "title": "张宏《止园图》册",
+      "artist": "[明] 张宏（约 1577–1660，吴门画派）",
+      "date": "明天启七年（1627，LACMA 条目页 Date Made: Ming dynasty, 1627；旧记另有 1627–1628 之说）",
+      "medium": "册页，纸本设色（LACMA 条目 Medium: Album leaf, ink and color on paper；全册二十开，分藏）",
+      "holdings": [
+        {
+          "institution": "洛杉矶郡立美术馆（LACMA）",
+          "collection": "《止园图》册页（Painting of Zhi Garden [Zhi Yuan Tu]，纸本设色；画心 32.07×34.61 cm，装裱 38.74×41.28 cm；Far Eastern Art Council Fund in honor of George Kuwayama 购藏。旧记录称本馆另藏 M.81.176.1、AC1995.166.1–.4）",
+          "accession_no": "AC1996.52.1（已核实）；M.81.176.1、AC1995.166.1–.4（未独立核实）"
+        },
+        {
+          "institution": "柏林亚洲艺术博物馆（Museum für Asiatische Kunst，SMB）",
+          "collection": "止园图册页（分藏；本轮未复核）",
+          "accession_no": null
+        }
+      ],
+      "original_copyright": "公有领域（作者卒于约 1660 年）",
+      "digital_reuse": "LACMA 该条目页（collections.lacma.org/object/73290）Classified as Paintings、Credit Line: Far Eastern Art Council Fund in honor of George Kuwayama；是否逐件标注 Open Access / 公有领域本轮未逐项确认，复用前须在馆方页面核验许可并规范标注馆藏号；柏林 SMB 馆藏须逐件核验其数字馆藏条款后使用。",
+      "urls": [
+        "https://collections.lacma.org/object/73290",
+        "https://recherche.smb.museum/"
+      ],
+      "image_downloaded": false,
+      "verified_on": "2026-12-26",
+      "verified_status": "partially-verified",
+      "notes": "写实记录明末江南大园（常州吴亮止园，非苏州园林）的池岸、曲廊、亭轩与漏墙，可作形制与铺装参考，须标明「常州止园」。2026-12-26 复核：LACMA 条目页确认题名 Painting of Zhi Garden [Zhi Yuan Tu]、张宏、Ming dynasty 1627、纸本设色册页、尺寸、Credit Line、馆藏号 AC1996.52.1，Selected Bibliography：Li, June; James Cahill, Paintings of Zhi Garden by Zhang Hong: Revisiting a Seventeenth-Century Chinese Garden (LACMA, 1996)；LACMA 检索页为客户端渲染，旧记录馆藏号 M.81.176.1、AC1995.166.1–.4 及「二十开分藏四处（柏林 8、Cahill 6、Mrs. Brandon 4、LACMA 2）」本轮未能独立核实。"
+    },
+    {
+      "id": "IMG-004",
+      "bk": "BK-036",
+      "title": "仇英《独乐园图》卷（Garden for Solitary Enjoyment / 獨樂園）",
+      "artist": "[明] 仇英（约 1494–1552，吴门四家之一）",
+      "date": "约明正德至嘉靖间（1515–1552）",
+      "medium": "绢本设色手卷（Handscroll; ink and light color on silk；画心 28×518.5 cm，全幅 32×1290.2 cm）",
+      "holdings": [
+        {
+          "institution": "克利夫兰艺术博物馆（Cleveland Museum of Art）",
+          "collection": "《独乐园图》卷（Garden for Solitary Enjoyment，獨樂園；John L. Severance Fund）",
+          "accession_no": "1978.67"
+        }
+      ],
+      "original_copyright": "公有领域（作者卒于约 1552 年）",
+      "digital_reuse": "克利夫兰艺术博物馆 Open Access，该条目 share_license_status=CC0（可下载高清图像入库并注明馆藏号 1978.67）。",
+      "urls": [
+        "https://clevelandart.org/art/1978.67"
+      ],
+      "image_downloaded": false,
+      "verified_on": "2026-12-26",
+      "verified_status": "confirmed",
+      "notes": "题材为北宋司马光洛阳独乐园，画面建筑装修与家具细节反映明代吴门工笔风格，可作建筑拆解参考图像（非苏州实景）。2026-12-26 经 Cleveland Open Access API（data.id 149414）复核：accession_number 1978.67、title Garden for Solitary Enjoyment / 獨樂園、creation_date 1515–52、technique Handscroll; ink and light color on silk、measurements Painting 28×518.5 cm / Overall 32×1290.2 cm、creditline John L. Severance Fund、share_license_status CC0，均与登记一致。"
+    },
+    {
+      "id": "IMG-005",
+      "bk": "BK-037",
+      "title": "徐扬《姑苏繁华图》（又名《盛世滋生图》）",
+      "artist": "[清] 徐扬（苏州人，乾隆朝宫廷画家）",
+      "date": "清乾隆二十四年（1759）",
+      "medium": "纸本设色长卷，纵 36.5 cm × 横 1241 cm（原名《盛世滋生图》）",
+      "holdings": [
+        {
+          "institution": "辽宁省博物馆",
+          "collection": "《姑苏繁华图》卷（原名《盛世滋生图》，纸本设色，纵 36.5 cm × 横 1241 cm）",
+          "accession_no": null
+        }
+      ],
+      "original_copyright": "公有领域（作者为清乾隆朝人）",
+      "digital_reuse": "馆藏高清影像版权归属辽宁省博物馆；仅可引用 Wikimedia Commons 等明确标注公有领域复用许可的版本（Commons File:Prosperous Suzhou.jpg 标注 PD-old-100-expired / PD-Art，35,311×1,010 px，19,045,769 字节），未经授权不搬运受保护的商业扫描。",
+      "urls": [
+        "https://whly.ln.gov.cn/whly/mtjj/2026030310584857640/index.shtml",
+        "https://commons.wikimedia.org/wiki/File:Prosperous_Suzhou.jpg"
+      ],
+      "image_downloaded": false,
+      "verified_on": "2026-12-26",
+      "verified_status": "corrected",
+      "notes": "全景描绘清乾隆盛世苏州自灵岩、木渎、山塘、虎丘至城内的水巷市井与园林宅第。2026-12-26 复核：辽宁省文化和旅游厅网站（2026-03-03）原文称《姑苏繁华图》「原名《盛世滋生图》，是清代苏州籍宫廷画家徐扬于乾隆二十四年（1759年）绘制的纸本设色长卷，纵36.5厘米，横1241厘米」，藏辽宁省博物馆——旧记录「绢本设色」有误，已改「纸本设色」并补尺寸与原名；Wikimedia Commons 文件页（File:Prosperous Suzhou.jpg）标注公有领域（PD-old-100-expired），文件 19,045,769 字节、35,311×1,010 像素，oldid 1111094095。复用前须逐件核验 Commons 许可标记。"
+    }
+  ]
+}

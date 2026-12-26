@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0.0",
+  "description": "F4 工坊纹样/铺地寓意之 KB 锚点（人工维护）：key 为 src/data/compendium.ts 的 LATTICE_MOTIFS / PAVING_PATTERNS 条目 id；值为 KB 条目引用列表（relation=direct 为原典直接述及该纹样/做法，related 为相关非专述）。另含工坊《园冶》评语卡引用的已核原文条目（studio_quotes）。",
+  "relation_definitions": {
+    "direct": "原典直接述及该纹样/做法",
+    "related": "原典述及同类概念或相关做法，非专述该纹样（必须以「相关」标注）"
+  },
+  "lattice": {
+    "lattice-ice-crack": [
+      { "id": "YY-06-11", "relation": "direct", "note": "《园冶·装折》冰裂式：冰裂惟风窗之最宜者，其文致减雅" },
+      { "id": "YYF-zhuangzhe-056", "relation": "direct", "note": "《园冶》图式：风窗式·冰裂式" },
+      { "id": "YY-10-04", "relation": "related", "note": "相关非专述：《铺地》冰裂地，同纹用于铺地而非窗格" }
+    ],
+    "lattice-begonia": [
+      { "id": "YY-08-08", "relation": "direct", "note": "《园冶·门窗》诸花样窗空式目：海棠式（P.198）" },
+      { "id": "YYF-menchuang-026", "relation": "direct", "note": "《园冶》图式：海棠式（门窗空）" }
+    ],
+    "lattice-swastika": [
+      { "id": "YY-07-01", "relation": "related", "note": "相关非专述：《园冶·栏杆》总论称古之回文万字一概屏去，不取万字纹栏杆；语料无万字窗格专述" }
+    ],
+    "lattice-octagonal": [
+      { "id": "YY-08-07", "relation": "direct", "note": "《园冶·门窗》八方式・六方式：斯亦可为门空" },
+      { "id": "YYF-menchuang-020", "relation": "direct", "note": "《园冶》图式：八方式（正八角窗/门空）" },
+      { "id": "YYF-menchuang-021", "relation": "direct", "note": "《园冶》图式：六方式（正六角空窗）" },
+      { "id": "YYF-zhuangzhe-045", "relation": "direct", "note": "《园冶》图式：八方式（槅棂八方式）" }
+    ],
+    "lattice-rhombus": [
+      { "id": "YY-08-08", "relation": "direct", "note": "《园冶·门窗》诸花样窗空式目：菱花式（P.196）" },
+      { "id": "YYF-menchuang-022", "relation": "direct", "note": "《园冶》图式：菱花式" },
+      { "id": "YY-06-04", "relation": "related", "note": "相关非专述：《装折》户槅称古之户槅多于方眼而菱花者" }
+    ],
+    "lattice-ruyi": [
+      { "id": "YY-08-05", "relation": "direct", "note": "《园冶·门窗》如意式：莲瓣、如意、贝叶，斯三式宜供佛所用" },
+      { "id": "YY-08-08", "relation": "direct", "note": "《园冶·门窗》诸花样窗空式目：如意式（P.196）" },
+      { "id": "YYF-menchuang-009", "relation": "direct", "note": "《园冶》图式：如意式（门洞）" },
+      { "id": "YYF-menchuang-023", "relation": "direct", "note": "《园冶》图式：如意式（窗洞）" }
+    ],
+    "lattice-plum": [
+      { "id": "YY-06-14", "relation": "direct", "note": "《园冶·装折》梅花式：梅花风窗宜分瓣做，用梅花转心于中" },
+      { "id": "YY-06-15", "relation": "direct", "note": "《园冶·装折》梅花开式" },
+      { "id": "YYF-zhuangzhe-059", "relation": "direct", "note": "《园冶》图式：风窗式·梅花式" },
+      { "id": "YYF-zhuangzhe-060", "relation": "direct", "note": "《园冶》图式：风窗式·梅花开式" },
+      { "id": "YYF-menchuang-024", "relation": "direct", "note": "《园冶》图式：梅花式（窗洞）" },
+      { "id": "YY-08-08", "relation": "direct", "note": "《园冶·门窗》诸花样窗空式目：梅花式（P.197）" }
+    ],
+    "lattice-fan": [
+      { "id": "XQOJ-JS-02-006", "relation": "direct", "note": "《闲情偶寄》取景在借：窗四面皆实，独虚其中，而为「便面」之形（扇面窗）" }
+    ],
+    "lattice-vase": [
+      { "id": "YYF-menchuang-012", "relation": "direct", "note": "《园冶》图式：汉瓶式（式一）" },
+      { "id": "YYF-menchuang-013", "relation": "direct", "note": "《园冶》图式：汉瓶式·式二" },
+      { "id": "YYF-menchuang-014", "relation": "direct", "note": "《园冶》图式：汉瓶式·式三" },
+      { "id": "YYF-menchuang-015", "relation": "direct", "note": "《园冶》图式：汉瓶式·式四" },
+      { "id": "YYF-menchuang-016", "relation": "direct", "note": "《园冶》图式：花觚式" },
+      { "id": "YYF-menchuang-017", "relation": "direct", "note": "《园冶》图式：著草瓶式" },
+      { "id": "YY-00-17", "relation": "related", "note": "相关非专述：《园冶》原书目录列汉瓶等式目（目录条目，非正文）" }
+    ],
+    "lattice-bamboo": [
+      { "id": "YYF-qiangyuan-004", "relation": "direct", "note": "《园冶》图式：竹节式四（漏明墙式四）" },
+      { "id": "YYF-qiangyuan-013", "relation": "direct", "note": "《园冶》图式：漏明墙式十三（竹节间方框式）" },
+      { "id": "YYF-qiangyuan-016", "relation": "direct", "note": "《园冶》图式：漏明墙式十六（大竹节双杠式）" },
+      { "id": "CWZ-02-038", "relation": "related", "note": "相关非专述：《长物志》竹论竹之品格与种植，非窗格做法" }
+    ]
+  },
+  "paving": {
+    "paving-ice-crack": [
+      { "id": "YY-10-04", "relation": "direct", "note": "《园冶·铺地》冰裂地：乱青版石，斗冰裂纹" },
+      { "id": "YY-10-01", "relation": "direct", "note": "《园冶·铺地》总论：破方砖可留大用，绕梅花磨斗，冰裂纷纭" }
+    ],
+    "paving-crane-deer": [
+      { "id": "YY-10-03", "relation": "related", "note": "相关非专述：《铺地》鹅子地称「如嵌鹤鹿狮球，犹类狗者可笑」——原文对鹤鹿嵌纹持批评，非倡导；吉祥寓意属民俗/本库编述" }
+    ],
+    "paving-begonia": [
+      { "id": "YY-10-07", "relation": "direct", "note": "《园冶·铺地》图式题记：海棠式（用砖嵌鹅子砌）" },
+      { "id": "YYF-pudi-011", "relation": "direct", "note": "《园冶》图式：海棠式（砖嵌鹅子砌）" }
+    ],
+    "paving-bubujin": [
+      { "id": "YY-10-05", "relation": "direct", "note": "《园冶·铺地》诸砖地：方胜、叠胜、步步胜者，古之常套也" }
+    ],
+    "paving-coins": [
+      { "id": "YY-09-04", "relation": "related", "note": "相关非专述：原文为漏砖墙「瓦砌连钱」式（墙垣，非铺地）；铺地古钱纹未见《园冶》专条" },
+      { "id": "YY-10-01", "relation": "related", "note": "相关非专述：《铺地》总论「近砌亦可回文」，未明指古钱纹" }
+    ],
+    "paving-mat-weave": [
+      { "id": "YY-10-05", "relation": "direct", "note": "《园冶·铺地》诸砖地：今之人字、蓆纹、斗纹，量砖长短合宜可也" },
+      { "id": "YY-10-06", "relation": "direct", "note": "《园冶·铺地》图式题记：人字式・蓆纹式・间方式・斗纹式，用砖仄砌" },
+      { "id": "YYF-pudi-002", "relation": "direct", "note": "《园冶》图式：蓆纹式（砖刄砌）" }
+    ],
+    "paving-herringbone": [
+      { "id": "YY-10-05", "relation": "direct", "note": "《园冶·铺地》诸砖地：今之人字、蓆纹、斗纹" },
+      { "id": "YY-10-06", "relation": "direct", "note": "《园冶·铺地》图式题记：人字式，用砖仄砌" },
+      { "id": "YYF-pudi-001", "relation": "direct", "note": "《园冶》图式：人字式（砖刄砌）" }
+    ]
+  },
+  "studio_quotes": [
+    { "entry_id": "YY-01-03", "note": "《园冶·兴造论》：「园林巧于因借，精在体宜」" },
+    { "entry_id": "YY-02-01", "note": "《园冶·园说》：「虽由人作，宛自天开」" }
+  ]
+}

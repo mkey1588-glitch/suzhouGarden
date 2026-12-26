@@ -10,7 +10,12 @@
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
     "audit:fidelity": "node scripts/audit-fidelity.mjs",
-    "audit:matrix": "node scripts/audit-matrix-probe.mjs"
+    "audit:matrix": "node scripts/audit-matrix-probe.mjs",
+    "kb:build": "node knowledge/kb/tools/build.mjs",
+    "kb:audit": "node knowledge/kb/tools/audit.mjs",
+    "kb:export": "node knowledge/kb/tools/export.mjs",
+    "kb:stats": "node knowledge/kb/tools/kb.mjs stats",
+    "kb:search": "node knowledge/kb/tools/kb.mjs search"
   },
   "dependencies": {
     "lucide-react": "^0.487.0",

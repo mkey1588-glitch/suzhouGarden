@@ -1,0 +1,15 @@
+{{header2
+| title    = [[../]]
+| section  = 伍跋
+| previous = [[../陶庵夢憶補|陶庵夢憶補]]
+| next     = 
+| notes    = {{Textquality|50%}}
+}}
+
+{{:陶庵夢憶跋}}
+
+{{footer
+| previous = [[../陶庵夢憶補|陶庵夢憶補]]
+| next     = 
+}}
+[[Category:陶庵夢憶|伍跋]]

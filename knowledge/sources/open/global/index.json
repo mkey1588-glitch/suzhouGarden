@@ -1,0 +1,194 @@
+{
+  "fetched": "2026-12-25",
+  "license_note": "全部为公有领域作品原文（作者逝世逾百年或出版已逾百年）。快照仅保留原文层：Project Gutenberg 头尾与许可、青空文庫 底本/入力说明、Internet Archive 扫描馆藏页与 OCR 页眉页码等非原文内容，或已剔除或在 parse-open.mjs 解析时过滤；PG #39803 的 1978 年导论/注释层不取。",
+  "schema_version": "1.0.0",
+  "snapshot_count": 7,
+  "source": "projectgutenberg.org / aozora.gr.jp / archive.org",
+  "sources": [
+    {
+      "author": "芥川龍之介",
+      "card_url": "https://www.aozora.gr.jp/cards/000879/card51215.html",
+      "edition": "青空文庫 作品カード 51215（ファイル 51215_ruby_56333.zip、2015-04-06 作成；底本：講談社文芸文庫『上海游記・江南游記』2001、親本：岩波書店『芥川龍之介全集 第八巻』1996）",
+      "extraction": "解压 zip 内 shanhai_yuki.txt → CP932 解码为 UTF-8，全文落盘（含青空文庫冒頭の記号説明・底本情報，解析時に除去）；换行统一为 LF。",
+      "id": "aozora-51215",
+      "language": "ja",
+      "license": "public-domain",
+      "raw": {
+        "bytes": 78559,
+        "encoding": "CP932",
+        "file_name": "shanhai_yuki.txt",
+        "sha256": "10b15d459ba0b8784ef8dd53f964b25855474c5ed917999a321804bf54c0747b",
+        "zip_bytes": 39681,
+        "zip_sha256": "24aa0b943902d280b16fcea34b9cf2194c3b73c37ff726404013ad48442ff51d"
+      },
+      "retrieved": "2026-12-25",
+      "script": "Jpan",
+      "site": "www.aozora.gr.jp",
+      "snapshot": {
+        "bytes": 116896,
+        "chars": 39530,
+        "file": "knowledge/sources/open/global/aozora-51215-shanghai-yuki.txt",
+        "lines": 340,
+        "sha256": "9d8b0378db97ba55f84be0700b2d38c0937006a344f6233fbfa67839822aa2db"
+      },
+      "title": "上海遊記",
+      "url": "https://www.aozora.gr.jp/cards/000879/files/51215_ruby_56333.zip"
+    },
+    {
+      "author": "Kakuzo Okakura (岡倉覚三, 1862–1913)",
+      "edition": "Project Gutenberg eBook #769（Release 1997-01-01，updated 2016-01-17；原书 New York: Fox, Duffield & Company, 1906）",
+      "extraction": "取 *** START OF *** 与 *** END OF *** 之间正文（去 Project Gutenberg 头尾与许可文本）；原始换行 CRLF 统一为 LF。",
+      "gutenberg_id": 769,
+      "id": "pg-769",
+      "language": "en",
+      "license": "public-domain",
+      "raw": {
+        "bytes": 124551,
+        "lines": 2120,
+        "sha256": "5a2758728da8a4aa7927cd77a98894f192fe8b2beaf1499a71700efd1312ee37"
+      },
+      "retrieved": "2026-12-25",
+      "script": "Latn",
+      "site": "www.gutenberg.org",
+      "snapshot": {
+        "bytes": 105126,
+        "chars": 105126,
+        "file": "knowledge/sources/open/global/gutenberg-769-book-of-tea.txt",
+        "lines": 1731,
+        "sha256": "515c0b74cd74dc9e558c69ff74b25387a69c5291a9e8ec1358e800807bff2c57"
+      },
+      "title": "The Book of Tea",
+      "url": "https://www.gutenberg.org/cache/epub/769/pg769.txt"
+    },
+    {
+      "author": "Robert Fortune (1812–1880)",
+      "edition": "Project Gutenberg eBook #54720（Release 2017-05-14，updated 2024-10-23；原书 London: John Murray, 1847）选章 CHAP. XIII（Shanghae 1844 / Soo-chow-foo）",
+      "extraction": "取 CHAP. XIII. 标题行至 CHAP. XIV. 标题行之前（含 CHAP. XIII 章题与注释 [1]）；不含其余章节与 PG 头尾。",
+      "gutenberg_id": 54720,
+      "id": "pg-54720",
+      "language": "en",
+      "license": "public-domain",
+      "raw": {
+        "bytes": 622723,
+        "lines": 10269,
+        "sha256": "d53fc5e76d000643c49bd9fbdb78a7ebf007f7d877a3f9f8e69609bc621ebef1"
+      },
+      "retrieved": "2026-12-25",
+      "script": "Latn",
+      "site": "www.gutenberg.org",
+      "snapshot": {
+        "bytes": 31811,
+        "chars": 31809,
+        "file": "knowledge/sources/open/global/gutenberg-54720-chap13.txt",
+        "lines": 516,
+        "sha256": "1248966c1a9108db4304fef84a62955468cd1326c49755b8f433350046dabf8b"
+      },
+      "title": "Three Years' Wanderings in the Northern Provinces of China — CHAP. XIII",
+      "url": "https://www.gutenberg.org/cache/epub/54720/pg54720.txt"
+    },
+    {
+      "author": "Sir William Chambers (1723–1796)",
+      "edition": "Project Gutenberg eBook #39803（2012-05-26；底本为 Augustan Reprint Society 1978 影印本，含 1978 年导论；原书 1773 London: W. Griffin，附于 A Dissertation on Oriental Gardening 第 2 版）",
+      "extraction": "仅取 1773 年原文（自 PREFACE. 起至 Transcriber's note 前，含 Introduction、Discourse 与 FOOTNOTES 注 [20]–[32]）；1978 年 Richard Quaintance 导论/注释/参考书目（PG 文本前段）与 PG 头尾一律不取。",
+      "gutenberg_id": 39803,
+      "id": "pg-39803",
+      "language": "en",
+      "license": "public-domain",
+      "raw": {
+        "bytes": 107023,
+        "lines": 1996,
+        "sha256": "148af2e17aa062f0b2f85292036b4a7054f588da42725747d2df9137f4467f6e"
+      },
+      "retrieved": "2026-12-25",
+      "script": "Latn",
+      "site": "www.gutenberg.org",
+      "snapshot": {
+        "bytes": 58576,
+        "chars": 58576,
+        "file": "knowledge/sources/open/global/gutenberg-39803-explanatory-discourse.txt",
+        "lines": 1005,
+        "sha256": "b244a61c5e30cb4350aaab77e150cb8ca013fe8d5b183eed2885cae5690a8d38"
+      },
+      "title": "An Explanatory Discourse by Tan Chet-qua of Quang-chew-fu, Gent.",
+      "url": "https://www.gutenberg.org/cache/epub/39803/pg39803.txt"
+    },
+    {
+      "author": "Jean-Denis Attiret (1702–1768)",
+      "edition": "Internet Archive 扫描本（Fisher - University of Toronto 藏本）OCR：Lettres édifiantes et curieuses, XXVIIe Recueil, Paris: Le Clerc, 1749；本快照取 Fr. Attiret 1743-11-01 北京长信（书目页 lines 1317–3055）。（IA 元数据 date 著录 1717 有误，据卷内出版许可作 1749。）",
+      "extraction": "取 OCR 全文 line 1317（A Pékin, le i. Novembre 1743）至 line 3055（Jéfuite,）止，含日期行、称呼 ONSIEUR 与署名；书前他篇与下一封 P. Margat 信不取。原始换行 CRLF → LF。",
+      "ia_identifier": "lettresdifiant27pari",
+      "id": "ia-lettresdifiant27pari",
+      "language": "fr",
+      "license": "public-domain",
+      "raw": {
+        "bytes": 487033,
+        "lines": 15240,
+        "sha256": "08962e3553403b82b3d92c2d7eb2474c91a74bff58c425a89fe195fc5cc16f23"
+      },
+      "retrieved": "2026-12-25",
+      "script": "Latn",
+      "site": "archive.org",
+      "snapshot": {
+        "bytes": 56315,
+        "chars": 55185,
+        "file": "knowledge/sources/open/global/internet-archive-lettres27-attiret-1743.txt",
+        "lines": 1740,
+        "sha256": "dfbcbd0474197129f903b9fd98dd9f639e444b99016d0bdcabcb3353ee944262"
+      },
+      "title": "Lettres édifiantes et curieuses, XXVIIe Recueil — Lettre du Frère Attiret (Pékin, 1er novembre 1743)",
+      "url": "https://archive.org/download/lettresdifiant27pari/lettresdifiant27pari_djvu.txt"
+    },
+    {
+      "author": "Claude-Henri Watelet (1718–1786)",
+      "edition": "Internet Archive 扫描本 OCR：Essai sur les jardins, A Paris: Chez Prault, Saillant & Nyon, Pissot, 1774；取其中〈LE JARDIN CHINOIS〉一章（含书页眉 DES JARDINS 页码）",
+      "extraction": "取 OCR 全文「LE JARDIN CHINOIS.」行至「LE JARDIN FRANÇOIS.」行之前；其余章节不取。原始换行 CRLF → LF。",
+      "ia_identifier": "essaisurlesjardi00wate",
+      "id": "ia-essaisurlesjardi00wate",
+      "language": "fr",
+      "license": "public-domain",
+      "raw": {
+        "bytes": 164136,
+        "lines": 4617,
+        "sha256": "b89cf093869c461363a850b2094c8d96d1b4772fcfb11b66de29b3c40a02daee"
+      },
+      "retrieved": "2026-12-25",
+      "script": "Latn",
+      "site": "archive.org",
+      "snapshot": {
+        "bytes": 13355,
+        "chars": 13060,
+        "file": "knowledge/sources/open/global/internet-archive-watelet-jardin-chinois.txt",
+        "lines": 362,
+        "sha256": "f2dad583c4198598271243e37a0edf11f859438292ba80cb3ab5c08ce3d3550b"
+      },
+      "title": "Essai sur les jardins — LE JARDIN CHINOIS",
+      "url": "https://archive.org/download/essaisurlesjardi00wate/essaisurlesjardi00wate_djvu.txt"
+    },
+    {
+      "author": "Marie Luise Gothein (1863–1931)",
+      "edition": "Internet Archive 扫描本（Biblioteka Główna Politechniki Wrocławskiej 藏本）OCR：Geschichte der Gartenkunst, Bd. 2, Jena: Eugen Diederichs, 1914；取第十四章 China und Japan（S. 319–363）",
+      "extraction": "取 OCR 全文 line 13823「XIV. CHINA UND JAPAN」至 line 15956（次章「XV. DER ENGLISCHE LAND-」前一行）；含页眉页码与图注 OCR。原始换行 CRLF → LF。",
+      "ia_identifier": "dbc.wroc.pl.008617",
+      "id": "ia-dbc.wroc.pl.008617",
+      "language": "de",
+      "license": "public-domain",
+      "raw": {
+        "bytes": 1175886,
+        "lines": 26279,
+        "sha256": "7f3ba4f1a302bd86fb25238d1eed65c40d82c832862abd5db402aaee01b23331"
+      },
+      "retrieved": "2026-12-25",
+      "script": "Latn",
+      "site": "archive.org",
+      "snapshot": {
+        "bytes": 111039,
+        "chars": 108944,
+        "file": "knowledge/sources/open/global/internet-archive-gothein-bd2-kap14.txt",
+        "lines": 2133,
+        "sha256": "fe1318279acd6fdbaf5f5c19128e29460e49dc72c09a7ce4219d032d95d6715b"
+      },
+      "title": "Geschichte der Gartenkunst, Bd. 2 — XIV. Kapitel: China und Japan",
+      "url": "https://archive.org/download/dbc.wroc.pl.008617/008617_djvu.txt"
+    }
+  ]
+}

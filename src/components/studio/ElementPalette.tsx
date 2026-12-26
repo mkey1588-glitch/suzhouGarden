@@ -17,13 +17,16 @@ import {
   Waves,
   X,
 } from 'lucide-react';
-import { ELEMENT_CATALOG } from '../../engine/elementCatalog';
+import { ELEMENT_CATALOG, ELEMENT_CATALOG_BY_KIND } from '../../engine/elementCatalog';
+import { PAVING_PATTERNS } from '../../data/compendium';
+import { ANATOMY_KB_MAP, MOTIF_KB_MAP } from '../../data/kb.views.generated';
 import type {
   ElementCatalogItem,
   ElementKind,
   StudioTool,
   TerrainCellType,
 } from '../../types/blueprint';
+import { KbAnchorDisclosure } from '../dossier/KbRefList';
 
 export type PaletteGroupId =
   | 'buildings'
@@ -436,6 +439,59 @@ export const ElementPalette: React.FC<ElementPaletteProps> = ({
         )}
       </div>
 
+      {/* F4：花街铺地寓意与知识库锚点（选择「花街铺地」笔刷时展示 7 式） */}
+      {terrainBrush === 'paving' && (
+        <div className="border-b border-[#2E3A42]/10 bg-[#F6F2E9]/45 px-3 py-2.5">
+          <details
+            open={activeTool === 'paint_terrain'}
+            className="rounded-lg border border-[#B88B4A]/30 bg-[#FBF9F4]"
+          >
+            <summary className="flex min-h-6 cursor-pointer select-none flex-wrap items-center gap-1.5 rounded-lg px-2 py-1.5 text-[10px] leading-4 hover:bg-[#F6F2E9]">
+              <span className="font-serif-sc text-[11px] font-semibold text-[#181F26]">
+                花街铺地寓意与出处
+              </span>
+              <span className="rounded bg-[#B88B4A]/12 px-1 py-px text-[9px] leading-4 text-[#7A5722]">
+                {PAVING_PATTERNS.length} 式
+              </span>
+            </summary>
+            <div className="museum-scroll max-h-64 space-y-1.5 overflow-y-auto border-t border-[#B88B4A]/20 p-2">
+              {PAVING_PATTERNS.map((p) => {
+                const anchors = MOTIF_KB_MAP.paving[p.id] ?? [];
+                return (
+                  <div
+                    key={p.id}
+                    className="rounded-md border border-[#2E3A42]/10 bg-white/70 p-2"
+                  >
+                    <div className="flex flex-wrap items-center gap-1.5">
+                      <span className="font-serif-sc text-[11px] font-semibold text-[#181F26]">
+                        {p.name}
+                      </span>
+                      <span className="text-[9px] leading-4 text-[#6E787B]">
+                        寓意（本库编述）
+                      </span>
+                    </div>
+                    <p className="mt-0.5 text-[10px] leading-4 text-[#2E3A42]/90">
+                      {p.symbolism}
+                    </p>
+                    {anchors.length > 0 ? (
+                      <KbAnchorDisclosure
+                        refs={anchors}
+                        label="原文 / 图式锚点"
+                        className="mt-1.5"
+                      />
+                    ) : (
+                      <p className="mt-1.5 text-[10px] leading-4 text-[#6E787B]">
+                        知识库暂无对应原文锚点（寓意为本库编述）
+                      </p>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
+          </details>
+        </div>
+      )}
+
       {/* Classical 35-Module Palette */}
       <div className="flex min-h-0 flex-1 flex-col">
         <div className="border-b border-[#2E3A42]/10 px-3 pt-2.5 pb-2">
@@ -566,6 +622,40 @@ export const ElementPalette: React.FC<ElementPaletteProps> = ({
               );
             })
           )}
+
+          {/* F4：当前选中构件（营建构件工具）的寓意与知识库锚点 */}
+          {activeTool === 'place_element' &&
+            (() => {
+              const meta = ELEMENT_CATALOG_BY_KIND[placeKind];
+              if (!meta) return null;
+              const anchors = ANATOMY_KB_MAP.kinds[placeKind] ?? [];
+              return (
+                <div className="mt-2 rounded-lg border border-[#B88B4A]/30 bg-[#FBF9F4] p-2">
+                  <div className="flex flex-wrap items-center gap-1.5">
+                    <span className="font-serif-sc text-[11px] font-semibold text-[#181F26]">
+                      {meta.name}
+                    </span>
+                    <span className="text-[9px] leading-4 text-[#6E787B]">
+                      构件寓意（本库编述）
+                    </span>
+                  </div>
+                  <p className="mt-0.5 text-[10px] leading-4 text-[#2E3A42]/90">
+                    {meta.summary}
+                  </p>
+                  {anchors.length > 0 ? (
+                    <KbAnchorDisclosure
+                      refs={anchors}
+                      label="古典依据（原文 / 图式）"
+                      className="mt-1.5"
+                    />
+                  ) : (
+                    <p className="mt-1.5 text-[10px] leading-4 text-[#6E787B]">
+                      该构件知识库暂无对应原文锚点（寓意与说明为本库编述）
+                    </p>
+                  )}
+                </div>
+              );
+            })()}
         </div>
       </div>
 

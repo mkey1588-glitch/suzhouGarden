@@ -1,0 +1,1340 @@
+{
+  "citations": [
+    {
+      "attribution_claim": "明·计成《园冶·屋宇》",
+      "attribution_note": "两段均逐字可核：第一段出《园冶·立基》總論 YY-04-01（原文「凡園圃立基，定廳堂為主。先乎取景，妙在朝南」），第二段出《园冶·屋宇》堂 YY-05-03（原文「堂者，當也。謂當正向陽之屋，以取堂堂高顯之義」）。原署名只写「《园冶·屋宇》」，未含〈立基〉——出处不完整，展示时应改双出处（YY-04-01 + YY-05-03）。",
+      "id": "CIT-001",
+      "kb_refs": [
+        "YY-04-01",
+        "YY-05-03"
+      ],
+      "quote": "「凡园圃立基，定厅堂为主。先乎取景，妙在朝南。……堂者，当也，谓当正向阳之屋，以取堂堂高显之义。」——明·计成《园冶·屋宇》",
+      "segments": [
+        {
+          "kb_refs": [
+            "YY-04-01"
+          ],
+          "status": "verbatim",
+          "text": "凡园圃立基，定厅堂为主。先乎取景，妙在朝南"
+        },
+        {
+          "kb_refs": [
+            "YY-05-03"
+          ],
+          "status": "verbatim",
+          "text": "堂者，当也，谓当正向阳之屋，以取堂堂高显之义"
+        }
+      ],
+      "status": "verbatim",
+      "target": {
+        "array": "ARCHITECTURE_TYPOLOGIES",
+        "array_label": "建筑形制",
+        "field": "classicalQuote",
+        "kind": "compendium.item",
+        "label": "厅堂",
+        "ref": "typo-hall-main"
+      },
+      "verified": true
+    },
+    {
+      "attribution_claim": "江南营造古制",
+      "attribution_note": "署名「江南营造古制」为泛称，非具体典籍；当前 27 部语料无此句逐字出处（「鸳鸯」另见 ZSBJ-08-022〈梅花紙帳〉引诗「道人還了鴛鴦債」、ZSBJ-14-014〈論饒器新窯古窯〉「鴛鴦心者」，均与鸳鸯厅形制无涉；图式描述 YYF-wuyu-005 等属派生层）。『鸳鸯厅』为苏式厅堂形制（一屋前后分作南北两厅），属编者综合表述。",
+      "id": "CIT-002",
+      "kb_refs": [],
+      "quote": "「厅事一屋而分前后，南向敞明以迎冬日，北向幽敞以纳夏凉；梁架异形，屏罩居中，如鸳鸯并栖。」——江南营造古制",
+      "segments": [
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "厅事一屋而分前后，南向敞明以迎冬日，北向幽敞以纳夏凉；梁架异形，屏罩居中，如鸳鸯并栖。"
+        }
+      ],
+      "status": "editorial",
+      "target": {
+        "array": "ARCHITECTURE_TYPOLOGIES",
+        "array_label": "建筑形制",
+        "field": "classicalQuote",
+        "kind": "compendium.item",
+        "label": "鸳鸯厅",
+        "ref": "typo-hall-mandarin"
+      },
+      "verified": false
+    },
+    {
+      "attribution_claim": "明·文震亨《长物志·室庐》",
+      "attribution_note": "署名《长物志·室庐》即《长物志》卷一；引文实为拼合改写，非逐字：① 首段「书斋宜明净，不可太敞。明净可以爽心神，宏敞则伤目力」与四库全书本《長物志》卷一「山齋」CWZ-01-007（「宜明淨，不可太敞。明淨可爽心神，太敞則費目力」）最长逐字重合 10 字，与《遵生八牋》卷七〈高子書齋說〉ZSBJ-07-010（「書齋宜明凈，不可太敞。明凈可爽心神，宏敞則傷目力」）重合 12 字；② 次段「窗外四壁，薜萝满墙，中列松桧盆景，或建兰一二，绕砌种以翠芸草令遍，茂则青葱郁然」不见于 CWZ-01-007（最长重合 9 字），几近逐字出 ZSBJ-07-010（「窗外四壁，薜蘿滿墻，中列松檜盆景，或建蘭一二，繞砌種以翠雲草令遍，茂則青蔥鬱然」，最长重合 24/34 字，仅「翠芸草」与「翠雲草」一字之差）；全句合计与 ZSBJ-07-010 最长连续重合 33 字。两段均未达逐字，仍判 adapted；kb_refs 并列 CWZ-01-007 与 ZSBJ-07-010（2026-12-26 新增《遵生八牋》後復核修訂）。此条纠正《三期报告》§5.2「在已入库四库本全文中未检出」的结论：该报告仅按「……」切整段且繁简归一表不全，改用全表归一后逐子句可检出；原注谓「窗外四壁，薜萝满墙」「松桧盆景」「建兰」等语属编者增饰亦不确，已见于 ZSBJ-07-010。",
+      "id": "CIT-003",
+      "kb_refs": [
+        "CWZ-01-007",
+        "ZSBJ-07-010"
+      ],
+      "quote": "「书斋宜明净，不可太敞。明净可以爽心神，宏敞则伤目力。……窗外四壁，薜萝满墙，中列松桧盆景，或建兰一二，绕砌种以翠芸草令遍，茂则青葱郁然。」——明·文震亨《长物志·室庐》",
+      "segments": [
+        {
+          "kb_refs": [
+            "CWZ-01-007",
+            "ZSBJ-07-010"
+          ],
+          "status": "adapted",
+          "text": "书斋宜明净，不可太敞。明净可以爽心神，宏敞则伤目力"
+        },
+        {
+          "kb_refs": [
+            "CWZ-01-007",
+            "ZSBJ-07-010"
+          ],
+          "status": "adapted",
+          "text": "窗外四壁，薜萝满墙，中列松桧盆景，或建兰一二，绕砌种以翠芸草令遍，茂则青葱郁然"
+        }
+      ],
+      "status": "adapted",
+      "target": {
+        "array": "ARCHITECTURE_TYPOLOGIES",
+        "array_label": "建筑形制",
+        "field": "classicalQuote",
+        "kind": "compendium.item",
+        "label": "轩馆书斋",
+        "ref": "typo-study"
+      },
+      "verified": false
+    },
+    {
+      "attribution_claim": "明·计成《园冶·屋宇》",
+      "attribution_note": "首句逐字可核：YY-05-11（原文冠「《釋名》云：」，作「亭者，停也，所以停憩遊行也」）。后句为改写：原文「造式無定，自三角、四角、五角、梅花、六角、橫圭、八角至十字，隨意合宜則製」，引文改列「四方、六角、八角……圆亭、梅花亭」并续「皆因地制宜，点景之眼」，最长逐字重合 8 字（「造式无定自三角四」）。原署名《园冶·屋宇》与出处一致。",
+      "id": "CIT-004",
+      "kb_refs": [
+        "YY-05-11"
+      ],
+      "quote": "「亭者，停也，所以停憩游行也。……造式无定，自三角、四方、六角、八角以至圆亭、梅花亭，皆因地制宜，点景之眼。」——明·计成《园冶·屋宇》",
+      "segments": [
+        {
+          "kb_refs": [
+            "YY-05-11"
+          ],
+          "status": "verbatim",
+          "text": "亭者，停也，所以停憩游行也"
+        },
+        {
+          "kb_refs": [
+            "YY-05-11"
+          ],
+          "status": "adapted",
+          "text": "造式无定，自三角、四方、六角、八角以至圆亭、梅花亭，皆因地制宜，点景之眼"
+        }
+      ],
+      "status": "partial",
+      "target": {
+        "array": "ARCHITECTURE_TYPOLOGIES",
+        "array_label": "建筑形制",
+        "field": "classicalQuote",
+        "kind": "compendium.item",
+        "label": "亭",
+        "ref": "typo-pavilion"
+      },
+      "verified": false
+    },
+    {
+      "attribution_claim": "《园冶》变式与苏作巧构",
+      "attribution_note": "署名「《园冶》变式与苏作巧构」为概括语，非原文；《园冶》全书无「半亭」「扇亭」专条（库内 0 命中）。相关可参《园冶·屋宇》亭（YY-05-11）、廊（YY-05-16），门空有月窗式（YY-08-06）、诸花樣窗空式（YY-08-08）。属编者归纳。",
+      "id": "CIT-005",
+      "kb_refs": [],
+      "quote": "「园地窄狭之处，倚壁作半亭以省地；临池转折之间，拟折扇为亭轩，一扇收尽风月。」——《园冶》变式与苏作巧构",
+      "segments": [
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "园地窄狭之处，倚壁作半亭以省地；临池转折之间，拟折扇为亭轩，一扇收尽风月。"
+        }
+      ],
+      "status": "editorial",
+      "target": {
+        "array": "ARCHITECTURE_TYPOLOGIES",
+        "array_label": "建筑形制",
+        "field": "classicalQuote",
+        "kind": "compendium.item",
+        "label": "半亭与扇亭",
+        "ref": "typo-pavilion-fan"
+      },
+      "verified": false
+    },
+    {
+      "attribution_claim": "明·计成《园冶》意旨",
+      "attribution_note": "署名「明·计成《园冶》意旨」为意旨概括、非原文：《园冶·屋宇》有樓（YY-05-08「重屋曰樓」）、臺（YY-05-09）、閣（YY-05-10「閣者，四阿開四牖」）诸条，但无「居高收远景、偏隅衬大局」之文。属编者释义。",
+      "id": "CIT-006",
+      "kb_refs": [],
+      "quote": "「楼阁宜居高以收远景，宜偏隅以衬大局；登临其上，俯仰园内林泉，远借郊外峰塔，乃全园之高远境。」——明·计成《园冶》意旨",
+      "segments": [
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "楼阁宜居高以收远景，宜偏隅以衬大局；登临其上，俯仰园内林泉，远借郊外峰塔，乃全园之高远境。"
+        }
+      ],
+      "status": "editorial",
+      "target": {
+        "array": "ARCHITECTURE_TYPOLOGIES",
+        "array_label": "建筑形制",
+        "field": "classicalQuote",
+        "kind": "compendium.item",
+        "label": "楼阁",
+        "ref": "typo-tower"
+      },
+      "verified": false
+    },
+    {
+      "attribution_claim": "明·计成《园冶·屋宇》",
+      "attribution_note": "前两段出《园冶·屋宇》榭 YY-05-12：原文「《釋名》云：榭者，藉也。藉景而成者也。或水邊，或花畔，制亦隨態」。首段逐字；次段「制亦随地」系改「制亦隨態」一字，最长逐字重合 9 字。后段「半架水面…影自波间动」非原文，属编者描写。",
+      "id": "CIT-007",
+      "kb_refs": [
+        "YY-05-12"
+      ],
+      "quote": "「榭者，藉也，藉景而成者也。或水边，或花畔，制亦随地。……半架水面，凭栏赏荷，风从水上生，影自波间动。」——明·计成《园冶·屋宇》",
+      "segments": [
+        {
+          "kb_refs": [
+            "YY-05-12"
+          ],
+          "status": "verbatim",
+          "text": "榭者，藉也，藉景而成者也"
+        },
+        {
+          "kb_refs": [
+            "YY-05-12"
+          ],
+          "status": "adapted",
+          "text": "或水边，或花畔，制亦随地"
+        },
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "半架水面，凭栏赏荷，风从水上生，影自波间动"
+        }
+      ],
+      "status": "partial",
+      "target": {
+        "array": "ARCHITECTURE_TYPOLOGIES",
+        "array_label": "建筑形制",
+        "field": "classicalQuote",
+        "kind": "compendium.item",
+        "label": "水榭",
+        "ref": "typo-waterside-lounge"
+      },
+      "verified": false
+    },
+    {
+      "attribution_claim": "江南文人造园雅意",
+      "attribution_note": "署名「江南文人造园雅意」为泛称；「不系舟」库内 0 命中；「旱船」库内 3 见——《武林旧事》卷四〈故都宫殿〉2 见（御舟品目「蘭撓、荃橈、旱船」；德寿宫北地分「絳華（羅木堂）、旱船、俯翠（茅亭）」，南宋临安御苑，对照作品整部排除于 108 园扫描）、〈揚州畫舫錄〉卷十七「拽運以旱船」1 见（运石器具，非园林石舫）；「石舫」仅见图式描述 YYF-langan-055（派生层）。属编者归纳。2026-12-26 更正旧注「旱船 0 命中」（M4 入库 WLJS/YZHF 后已不成立）。",
+      "id": "CIT-008",
+      "kb_refs": [],
+      "quote": "「不系舟，拟画舫而筑于水际，石为船身，木构舱楼；虽无风浪之虞，而有泛舟江湖之致。」——江南文人造园雅意",
+      "segments": [
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "不系舟，拟画舫而筑于水际，石为船身，木构舱楼；虽无风浪之虞，而有泛舟江湖之致。"
+        }
+      ],
+      "status": "editorial",
+      "target": {
+        "array": "ARCHITECTURE_TYPOLOGIES",
+        "array_label": "建筑形制",
+        "field": "classicalQuote",
+        "kind": "compendium.item",
+        "label": "石舫旱船",
+        "ref": "typo-stone-boat"
+      },
+      "verified": false
+    },
+    {
+      "attribution_claim": "明·计成《园冶·屋宇》",
+      "attribution_note": "后段逐字出《园冶·屋宇》廊 YY-05-16（原文「或蟠山腰，或窮水際，通花渡壑，蜿蜒無盡」）。首句「廊者，引也」无据：原文作「廊者，廡出一步也，宜曲宜長則勝」；「隨形而彎，依勢而曲」为原文（在「今予所構曲廊，之字曲者，」之后），最长逐字重合 8 字。署名《园冶·屋宇》与后半出处一致，前半须改标编者语。",
+      "id": "CIT-009",
+      "kb_refs": [
+        "YY-05-16"
+      ],
+      "quote": "「廊者，引也，随形而弯，依势而曲；或蟠山腰，或穷水际，通花渡壑，蜿蜒无尽。」——明·计成《园冶·屋宇》",
+      "segments": [
+        {
+          "kb_refs": [
+            "YY-05-16"
+          ],
+          "status": "adapted",
+          "text": "廊者，引也，随形而弯，依势而曲"
+        },
+        {
+          "kb_refs": [
+            "YY-05-16"
+          ],
+          "status": "verbatim",
+          "text": "或蟠山腰，或穷水际，通花渡壑，蜿蜒无尽"
+        }
+      ],
+      "status": "partial",
+      "target": {
+        "array": "ARCHITECTURE_TYPOLOGIES",
+        "array_label": "建筑形制",
+        "field": "classicalQuote",
+        "kind": "compendium.item",
+        "label": "曲廊复廊",
+        "ref": "typo-corridor"
+      },
+      "verified": false
+    },
+    {
+      "attribution_claim": "苏园理水造桥法度",
+      "attribution_note": "署名「苏园理水造桥法度」为泛称，库内无此句逐字出处（「曲桥」仅见图式描述 YYF-langan-083）。《园冶》论桥散见 YY-04-01「疏水若為無盡，斷處通橋」、YY-03-01「駕橋通隔水，別館堪圖」；「拱橋」一词仅见 YY-02-03、YY-03-03 白话释义。属编者归纳，措辞与原文不同。",
+      "id": "CIT-010",
+      "kb_refs": [],
+      "quote": "「园内溪池，宜设低平曲桥以亲水，或筑单拱石桥以分水；桥身宜小巧贴波，忌高大压水。」——苏园理水造桥法度",
+      "segments": [
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "园内溪池，宜设低平曲桥以亲水，或筑单拱石桥以分水；桥身宜小巧贴波，忌高大压水。"
+        }
+      ],
+      "status": "editorial",
+      "target": {
+        "array": "ARCHITECTURE_TYPOLOGIES",
+        "array_label": "建筑形制",
+        "field": "classicalQuote",
+        "kind": "compendium.item",
+        "label": "拱桥曲桥",
+        "ref": "typo-bridge"
+      },
+      "verified": false
+    },
+    {
+      "attribution_claim": "吴门园林墙垣美学",
+      "attribution_note": "署名「吴门园林墙垣美学」为泛称，引文为编者概括。《园冶》卷三目录（YY-00-17）列「六牆垣（白粉牆、磨磚牆、漏磚牆、亂石牆；漏明牆式計十六樣）」，YY-09-01 牆垣總論、YY-09-04 漏磚牆、YY-09-06 漏明牆式（图式 YYF-qiangyuan-001…016）；「隔而不隔，界而未界」为今人概括语，非《园冶》原文。",
+      "id": "CIT-011",
+      "kb_refs": [],
+      "quote": "「白粉墙如素纸，修竹奇石映其上即成天然水墨；开洞门以纳画卷，置漏窗而通清风，隔而不隔，界而未界。」——吴门园林墙垣美学",
+      "segments": [
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "白粉墙如素纸，修竹奇石映其上即成天然水墨；开洞门以纳画卷，置漏窗而通清风，隔而不隔，界而未界。"
+        }
+      ],
+      "status": "editorial",
+      "target": {
+        "array": "ARCHITECTURE_TYPOLOGIES",
+        "array_label": "建筑形制",
+        "field": "classicalQuote",
+        "kind": "compendium.item",
+        "label": "粉墙漏窗与洞门",
+        "ref": "typo-wall-gate"
+      },
+      "verified": false
+    },
+    {
+      "attribution_claim": "宋米芾品石遗韵与明《园冶》石论",
+      "attribution_note": "署名「宋米芾品石遗韵与明《园冶》石论」为拟古题署；「瘦、皱、漏、透」四字品石之说为后世传述（库内「米芾」见《云林石谱》YLSP-01-005 无为军石条米芾拜石轶事与《遵生八牋》ZSBJ-08-044「米芾《寒江獨釣圖》」，均与四德无涉）。《园冶·選石》太湖石 YY-12-02 论「嵌空、穿眼、宛轉、嶮怪」；YY-11-01 有「瘦漏生奇，玲瓏安巧」。属编者释义。",
+      "id": "CIT-012",
+      "kb_refs": [],
+      "quote": "「太湖石以瘦、皱、漏、透为四绝：瘦则体态秀削，皱则石表褶曲，漏则孔窍贯穿，透则玲珑通明。」——宋米芾品石遗韵与明《园冶》石论",
+      "segments": [
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "太湖石以瘦、皱、漏、透为四绝：瘦则体态秀削，皱则石表褶曲，漏则孔窍贯穿，透则玲珑通明。"
+        }
+      ],
+      "status": "editorial",
+      "target": {
+        "array": "ROCKERY_PRINCIPLES",
+        "array_label": "叠山理水",
+        "field": "classicalQuote",
+        "kind": "compendium.item",
+        "label": "太湖石「瘦、皱、漏、透」品鉴法",
+        "ref": "rock-taihu-four-virtues"
+      },
+      "verified": false
+    },
+    {
+      "attribution_claim": "明清吴门叠石评品",
+      "attribution_note": "署名「明清吴门叠石评品」为泛称，库内无此句逐字出处。《园冶·選石》有黃石专条 YY-12-13（「黃石，是處皆產，其質堅，不入斧鑿，其文古拙」）；「荆浩、关仝」北派山水比拟不见于《园冶》。属编者释义。",
+      "id": "CIT-013",
+      "kb_refs": [],
+      "quote": "「黄石重拙，体多方棱，叠之如荆浩、关仝北派山水，峭壁森然，颇具苍浑雄健之气。」——明清吴门叠石评品",
+      "segments": [
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "黄石重拙，体多方棱，叠之如荆浩、关仝北派山水，峭壁森然，颇具苍浑雄健之气。"
+        }
+      ],
+      "status": "editorial",
+      "target": {
+        "array": "ROCKERY_PRINCIPLES",
+        "array_label": "叠山理水",
+        "field": "classicalQuote",
+        "kind": "compendium.item",
+        "label": "黄石叠山「雄浑峭拔·斧劈画意」",
+        "ref": "rock-yellow-stone"
+      },
+      "verified": false
+    },
+    {
+      "attribution_claim": "清代苏园叠山通则",
+      "attribution_note": "署名「清代苏园叠山通则」为泛称，库内无此句逐字出处。《园冶·選石》分列太湖石（YY-12-02）、黃石（YY-12-13），并无「湖黄并用、刚柔济美」之文。属编者归纳。",
+      "id": "CIT-014",
+      "kb_refs": [],
+      "quote": "「一园之中不可石种杂乱而无主次；若并蓄湖黄，必分院各司其境，或以黄石固其脚、湖石秀其巅，刚柔济美。」——清代苏园叠山通则",
+      "segments": [
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "一园之中不可石种杂乱而无主次；若并蓄湖黄，必分院各司其境，或以黄石固其脚、湖石秀其巅，刚柔济美。"
+        }
+      ],
+      "status": "editorial",
+      "target": {
+        "array": "ROCKERY_PRINCIPLES",
+        "array_label": "叠山理水",
+        "field": "classicalQuote",
+        "kind": "compendium.item",
+        "label": "湖石黄石并用与刚柔济美",
+        "ref": "rock-combined-taihu-yellow"
+      },
+      "verified": false
+    },
+    {
+      "attribution_claim": "明·计成《园冶》与苏作叠山秘诀",
+      "attribution_note": "首句逐字出《园冶·掇山》總論 YY-11-01（原文「有真為假，做假成真；稍動天機，全叨人力」）。后段「十二字诀」为苏作叠山工匠口诀，库内 0 命中（《园冶》原文无此十二字连文；「叠石」仅见 XQOJ-JS-01-004、GR-lymyj-007 等，措辞不同）。署名「《园冶》与苏作叠山秘诀」须拆分：仅首句可系《园冶》。",
+      "id": "CIT-015",
+      "kb_refs": [
+        "YY-11-01"
+      ],
+      "quote": "「有真为假，做假成真。……叠石之法，贵在安、连、接、斗、挎、拼、悬、剑、卡、垂、挑、撑，石脉贯通而浑若天成。」——明·计成《园冶》与苏作叠山秘诀",
+      "segments": [
+        {
+          "kb_refs": [
+            "YY-11-01"
+          ],
+          "status": "verbatim",
+          "text": "有真为假，做假成真"
+        },
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "叠石之法，贵在安、连、接、斗、挎、拼、悬、剑、卡、垂、挑、撑，石脉贯通而浑若天成"
+        }
+      ],
+      "status": "partial",
+      "target": {
+        "array": "ROCKERY_PRINCIPLES",
+        "array_label": "叠山理水",
+        "field": "classicalQuote",
+        "kind": "compendium.item",
+        "label": "悬挑拼叠与钩带铁榫十二字诀",
+        "ref": "rock-cantilever-mortise"
+      },
+      "verified": false
+    },
+    {
+      "attribution_claim": "《园冶》与苏园理水心法",
+      "attribution_note": "中段逐字出《园冶·相地》總論 YY-03-01（原文「立基先究源頭，疏源之去由，察水之來歷」）。「理水之道，必」为编者引出语；后段「宜聚而不宜散…江湖万里之势」非原文（「一勺則江湖萬里」见《长物志》卷三卷首 CWZ-03-000，见 CIT-018）。署名「《园冶》与苏园理水心法」与首尾段不符。",
+      "id": "CIT-016",
+      "kb_refs": [
+        "YY-03-01"
+      ],
+      "quote": "「理水之道，必疏源之去由，察水之来历；宜聚而不宜散，宜曲而不宜直，欲使小池见江湖万里之势。」——《园冶》与苏园理水心法",
+      "segments": [
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "理水之道，必"
+        },
+        {
+          "kb_refs": [
+            "YY-03-01"
+          ],
+          "status": "verbatim",
+          "text": "疏源之去由，察水之来历"
+        },
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "宜聚而不宜散，宜曲而不宜直，欲使小池见江湖万里之势"
+        }
+      ],
+      "status": "partial",
+      "target": {
+        "array": "ROCKERY_PRINCIPLES",
+        "array_label": "叠山理水",
+        "field": "classicalQuote",
+        "kind": "compendium.item",
+        "label": "理水「聚散分合·疏源之去由」",
+        "ref": "water-gather-disperse"
+      },
+      "verified": false
+    },
+    {
+      "attribution_claim": "苏园池岸营造铁律",
+      "attribution_note": "署名「苏园池岸营造铁律」为泛称，库内无此句逐字出处。《园冶》有 YY-11-01「臨池駁以石塊，麤夯用之有方」、YY-04-01「開土堆山，沿池駁岸」等相关语，措辞不同。属编者释义。",
+      "id": "CIT-017",
+      "kb_refs": [],
+      "quote": "「池岸宜低，低则近水；岸石宜错落半埋，有探水成矶之势，切忌直砌高墙如井壁。」——苏园池岸营造铁律",
+      "segments": [
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "池岸宜低，低则近水；岸石宜错落半埋，有探水成矶之势，切忌直砌高墙如井壁。"
+        }
+      ],
+      "status": "editorial",
+      "target": {
+        "array": "ROCKERY_PRINCIPLES",
+        "array_label": "叠山理水",
+        "field": "classicalQuote",
+        "kind": "compendium.item",
+        "label": "水岸矶石与贴水自然驳岸",
+        "ref": "water-natural-bank"
+      },
+      "verified": false
+    },
+    {
+      "attribution_claim": "清代艺坛赞戈裕良环秀山庄假山",
+      "attribution_note": "首段逐字可核，但出处非清人咏戈裕良：实出明·文震亨《长物志》卷三卷首小引 CWZ-03-000（原文「一峯則太華千尋，一勺則江湖萬里」，論水石）。后段「造山如作大画…缩龙成寸」非原文，库内 0 命中。原署名「清代艺坛赞戈裕良环秀山庄假山」与文本出处不合，应改标《长物志》。",
+      "id": "CIT-018",
+      "kb_refs": [
+        "CWZ-03-000"
+      ],
+      "quote": "「一峰则太华千寻，一勺则江湖万里；造山如作大画，必胸有真丘壑，始能缩龙成寸。」——清代艺坛赞戈裕良环秀山庄假山",
+      "segments": [
+        {
+          "kb_refs": [
+            "CWZ-03-000"
+          ],
+          "status": "verbatim",
+          "text": "一峰则太华千寻，一勺则江湖万里"
+        },
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "造山如作大画，必胸有真丘壑，始能缩龙成寸"
+        }
+      ],
+      "status": "partial",
+      "target": {
+        "array": "ROCKERY_PRINCIPLES",
+        "array_label": "叠山理水",
+        "field": "classicalQuote",
+        "kind": "compendium.item",
+        "label": "叠山巨擘戈裕良与「环秀山庄」",
+        "ref": "master-ge-yuliang"
+      },
+      "verified": false
+    },
+    {
+      "attribution_claim": "明末清初张涟叠山画论",
+      "attribution_note": "署名「明末清初张涟叠山画论」：张南垣（张涟）为明末清初叠山名家，但其画论文字未入本库（「张南垣」「张涟」0 命中；见库外《张南垣传》等）。引文为编者转述，非逐字。",
+      "id": "CIT-019",
+      "kb_refs": [],
+      "quote": "「高崖峻壁，非尺幅私园所宜；惟平岗小坂、陵阜陂陀，错以数石古木，乃得荆关倪黄平远真趣。」——明末清初张涟叠山画论",
+      "segments": [
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "高崖峻壁，非尺幅私园所宜；惟平岗小坂、陵阜陂陀，错以数石古木，乃得荆关倪黄平远真趣。"
+        }
+      ],
+      "status": "editorial",
+      "target": {
+        "array": "ROCKERY_PRINCIPLES",
+        "array_label": "叠山理水",
+        "field": "classicalQuote",
+        "kind": "compendium.item",
+        "label": "张南垣与「平岗小坂」文人山水脉络",
+        "ref": "master-zhang-nanyuan"
+      },
+      "verified": false
+    },
+    {
+      "attribution_claim": "明代江南艺林纪闻",
+      "attribution_note": "署名「明代江南艺林纪闻」为泛称；「周秉忠」「周时臣」「周生」在库内 0 命中。属编者纪闻式转述，库内无可核原文。",
+      "id": "CIT-020",
+      "kb_refs": [],
+      "quote": "「吴中叠石推周生，相石如相马，能以数拳顽石起云烟丘壑。」——明代江南艺林纪闻",
+      "segments": [
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "吴中叠石推周生，相石如相马，能以数拳顽石起云烟丘壑。"
+        }
+      ],
+      "status": "editorial",
+      "target": {
+        "array": "ROCKERY_PRINCIPLES",
+        "array_label": "叠山理水",
+        "field": "classicalQuote",
+        "kind": "compendium.item",
+        "label": "周秉忠与明代吴门叠石名家",
+        "ref": "master-zhou-bingzhong"
+      },
+      "verified": false
+    },
+    {
+      "attribution_claim": "清·石涛《苦瓜和尚画语录》与江南叠山文脉",
+      "attribution_note": "署名「清·石涛《苦瓜和尚画语录》与江南叠山文脉」：石涛及其画语录未入本库（「石涛」「苦瓜」「搜尽奇峰」0 命中），属库外作品，当前语料无法核验原文（「搜尽奇峰打草稿」为石涛名句，待库外回查）；后句「石涛叠石如画…」为编者生发。",
+      "id": "CIT-021",
+      "kb_refs": [],
+      "quote": "「搜尽奇峰打草稿。……石涛叠石如画，水中明月、壁上云烟，皆从一画之中生发无穷。」——清·石涛《苦瓜和尚画语录》与江南叠山文脉",
+      "segments": [
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "搜尽奇峰打草稿。……石涛叠石如画，水中明月、壁上云烟，皆从一画之中生发无穷。"
+        }
+      ],
+      "status": "editorial",
+      "target": {
+        "array": "ROCKERY_PRINCIPLES",
+        "array_label": "叠山理水",
+        "field": "classicalQuote",
+        "kind": "compendium.item",
+        "label": "清代画僧石涛与扬苏造园互动",
+        "ref": "master-shitao-interaction"
+      },
+      "verified": false
+    },
+    {
+      "attribution_claim": null,
+      "attribution_note": "林逋《山园小梅》诗句未入本库（0 命中），属库外名篇待核；「雪香云蔚亭」「暗香疏影楼」见 KB 图式描述（YYF-wuyu-010、YYF-zhuangzhe-034 等，派生层，非原典原文）。引文为编者综述。",
+      "id": "CIT-022",
+      "kb_refs": [],
+      "quote": "宋林逋「疏影横斜水清浅，暗香浮动月黄昏」；拙政园「雪香云蔚亭」与狮子林「暗香疏影楼」皆为咏梅名胜。",
+      "segments": [
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "宋林逋「疏影横斜水清浅，暗香浮动月黄昏」；拙政园「雪香云蔚亭」与狮子林「暗香疏影楼」皆为咏梅名胜。"
+        }
+      ],
+      "status": "editorial",
+      "target": {
+        "array": "SEASONAL_BOTANY",
+        "array_label": "四时花木",
+        "field": "literaryReference",
+        "kind": "compendium.item",
+        "label": "梅花（红梅·绿萼·骨里红）",
+        "ref": "botany-plum"
+      },
+      "verified": false
+    },
+    {
+      "attribution_claim": null,
+      "attribution_note": "文徵明《玉兰》诗未入本库（0 命中），属库外作品；「玉兰堂」见 KB 图式描述（YYF-wuyu-004 等，派生层）。引文为编者综述。",
+      "id": "CIT-023",
+      "kb_refs": [],
+      "quote": "明文徵明《玉兰》诗：「绰约新妆玉有辉，素娥千队雪成围」；拙政园「玉兰堂」专以赏玉兰名世。",
+      "segments": [
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "明文徵明《玉兰》诗：「绰约新妆玉有辉，素娥千队雪成围」；拙政园「玉兰堂」专以赏玉兰名世。"
+        }
+      ],
+      "status": "editorial",
+      "target": {
+        "array": "SEASONAL_BOTANY",
+        "array_label": "四时花木",
+        "field": "literaryReference",
+        "kind": "compendium.item",
+        "label": "白玉兰与二乔玉兰",
+        "ref": "botany-magnolia"
+      },
+      "verified": false
+    },
+    {
+      "attribution_claim": null,
+      "attribution_note": "苏轼海棠诗（《海棠》）未入本库（0 命中），属库外名篇；「海棠春坞」见 KB 图式描述（YYF-zhuangzhe-007 等，派生层）。引文为编者综述。",
+      "id": "CIT-024",
+      "kb_refs": [],
+      "quote": "苏轼「只恐夜深花睡去，故烧高烛照红妆」；拙政园西园专筑「海棠春坞」，以碎石花街嵌海棠纹呼应树影。",
+      "segments": [
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "苏轼「只恐夜深花睡去，故烧高烛照红妆」；拙政园西园专筑「海棠春坞」，以碎石花街嵌海棠纹呼应树影。"
+        }
+      ],
+      "status": "editorial",
+      "target": {
+        "array": "SEASONAL_BOTANY",
+        "array_label": "四时花木",
+        "field": "literaryReference",
+        "kind": "compendium.item",
+        "label": "西府海棠与垂丝海棠",
+        "ref": "botany-begonia"
+      },
+      "verified": false
+    },
+    {
+      "attribution_claim": null,
+      "attribution_note": "文徵明手植紫藤为拙政园史实性记述，库内「紫藤」3 处提及（YD-08-01、CNG-015、ZSBJ-08-022〈梅花紙帳〉「燃紫藤香」），无此段原文；属编者综述。",
+      "id": "CIT-025",
+      "kb_refs": [],
+      "quote": "明嘉靖十二年（1533年）吴门画宗文徵明于拙政园亲手栽植紫藤，今仍苍劲开花于忠王府院内，其嫁接新枝复植于苏州博物馆花园，赓续近五百年文脉。",
+      "segments": [
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "明嘉靖十二年（1533年）吴门画宗文徵明于拙政园亲手栽植紫藤，今仍苍劲开花于忠王府院内，其嫁接新枝复植于苏州博物馆花园，赓续近五百年文脉。"
+        }
+      ],
+      "status": "editorial",
+      "target": {
+        "array": "SEASONAL_BOTANY",
+        "array_label": "四时花木",
+        "field": "literaryReference",
+        "kind": "compendium.item",
+        "label": "古紫藤（含文徵明手植紫藤）",
+        "ref": "botany-wisteria"
+      },
+      "verified": false
+    },
+    {
+      "attribution_claim": null,
+      "attribution_note": "苏轼《留别金山》诗未入本库；「殿春簃」见 KB 图式描述（YYF-wuyu-008 等，派生层）。《园冶·相地》城市地 YY-03-03 有「芍藥宜欄，薔薇未架」可参，但与本条文字不同。属编者综述。",
+      "id": "CIT-026",
+      "kb_refs": [],
+      "quote": "苏轼《留别金山》诗及网师园「殿春簃」匾额，即因小院阶前广植芍药、暮春盛放如霞而得雅名。",
+      "segments": [
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "苏轼《留别金山》诗及网师园「殿春簃」匾额，即因小院阶前广植芍药、暮春盛放如霞而得雅名。"
+        }
+      ],
+      "status": "editorial",
+      "target": {
+        "array": "SEASONAL_BOTANY",
+        "array_label": "四时花木",
+        "field": "literaryReference",
+        "kind": "compendium.item",
+        "label": "牡丹与芍药",
+        "ref": "botany-peony"
+      },
+      "verified": false
+    },
+    {
+      "attribution_claim": null,
+      "attribution_note": "周敦颐《爱莲说》与李商隐诗未入本库（库外名篇，待补）；「香远益清」4 字见 YD-01-03 等编者条目引用；「远香堂」「留听阁」见 YD-01-03 等与图式描述。引文为编者综述。",
+      "id": "CIT-027",
+      "kb_refs": [],
+      "quote": "周敦颐《爱莲说》「香远益清，亭亭净植」化出拙政园「远香堂」；李商隐「留得枯荷听雨声」孕育「留听阁」千古雅趣。",
+      "segments": [
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "周敦颐《爱莲说》「香远益清，亭亭净植」化出拙政园「远香堂」；李商隐「留得枯荷听雨声」孕育「留听阁」千古雅趣。"
+        }
+      ],
+      "status": "editorial",
+      "target": {
+        "array": "SEASONAL_BOTANY",
+        "array_label": "四时花木",
+        "field": "literaryReference",
+        "kind": "compendium.item",
+        "label": "荷花（红莲·白莲·并蒂莲）",
+        "ref": "botany-lotus"
+      },
+      "verified": false
+    },
+    {
+      "attribution_claim": null,
+      "attribution_note": "前段：「听雨轩」见 KB 图式（YYF-wuyu-001、YYF-pudi-002）与术语 YYG-015；「秋雨滴芭蕉，点点入禅心」为编者拟句，非典籍原文。后段（2026-12-26 修订）：原稿署《长物志》「最宜粉墙阴角，蕉石相映」，四库本《長物志》卷二「芭蕉」CWZ-02-032 及全 277 条查无此语（「最宜粉墙阴角」「蕉石相映」0 命中）；已改引原文 CWZ-02-032「緑牕分映但取短者為佳」作 verbatim 段（逐字核验），后接编者按语「正合粉墙窗畔小景」。",
+      "id": "CIT-028",
+      "kb_refs": [
+        "CWZ-02-032"
+      ],
+      "quote": "拙政园「听雨轩」窗前芭蕉配竹石，「秋雨滴芭蕉，点点入禅心」；《长物志》论芭蕉「绿牕分映，但取短者为佳」，正合粉墙窗畔小景。",
+      "segments": [
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "拙政园「听雨轩」窗前芭蕉配竹石，「秋雨滴芭蕉，点点入禅心」"
+        },
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "；《长物志》论芭蕉"
+        },
+        {
+          "kb_refs": [
+            "CWZ-02-032"
+          ],
+          "status": "verbatim",
+          "text": "「绿牕分映，但取短者为佳」"
+        },
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "，正合粉墙窗畔小景。"
+        }
+      ],
+      "status": "partial",
+      "target": {
+        "array": "SEASONAL_BOTANY",
+        "array_label": "四时花木",
+        "field": "literaryReference",
+        "kind": "compendium.item",
+        "label": "芭蕉（听雨芭蕉）",
+        "ref": "botany-banana"
+      },
+      "verified": false
+    },
+    {
+      "attribution_claim": null,
+      "attribution_note": "宋之问《灵隐寺》诗未入本库；《园冶·借景》YY-13-04 有「冉冉天香，悠悠桂子」可参（措辞略异）；「闻木樨香轩」见 YD-01-04、YD-08-04、YD-09-07 与图式描述；「桂花厅」库内 0 命中（退思园为 108 园之一）。属编者综述。",
+      "id": "CIT-029",
+      "kb_refs": [],
+      "quote": "宋之问「桂子月中落，天香云外飘」；留园「闻木樨香轩」、退思园「桂花厅」与严家花园「闻木樨香轩」皆因桂香得名。",
+      "segments": [
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "宋之问「桂子月中落，天香云外飘」；留园「闻木樨香轩」、退思园「桂花厅」与严家花园「闻木樨香轩」皆因桂香得名。"
+        }
+      ],
+      "status": "editorial",
+      "target": {
+        "array": "SEASONAL_BOTANY",
+        "array_label": "四时花木",
+        "field": "literaryReference",
+        "kind": "compendium.item",
+        "label": "桂花（金桂·银桂·丹桂·四季桂）",
+        "ref": "botany-osmanthus"
+      },
+      "verified": false
+    },
+    {
+      "attribution_claim": null,
+      "attribution_note": "高义园（108 园之一，其档案 alias 为「天平山庄」）、听枫园（108 园之一）、范允临、吴云等在本库语料中 0 命中；属档案性综述，库内无可核原文。",
+      "id": "CIT-030",
+      "kb_refs": [],
+      "quote": "高义园（天平山庄）内明代范允临引种四百余年古枫香林享誉「中国四大赏枫胜地」；听枫园则以清代吴云珍藏古枫得名。",
+      "segments": [
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "高义园（天平山庄）内明代范允临引种四百余年古枫香林享誉「中国四大赏枫胜地」；听枫园则以清代吴云珍藏古枫得名。"
+        }
+      ],
+      "status": "editorial",
+      "target": {
+        "array": "SEASONAL_BOTANY",
+        "array_label": "四时花木",
+        "field": "literaryReference",
+        "kind": "compendium.item",
+        "label": "鸡爪槭与古红枫",
+        "ref": "botany-maple"
+      },
+      "verified": false
+    },
+    {
+      "attribution_claim": null,
+      "attribution_note": "「银杏」库内见《长物志》CWZ-02-036 与《遵生八牋》ZSBJ-07-019〈高子盆景說〉（均花木类，与此段无涉）；「北寺塔」见术语 YYG-011；「启园」见图式描述（派生层）。引文为编者综述。",
+      "id": "CIT-031",
+      "kb_refs": [],
+      "quote": "留园、北寺塔、启园及姑苏名刹多存数百年古银杏，秋风起时金扇飘洒黛瓦青砖，如宋人金碧山水复现人间。",
+      "segments": [
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "留园、北寺塔、启园及姑苏名刹多存数百年古银杏，秋风起时金扇飘洒黛瓦青砖，如宋人金碧山水复现人间。"
+        }
+      ],
+      "status": "editorial",
+      "target": {
+        "array": "SEASONAL_BOTANY",
+        "array_label": "四时花木",
+        "field": "literaryReference",
+        "kind": "compendium.item",
+        "label": "银杏（公孙树）",
+        "ref": "botany-ginkgo"
+      },
+      "verified": false
+    },
+    {
+      "attribution_claim": null,
+      "attribution_note": "木渎古松园（108 园之一，gusong-yuan）相关描述库内 0 命中（「古松园」0 命中；「罗汉松」见《遵生八牋》ZSBJ-07-012〈檜柏亭〉、ZSBJ-07-019〈高子盆景說〉，均花木记述，与古松园无涉）；属档案性综述，库内无可核原文。",
+      "id": "CIT-032",
+      "kb_refs": [],
+      "quote": "木渎古松园院内矗立一株明代古罗汉松，树龄逾五百年，高逾十米、枝若游龙，堪称江南罗汉松古树之王。",
+      "segments": [
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "木渎古松园院内矗立一株明代古罗汉松，树龄逾五百年，高逾十米、枝若游龙，堪称江南罗汉松古树之王。"
+        }
+      ],
+      "status": "editorial",
+      "target": {
+        "array": "SEASONAL_BOTANY",
+        "array_label": "四时花木",
+        "field": "literaryReference",
+        "kind": "compendium.item",
+        "label": "古罗汉松",
+        "ref": "botany-podocarpus"
+      },
+      "verified": false
+    },
+    {
+      "attribution_claim": null,
+      "attribution_note": "司徒庙后花园（108 园之一，situmiao-houhuayuan）汉柏传说与乾隆赐名库内 0 命中（「司徒庙」「清奇古怪」）；「看松读画轩」见 KB 图式描述（YYF-wuyu-004 等，派生层）。属编者综述。",
+      "id": "CIT-033",
+      "kb_refs": [],
+      "quote": "光福司徒庙后花园存四株东汉大司徒邓禹手植古柏，树龄近两千年，乾隆帝赐名「清、奇、古、怪」；网师园「看松读画轩」则以赏古柏松姿立意。",
+      "segments": [
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "光福司徒庙后花园存四株东汉大司徒邓禹手植古柏，树龄近两千年，乾隆帝赐名「清、奇、古、怪」；网师园「看松读画轩」则以赏古柏松姿立意。"
+        }
+      ],
+      "status": "editorial",
+      "target": {
+        "array": "SEASONAL_BOTANY",
+        "array_label": "四时花木",
+        "field": "literaryReference",
+        "kind": "compendium.item",
+        "label": "五针松与古柏（含司徒庙汉柏）",
+        "ref": "botany-pine-cypress"
+      },
+      "verified": false
+    },
+    {
+      "attribution_claim": null,
+      "attribution_note": "中段逐字可核，但出处非苏轼原集（苏轼原集未入库）：见李渔《闲情偶寄·居室部·联匾第四》XQOJ-JS-04-003 引苏轼语「“宁可食无肉，不可居无竹。”」。前后段为编者语；「翠玲珑」「梧竹幽居」仅见图式描述（YYF-zhuangzhe-033、YYF-zhuangzhe-013 等，派生层），非原典原文。",
+      "id": "CIT-034",
+      "kb_refs": [
+        "XQOJ-JS-04-003"
+      ],
+      "quote": "苏轼「宁可食无肉，不可居无竹」；沧浪亭「翠玲珑」三面环竹、拙政园「梧竹幽居」皆为听风赏竹千古雅境。",
+      "segments": [
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "苏轼"
+        },
+        {
+          "kb_refs": [
+            "XQOJ-JS-04-003"
+          ],
+          "status": "verbatim",
+          "text": "宁可食无肉，不可居无竹"
+        },
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "沧浪亭「翠玲珑」三面环竹、拙政园「梧竹幽居」皆为听风赏竹千古雅境。"
+        }
+      ],
+      "status": "partial",
+      "target": {
+        "array": "SEASONAL_BOTANY",
+        "array_label": "四时花木",
+        "field": "literaryReference",
+        "kind": "compendium.item",
+        "label": "翠竹（孝顺竹·紫竹·方竹·凤尾竹）",
+        "ref": "botany-bamboo"
+      },
+      "verified": false
+    },
+    {
+      "attribution_claim": null,
+      "attribution_note": "前段（2026-12-26 修订）：原稿署《长物志》「色如蜜蜡、香最清烈，冬日园斋不可无」，四库本《長物志》全 277 条查无此语（「色如蜜蠟」「香最清烈」0 命中），系概括改写；已改引原文两处作 verbatim 段（逐字核验）：CWZ-02-000（卷二卷首小引「蠟梅冬月最不可少」）与 CWZ-02-008（卷二「梅」末「蠟梅磬口為上，荷花次之，九英最下，寒月庭際亦不可無」）。后段南天竹句为编者语——库内无「南天竹」条目（「南天竹」0 命中；XQOJ-ZZ-04-007「天竹」为李渔贬语，不引）。",
+      "id": "CIT-035",
+      "kb_refs": [
+        "CWZ-02-000",
+        "CWZ-02-008"
+      ],
+      "quote": "《长物志》称「蜡梅冬月最不可少」，又谓「蜡梅磬口为上，荷花次之，九英最下，寒月庭际亦不可无」；南天竹冬月朱实累累，最宜伴湖石雪景。",
+      "segments": [
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "《长物志》称"
+        },
+        {
+          "kb_refs": [
+            "CWZ-02-000"
+          ],
+          "status": "verbatim",
+          "text": "「蜡梅冬月最不可少」"
+        },
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "，又谓"
+        },
+        {
+          "kb_refs": [
+            "CWZ-02-008"
+          ],
+          "status": "verbatim",
+          "text": "「蜡梅磬口为上，荷花次之，九英最下，寒月庭际亦不可无」"
+        },
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "；南天竹冬月朱实累累，最宜伴湖石雪景。"
+        }
+      ],
+      "status": "partial",
+      "target": {
+        "array": "SEASONAL_BOTANY",
+        "array_label": "四时花木",
+        "field": "literaryReference",
+        "kind": "compendium.item",
+        "label": "腊梅与南天竹",
+        "ref": "botany-wintersweet-nandina"
+      },
+      "verified": false
+    },
+    {
+      "attribution_claim": "《园冶》取景精义",
+      "attribution_note": "署名「《园冶》取景精义」为意旨概括，非原文；「框景」一词见《园道》YD-02-04、YD-04-04、YD-05-02 与总论 CNG-011（派生/编者层）。《园冶》原文有门空月窗式（YY-08-06，放大可作圆形门洞）、诸花樣窗空式（YY-08-08，白话称「什錦窗空」），但无此段文句。属编者释义。",
+      "id": "CIT-036",
+      "kb_refs": [],
+      "quote": "「择园中至美一隅，巧借月洞门、什锦窗、廊柱或树枝围合取框，化立体实景为尺幅画卷。」——《园冶》取景精义",
+      "segments": [
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "择园中至美一隅，巧借月洞门、什锦窗、廊柱或树枝围合取框，化立体实景为尺幅画卷。"
+        }
+      ],
+      "status": "editorial",
+      "target": {
+        "array": "SCENERY_TECHNIQUES",
+        "array_label": "造景手法",
+        "field": "classicalPrinciple",
+        "kind": "compendium.item",
+        "label": "框景",
+        "ref": "scenery-framing"
+      },
+      "verified": false
+    },
+    {
+      "attribution_claim": "苏园「欲露先藏」美学法则",
+      "attribution_note": "署名「苏园『欲露先藏』美学法则」为泛称（「欲露先藏」库内 0 命中）；「漏景」一词仅见总论 CNG-011。相关可参 YY-09-01 牆垣總論「宜漏宜磨」、YY-09-04 漏磚牆、YY-00-17 漏明牆式；属编者归纳。",
+      "id": "CIT-037",
+      "kb_refs": [],
+      "quote": "「隔而不绝，虚实相生；景从花窗疏竹间微露半面，引游人寻幽探胜之心。」——苏园「欲露先藏」美学法则",
+      "segments": [
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "隔而不绝，虚实相生；景从花窗疏竹间微露半面，引游人寻幽探胜之心。"
+        }
+      ],
+      "status": "editorial",
+      "target": {
+        "array": "SCENERY_TECHNIQUES",
+        "array_label": "造景手法",
+        "field": "classicalPrinciple",
+        "kind": "compendium.item",
+        "label": "漏景",
+        "ref": "scenery-leaking"
+      },
+      "verified": false
+    },
+    {
+      "attribution_claim": "明·计成《园冶·借景》",
+      "attribution_note": "前两段逐字可核，但分属两篇：「园林巧于因借，精在体宜」出《园冶·兴造论》YY-01-03，不在〈借景〉；「夫借景，林园之最要者也」出《园冶·借景》YY-13-06。第三段改写自 YY-13-06：原文「如遠借、隣借（隣即邻）、仰借、俯借、應時而借」，引文脱「如」并续「目寓成趣」（原文下句作「目寄心期」），最长逐字重合 9 字。原署名只写「《园冶·借景》」，须补〈兴造论〉双出处；「目寓成趣」须改标编者语。",
+      "id": "CIT-038",
+      "kb_refs": [
+        "YY-01-03",
+        "YY-13-06"
+      ],
+      "quote": "「园林巧于因借，精在体宜。……夫借景，林园之最要者也；远借、邻借、仰借、俯借、应时而借，目寓成趣。」——明·计成《园冶·借景》",
+      "segments": [
+        {
+          "kb_refs": [
+            "YY-01-03"
+          ],
+          "status": "verbatim",
+          "text": "园林巧于因借，精在体宜"
+        },
+        {
+          "kb_refs": [
+            "YY-13-06"
+          ],
+          "status": "verbatim",
+          "text": "夫借景，林园之最要者也"
+        },
+        {
+          "kb_refs": [
+            "YY-13-06"
+          ],
+          "status": "adapted",
+          "text": "远借、邻借、仰借、俯借、应时而借，目寓成趣"
+        }
+      ],
+      "status": "partial",
+      "target": {
+        "array": "SCENERY_TECHNIQUES",
+        "array_label": "造景手法",
+        "field": "classicalPrinciple",
+        "kind": "compendium.item",
+        "label": "借景",
+        "ref": "scenery-borrowing"
+      },
+      "verified": false
+    },
+    {
+      "attribution_claim": "江南园林轴线呼应法则",
+      "attribution_note": "署名「江南园林轴线呼应法则」为泛称，库内无此句逐字出处。《园冶·立基》總論 YY-04-01 有「尋幽移竹，對景蒔花」；「对景」一词见总论 CNG-011。属编者归纳。",
+      "id": "CIT-039",
+      "kb_refs": [],
+      "quote": "「两景遥对，主客相望；此亭观彼堂如画，彼堂望此亭亦画，宾主互融，气脉相贯。」——江南园林轴线呼应法则",
+      "segments": [
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "两景遥对，主客相望；此亭观彼堂如画，彼堂望此亭亦画，宾主互融，气脉相贯。"
+        }
+      ],
+      "status": "editorial",
+      "target": {
+        "array": "SCENERY_TECHNIQUES",
+        "array_label": "造景手法",
+        "field": "classicalPrinciple",
+        "kind": "compendium.item",
+        "label": "对景",
+        "ref": "scenery-opposite"
+      },
+      "verified": false
+    },
+    {
+      "attribution_claim": "《园冶》藏露之道",
+      "attribution_note": "署名「《园冶》藏露之道」为意旨概括，非原文（「藏露」库内 0 命中）；「障景」一词仅见总论 CNG-011 与术语 YYG-009；《园冶》原文有 YY-02-01「障錦山屏」（义为屏障，非此段）。属编者释义。",
+      "id": "CIT-040",
+      "kb_refs": [],
+      "quote": "「入门不可一览无余，必以峰石、云墙或竹木当路障之，遮丑藏深，方生柳暗花明之妙。」——《园冶》藏露之道",
+      "segments": [
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "入门不可一览无余，必以峰石、云墙或竹木当路障之，遮丑藏深，方生柳暗花明之妙。"
+        }
+      ],
+      "status": "editorial",
+      "target": {
+        "array": "SCENERY_TECHNIQUES",
+        "array_label": "造景手法",
+        "field": "classicalPrinciple",
+        "kind": "compendium.item",
+        "label": "障景",
+        "ref": "scenery-screening"
+      },
+      "verified": false
+    },
+    {
+      "attribution_claim": "苏园空间节奏大师法",
+      "attribution_note": "署名「苏园空间节奏大师法」为拟古泛称；引文末引《桃花源记》「初极狭才通人，复行数十步豁然开朗」，该篇未入本库（库外名篇；《园冶》YY-04-01、YY-14-01 仅见「桃花源」3 字提及）。属编者释义。",
+      "id": "CIT-041",
+      "kb_refs": [],
+      "quote": "「欲扬先抑，先暗后明，先窄后阔；正如《桃花源记》初极狭才通人，复行数十步豁然开朗。」——苏园空间节奏大师法",
+      "segments": [
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "欲扬先抑，先暗后明，先窄后阔；正如《桃花源记》初极狭才通人，复行数十步豁然开朗。"
+        }
+      ],
+      "status": "editorial",
+      "target": {
+        "array": "SCENERY_TECHNIQUES",
+        "array_label": "造景手法",
+        "field": "classicalPrinciple",
+        "kind": "compendium.item",
+        "label": "抑景",
+        "ref": "scenery-suppressing"
+      },
+      "verified": false
+    },
+    {
+      "attribution_claim": "苏园视线收束之法",
+      "attribution_note": "署名「苏园视线收束之法」为泛称，库内无此句逐字出处。《园冶·相地》總論 YY-03-01 有「夾巷借天，浮廊可度」可参。属编者归纳。",
+      "id": "CIT-042",
+      "kb_refs": [],
+      "quote": "「左右以林木、墙垣、廊屋夹峙成巷，遮蔽两侧散景，导引视线如矢直赴远处画眼。」——苏园视线收束之法",
+      "segments": [
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "左右以林木、墙垣、廊屋夹峙成巷，遮蔽两侧散景，导引视线如矢直赴远处画眼。"
+        }
+      ],
+      "status": "editorial",
+      "target": {
+        "array": "SCENERY_TECHNIQUES",
+        "array_label": "造景手法",
+        "field": "classicalPrinciple",
+        "kind": "compendium.item",
+        "label": "夹景",
+        "ref": "scenery-enframing"
+      },
+      "verified": false
+    },
+    {
+      "attribution_claim": "国画三远法入园",
+      "attribution_note": "署名「国画三远法入园」为泛称（「三远」库内 0 命中）；引文为编者归纳，库内无可核原文。",
+      "id": "CIT-043",
+      "kb_refs": [],
+      "quote": "「远景空阔易显平淡，必于前景、中景巧添一枝斜梅、一拳湖石或一角飞檐，画幅顿生层次。」——国画三远法入园",
+      "segments": [
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "远景空阔易显平淡，必于前景、中景巧添一枝斜梅、一拳湖石或一角飞檐，画幅顿生层次。"
+        }
+      ],
+      "status": "editorial",
+      "target": {
+        "array": "SCENERY_TECHNIQUES",
+        "array_label": "造景手法",
+        "field": "classicalPrinciple",
+        "kind": "compendium.item",
+        "label": "添景",
+        "ref": "scenery-adding"
+      },
+      "verified": false
+    },
+    {
+      "attribution_claim": "苏园「小中见大」核心机制",
+      "attribution_note": "署名「苏园『小中见大』核心机制」；「小中见大」见《园道》YD-02-03 与总论 CNG-003（编者层）；引文本身为编者归纳，库内无逐字原文。",
+      "id": "CIT-044",
+      "kb_refs": [],
+      "quote": "「大园宜分，小园宜藏；以廊、墙、桥、岛划分水陆，令一园之内化出重重院落、景中有景。」——苏园「小中见大」核心机制",
+      "segments": [
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "大园宜分，小园宜藏；以廊、墙、桥、岛划分水陆，令一园之内化出重重院落、景中有景。"
+        }
+      ],
+      "status": "editorial",
+      "target": {
+        "array": "SCENERY_TECHNIQUES",
+        "array_label": "造景手法",
+        "field": "classicalPrinciple",
+        "kind": "compendium.item",
+        "label": "分景",
+        "ref": "scenery-dividing"
+      },
+      "verified": false
+    },
+    {
+      "attribution_claim": "江南水园光影绝艺",
+      "attribution_note": "署名「江南水园光影绝艺」为泛称，引文为编者描写。《园冶·立基》YY-04-01 有「池塘倒影，擬入鮫宮」；YY-11-07、YY-13-06 白话释义亦见「倒影」语，措辞不同。属编者释义。",
+      "id": "CIT-045",
+      "kb_refs": [],
+      "quote": "「水为大地明镜，檐宇低贴碧波，天光云影、楼阁红栏悉落水中，一景化两景，实境生虚境。」——江南水园光影绝艺",
+      "segments": [
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "水为大地明镜，檐宇低贴碧波，天光云影、楼阁红栏悉落水中，一景化两景，实境生虚境。"
+        }
+      ],
+      "status": "editorial",
+      "target": {
+        "array": "SCENERY_TECHNIQUES",
+        "array_label": "造景手法",
+        "field": "classicalPrinciple",
+        "kind": "compendium.item",
+        "label": "倒影",
+        "ref": "scenery-reflection"
+      },
+      "verified": false
+    },
+    {
+      "attribution_claim": "苏园通透空灵之格",
+      "attribution_note": "署名「苏园通透空灵之格」为泛称；「透景」一词见总论 CNG-011 及 YY-09-04 白话释义（论漏磚牆“透景觀眺”）。引文为编者归纳，库内无逐字原文。",
+      "id": "CIT-046",
+      "kb_refs": [],
+      "quote": "「亭榭四面空敞，廊柱疏朗无遮，视线穿透重重屋宇花木，一望而收三四重景深。」——苏园通透空灵之格",
+      "segments": [
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "亭榭四面空敞，廊柱疏朗无遮，视线穿透重重屋宇花木，一望而收三四重景深。"
+        }
+      ],
+      "status": "editorial",
+      "target": {
+        "array": "SCENERY_TECHNIQUES",
+        "array_label": "造景手法",
+        "field": "classicalPrinciple",
+        "kind": "compendium.item",
+        "label": "透景",
+        "ref": "scenery-penetrating"
+      },
+      "verified": false
+    },
+    {
+      "attribution_claim": "唐常建诗境与《园冶》园路心法",
+      "attribution_note": "首段逐字可核，但出处非《园冶》亦非常建诗：见李渔《闲情偶寄·居室部·房舍第一·途径》XQOJ-JS-01-003（原文「径莫便于捷，而又莫妙于迂」）。后段为编者语，库内 0 命中。原署名「唐常建诗境与《园冶》园路心法」不确（常建《题破山寺后禅院》「曲径通幽」为库外唐诗，且引文未引其句），应改标《闲情偶寄》。",
+      "id": "CIT-047",
+      "kb_refs": [
+        "XQOJ-JS-01-003"
+      ],
+      "quote": "「径莫便于捷，而又莫妙于迂；循山盘折，穿石度竹，步移景异而幽趣横生。」——唐常建诗境与《园冶》园路心法",
+      "segments": [
+        {
+          "kb_refs": [
+            "XQOJ-JS-01-003"
+          ],
+          "status": "verbatim",
+          "text": "径莫便于捷，而又莫妙于迂"
+        },
+        {
+          "kb_refs": [],
+          "status": "editorial",
+          "text": "循山盘折，穿石度竹，步移景异而幽趣横生"
+        }
+      ],
+      "status": "partial",
+      "target": {
+        "array": "SCENERY_TECHNIQUES",
+        "array_label": "造景手法",
+        "field": "classicalPrinciple",
+        "kind": "compendium.item",
+        "label": "曲径通幽",
+        "ref": "scenery-winding"
+      },
+      "verified": false
+    }
+  ],
+  "kb_version": "2.7.0-phase3",
+  "method": "以 OpenCC TSCharacters 单字繁简表（data/trad2simp.tsv，全表）归一化为简体并仅保留 CJK 字后：verbatim = 段落在 kb_refs 条目原文（YY 用 original_clean，典籍用 paragraphs 拼接）中逐字命中；adapted = 无完整逐字段但与 kb_refs 条目最长连续逐字重合 ≥8 字；editorial = 未能逐字回链的编者释义/归纳/泛称署名/库外作品；unresolved = 明确署已入库典籍之名而该典籍查无其文。所有判定均由 audit.mjs 用同一 normCjk/lcsLength 复算。",
+  "revision_notes": [
+    "本表按「全表繁简单字归一（OpenCC TSCharacters，3221 字）+ 逐分句/子句细分段」复核。《三期调研与规划报告》§5.2 的初筛口径（按「……」切整段、仅 ~38 字园名用字归一）得 1 / 4 / 4 / 38；本表初版为 1 / 9 / 1 / 34 / 2（verbatim / partial / adapted / editorial / unresolved；2026-12-26 修订后分布见末条）。",
+    "改判明细：① 水榭、曲廊复廊、叠山巨擘戈裕良、曲径通幽 4 条原判 adapted，因含逐字子句改判 partial；② 理水原判 editorial，因中段「疏源之去由，察水之来历」逐字出 YY-03-01 改判 partial；③ 轩馆书斋原判「《长物志·室庐》未检出」，经全表繁简归一在《長物志》卷一「山齋」CWZ-01-007 检出改写来源，改判 adapted（非逐字，最长重合 10 字 / 9 字）——报告 §5.2 该条结论应更正；④ 芭蕉、腊梅与南天竹 2 条署《长物志》而四库本查无此语，单列 unresolved（出处待核），未混入 editorial。",
+    "本表只做「可回链性」判定，不做「化用/意译」的语义判定；editorial 仅表示当前 28 部语料无法逐字回链。",
+    "2026-12-26 新增《遵生八牋》選卷（ZSBJ 416 條，語料 26 → 27 部）後復核：① CIT-003 兩段經全表繁簡歸一與 ZSBJ-07-010〈高子書齋說〉比對，最長逐字重合 12 字 / 24 字（全句 33 字，高於 CWZ-01-007 的 10 / 9 字），次段「窗外四壁…青葱郁然」僅「翠芸草／翠雲草」一字之差，已於該條兩段 kb_refs 增列 ZSBJ-07-010 並改寫 attribution_note，兩段仍未達逐字，status 維持 adapted；② 逐條以 27 部語料重掃，其餘 46 條無新增逐字命中，status 不變；③ 修訂 CIT-002／012／025／031／032 的 mention 計數與範圍（「鸳鸯」「米芾」「紫藤」「银杏」「罗汉松」新增 ZSBJ 出處，與原結論無涉）。",
+    "2026-12-26 修订：CIT-028、CIT-035 两条原 unresolved（署《长物志》而四库本查无此语）已改写为「逐字引《长物志》原文（verbatim 段）+ 编者按语」，改判 partial（CIT-028→CWZ-02-032；CIT-035→CWZ-02-000 + CWZ-02-008），并同步修改 src/data/compendium.ts 两处 literaryReference；另更正 CIT-008 attribution_note（「旱船」库内 3 见，旧注 0 命中已不成立）。分布由 1 / 9 / 1 / 34 / 2 变为 1 / 11 / 1 / 34 / 0（分段 verbatim 12→15、editorial 44→48、adapted 6 不变、unresolved 2→0，共 69 段）。"
+  ],
+  "schema_version": "1.0.0",
+  "scope": "compendium 47 条引文型字段（ARCHITECTURE_TYPOLOGIES 11 / ROCKERY_PRINCIPLES 10 / SEASONAL_BOTANY 14 / SCENERY_TECHNIQUES 12）；后续可扩展到档案文学引文与景点导览词",
+  "segment_status_values": [
+    "verbatim",
+    "adapted",
+    "editorial",
+    "unresolved"
+  ],
+  "status_definitions": {
+    "adapted": "无完整逐字段，但至少一段与 kb_refs 条目有 ≥8 字连续逐字重合（据原文改写）",
+    "editorial": "非逐字回链：编者释义/归纳、泛称署名，或引文出自未入库的库外作品（editorial 不表示伪造）",
+    "partial": "至少一段逐字命中，其余段为改写（adapted）或编者语（editorial）",
+    "unresolved": "明确署某部已入库典籍之名，但该典籍及全库查无相应文字，出处待核",
+    "verbatim": "全部段落在 kb_refs 所指条目原文中逐字命中（去标点、繁简归一后为子串）"
+  }
+}
